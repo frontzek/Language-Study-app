@@ -1,0 +1,402 @@
+{
+    "端":  {
+              "caption":  "a pencil lying flat with its sharp tip circled: the end / tip of an object",
+              "svg":  "\u003crect x=\u002718\u0027 y=\u002746\u0027 width=\u002786\u0027 height=\u002716\u0027/\u003e\u003cpath d=\u0027M30 46v7M44 46v7M58 46v7M72 46v7\u0027/\u003e\u003cpath d=\u0027M104 46l26 8-26 8\u0027/\u003e\u003cpath d=\u0027M124 51l6 3-6 3\u0027 class=\u0027f\u0027/\u003e\u003ccircle cx=\u0027130\u0027 cy=\u002754\u0027 r=\u002715\u0027 class=\u0027acc dash\u0027/\u003e\u003cpath d=\u0027M130 92V76m-6 7 6-7 6 7\u0027 class=\u0027acc\u0027/\u003e"
+          },
+    "勒":  {
+              "caption":                "a horse head with a bridle; the reins are pulled taut back by a fist, arrow pulling away: to rein in",
+                            "svg":  "<path d='M84 22L82 6 96 18'/><path d='M84 22Q54 34 38 70Q32 82 42 87Q52 90 58 80Q64 76 70 68Q82 72 88 66'/><path d='M84 22Q110 34 112 62Q114 84 120 100'/><path d='M88 66Q96 84 92 100'/><circle cx='66' cy='50' r='3' class='f'/><circle cx='44' cy='80' r='2' class='f'/><path d='M46 70l12 12' class='acc'/><path d='M56 82L124 78' class='acc'/><circle cx='132' cy='78' r='9' class='soft'/><circle cx='132' cy='78' r='9'/><path d='M122 96h22m-6-5l6 5-6 5' class='acc'/>"
+          },
+    "顺":  {
+              "caption":  "a little boat sailing along flowing water lines in the same direction as the current",
+              "svg":  "\u003cpath d=\u0027M14 40q14-10 28 0t28 0t28 0t28 0\u0027/\u003e\u003cpath d=\u0027M14 56q14-10 28 0t28 0t28 0t28 0\u0027/\u003e\u003cpath d=\u0027M14 72q14-10 28 0t28 0t28 0t28 0\u0027/\u003e\u003cpath d=\u0027M56 38h28l-6 10H62z\u0027 class=\u0027soft\u0027/\u003e\u003cpath d=\u0027M70 38V18l14 20\u0027/\u003e\u003cpath d=\u0027M20 94h112m-8-6 8 6-8 6\u0027 class=\u0027acc\u0027/\u003e"
+          },
+    "直":  {
+              "caption":  "a ruler with a perfectly straight line drawn along it, above a wobbly line",
+              "svg":  "\u003crect x=\u002714\u0027 y=\u002716\u0027 width=\u0027132\u0027 height=\u002722\u0027/\u003e\u003cpath d=\u0027M30 16v8M46 16v13M62 16v8M78 16v13M94 16v8M110 16v13M126 16v8\u0027/\u003e\u003cpath d=\u0027M14 56H146\u0027 class=\u0027acc\u0027/\u003e\u003cpath d=\u0027M14 86q13-14 26 0t26 0t26 0t26 0t26 0\u0027 opacity=\u00270.5\u0027/\u003e"
+          },
+    "预":  {
+              "caption":  "a clock leading by an arrow to a future calendar day already ticked: in advance",
+              "svg":  "\u003ccircle cx=\u002740\u0027 cy=\u002756\u0027 r=\u002724\u0027/\u003e\u003cpath d=\u0027M40 56V40M40 56l12 6\u0027/\u003e\u003cpath d=\u0027M70 56h20m-6-6 6 6-6 6\u0027 class=\u0027acc\u0027/\u003e\u003crect x=\u002798\u0027 y=\u002728\u0027 width=\u002748\u0027 height=\u002756\u0027/\u003e\u003cpath d=\u0027M98 44h48M110 20v12M134 20v12\u0027/\u003e\u003cpath d=\u0027M110 66l8 8 16-18\u0027 class=\u0027acc\u0027/\u003e"
+          },
+    "男":  {
+              "caption":  "a man with short hair and trousers beside the male symbol (circle with arrow)",
+              "svg":  "\u003ccircle cx=\u002734\u0027 cy=\u002728\u0027 r=\u002710\u0027/\u003e\u003cpath d=\u0027M24 20q10-10 20 0\u0027/\u003e\u003cpath d=\u0027M34 38v32M20 50h28M34 70l-10 30M34 70l10 30\u0027/\u003e\u003ccircle cx=\u0027108\u0027 cy=\u002768\u0027 r=\u002716\u0027/\u003e\u003cpath d=\u0027M120 56l18-18M126 38h12v12\u0027 class=\u0027acc\u0027/\u003e"
+          },
+    "夫":  {
+              "caption":  "a husband in a top hat and bow tie holding up a wedding ring",
+              "svg":  "\u003crect x=\u002762\u0027 y=\u002712\u0027 width=\u002722\u0027 height=\u002718\u0027/\u003e\u003cpath d=\u0027M54 30h38\u0027/\u003e\u003ccircle cx=\u002773\u0027 cy=\u002744\u0027 r=\u002711\u0027/\u003e\u003cpath d=\u0027M73 60l-8-4v8zM73 60l8-4v8z\u0027 class=\u0027f\u0027/\u003e\u003cpath d=\u0027M52 100V72q0-10 21-10t21 10v28\u0027/\u003e\u003cpath d=\u0027M73 66v34\u0027/\u003e\u003cpath d=\u0027M94 74l22-8\u0027 /\u003e\u003ccircle cx=\u0027124\u0027 cy=\u002762\u0027 r=\u00279\u0027 class=\u0027acc\u0027/\u003e\u003cpath d=\u0027M124 50l-4-6h8z\u0027 class=\u0027accf\u0027/\u003e"
+          },
+    "妇":  {
+              "caption":  "a married woman in a dress raising her hand to show a wedding ring",
+              "svg":  "\u003ccircle cx=\u002762\u0027 cy=\u002734\u0027 r=\u002712\u0027/\u003e\u003ccircle cx=\u002762\u0027 cy=\u002718\u0027 r=\u00276\u0027/\u003e\u003cpath d=\u0027M62 46l-22 52h44z\u0027/\u003e\u003cpath d=\u0027M62 56l30-14\u0027/\u003e\u003ccircle cx=\u002796\u0027 cy=\u002740\u0027 r=\u00274\u0027/\u003e\u003ccircle cx=\u0027126\u0027 cy=\u002734\u0027 r=\u002714\u0027 class=\u0027acc dash\u0027/\u003e\u003ccircle cx=\u0027126\u0027 cy=\u002736\u0027 r=\u00277\u0027 class=\u0027acc\u0027/\u003e\u003cpath d=\u0027M126 28l-3-5h6z\u0027 class=\u0027accf\u0027/\u003e"
+          },
+    "娘":  {
+              "caption":  "a mother in a dress cradling her baby with a heart above them",
+              "svg":  "\u003ccircle cx=\u002750\u0027 cy=\u002730\u0027 r=\u002710\u0027/\u003e\u003cpath d=\u0027M50 40l-22 58h44z\u0027/\u003e\u003cpath d=\u0027M50 56q18 14 38 4\u0027/\u003e\u003cellipse cx=\u002786\u0027 cy=\u002766\u0027 rx=\u002716\u0027 ry=\u00279\u0027 class=\u0027soft\u0027/\u003e\u003ccircle cx=\u0027104\u0027 cy=\u002760\u0027 r=\u00278\u0027/\u003e\u003cpath d=\u0027M108 28c-4-8-14-4-10 4l10 10 10-10c4-8-6-12-10-4z\u0027 class=\u0027acc\u0027/\u003e"
+          },
+    "婚":  {
+              "caption":  "two interlocking wedding rings with a heart above: marriage",
+              "svg":  "\u003ccircle cx=\u002764\u0027 cy=\u002766\u0027 r=\u002722\u0027/\u003e\u003ccircle cx=\u002796\u0027 cy=\u002766\u0027 r=\u002722\u0027 class=\u0027acc\u0027/\u003e\u003cpath d=\u0027M80 32l-8-8c-4-6 3-10 8-4 5-6 12-2 8 4z\u0027 class=\u0027f\u0027/\u003e\u003cpath d=\u0027M130 24v12M124 30h12M30 28v8M26 32h8\u0027 class=\u0027acc\u0027/\u003e"
+          },
+    "失":  {
+              "caption":                              "a leaking cloth sack with a ripped bottom: coins drop out and roll away: to lose",
+                            "svg":  "<path d='M60 22C26 34 22 76 60 78C98 76 94 34 60 22z'/><path d='M50 22l-6-10 16 6 16-6-6 10M50 22h20'/><circle cx='60' cy='48' r='8' class='acc'/><path d='M50 72l5 6 5-6 5 6 5-6' class='acc'/><circle cx='60' cy='92' r='6'/><circle cx='96' cy='96' r='6'/><path d='M74 96h14' class='dash'/><circle cx='128' cy='94' r='6' class='dash'/><path d='M130 36v30m-6-7l6 7 6-7' class='acc'/>"
+          },
+    "误":  {
+              "caption":  "a worksheet with a big cross marking the wrong answer, with a pencil: a mistake",
+              "svg":  "\u003crect x=\u002728\u0027 y=\u002712\u0027 width=\u002764\u0027 height=\u002786\u0027 rx=\u00274\u0027/\u003e\u003cpath d=\u0027M40 28h40M40 40h40M40 52h22\u0027/\u003e\u003cpath d=\u0027M46 64l30 28M76 64L46 92\u0027 class=\u0027acc\u0027/\u003e\u003crect x=\u0027116\u0027 y=\u002726\u0027 width=\u002712\u0027 height=\u002748\u0027 transform=\u0027rotate(25 122 50)\u0027/\u003e\u003cpath d=\u0027M112 20l12-4 6 8\u0027 class=\u0027f\u0027/\u003e"
+          },
+    "差":  {
+              "caption":  "a tall bar and a short bar with the gap between them marked by a double arrow: a difference",
+              "svg":  "\u003crect x=\u002730\u0027 y=\u002716\u0027 width=\u002730\u0027 height=\u002780\u0027/\u003e\u003crect x=\u002790\u0027 y=\u002756\u0027 width=\u002730\u0027 height=\u002740\u0027/\u003e\u003cpath d=\u0027M60 16H134\u0027 class=\u0027dash\u0027/\u003e\u003cpath d=\u0027M134 16v40m-6-7 6 7 6-7M128 23l6-7 6 7\u0027 class=\u0027acc\u0027/\u003e\u003cpath d=\u0027M14 96h132\u0027/\u003e"
+          },
+    "损":  {
+              "caption":  "a cracked mug with a chip broken off the rim: damaged",
+              "svg":  "\u003cpath d=\u0027M38 30h50v46q0 16-14 16H52q-14 0-14-16z\u0027/\u003e\u003cpath d=\u0027M88 42h8q14 0 14 14t-14 14h-8\u0027/\u003e\u003cpath d=\u0027M54 30l8 14-8 12 10 14\u0027 class=\u0027acc\u0027/\u003e\u003cpath d=\u0027M100 14l12-4-4 12z\u0027 class=\u0027accf\u0027/\u003e\u003cpath d=\u0027M84 24l8-2\u0027 class=\u0027dash\u0027/\u003e"
+          },
+    "缺":  {
+              "caption":  "a round pie with one wedge missing, shown dashed: to lack",
+              "svg":  "\u003cpath d=\u0027M76 58V22A36 36 0 1 0 112 58z\u0027/\u003e\u003cpath d=\u0027M76 58V22A36 36 0 0 1 112 58z\u0027 class=\u0027acc dash\u0027/\u003e\u003cpath d=\u0027M76 58L52 84M76 58L48 52\u0027 /\u003e\u003ccircle cx=\u0027128\u0027 cy=\u002734\u0027 r=\u00273\u0027 class=\u0027f\u0027/\u003e"
+          },
+    "胡":  {
+              "caption":                "a snorting bull with angry eyes charging at a shelf of vases, one of them smashing to pieces: acting recklessly",
+                            "svg":  "<path d='M36 46Q14 46 14 22Q26 36 40 40'/><path d='M64 46Q86 46 86 22Q74 36 60 40'/><path d='M34 52l-10-2 6 8M66 52l10-2-6 8'/><ellipse cx='50' cy='62' rx='17' ry='22'/><circle cx='43' cy='56' r='2' class='f'/><circle cx='57' cy='56' r='2' class='f'/><path d='M37 49l11 4M63 49l-11 4'/><ellipse cx='50' cy='80' rx='11' ry='7' class='soft'/><ellipse cx='50' cy='80' rx='11' ry='7'/><circle cx='46' cy='80' r='1.5' class='f'/><circle cx='54' cy='80' r='1.5' class='f'/><circle cx='50' cy='92' r='5' class='acc'/><path d='M88 68h12m-5-5l5 5-5 5' class='acc'/><path d='M102 56h46M106 56v8M144 56v8'/><path d='M132 56Q124 48 130 40H146Q152 48 144 56z'/><path d='M104 86q-8-8-2-16h12q6 8-2 16z' transform='rotate(40 110 78)'/><polygon points='128,88 136,84 134,94' class='accf'/><polygon points='120,98 128,96 126,102' class='accf'/>"
+          },
+    "楚":  {
+              "caption":                "a tall clear glass of clean water with a pebble and bubble visible through it, plus sparkles: crystal clear",
+                            "svg":  "<ellipse cx='80' cy='24' rx='32' ry='7'/><path d='M48 24L58 92Q80 102 102 92L112 24'/><ellipse cx='80' cy='46' rx='29' ry='5' class='acc'/><path d='M66 56Q64 68 67 80' class='acc'/><circle cx='70' cy='88' r='5'/><circle cx='88' cy='89' r='4'/><circle cx='97' cy='84' r='3'/><circle cx='88' cy='64' r='2.5'/><path d='M130 22v14M123 29h14M30 50v8M26 54h8' class='acc'/>"
+          },
+    "卡":  {
+              "caption":  "a bank card with a magnetic stripe and chip",
+              "svg":  "\u003crect x=\u002720\u0027 y=\u002724\u0027 width=\u0027120\u0027 height=\u002766\u0027 rx=\u00278\u0027/\u003e\u003crect x=\u002720\u0027 y=\u002736\u0027 width=\u0027120\u0027 height=\u002712\u0027 class=\u0027f\u0027/\u003e\u003crect x=\u002734\u0027 y=\u002758\u0027 width=\u002722\u0027 height=\u002718\u0027 rx=\u00273\u0027 class=\u0027acc\u0027/\u003e\u003cpath d=\u0027M70 66h52M70 78h30\u0027/\u003e"
+          },
+    "罗":  {
+              "caption":                "a long-handled fishing net: a hoop with a woven mesh bag hanging below",
+                            "svg":  "<ellipse cx='100' cy='34' rx='34' ry='12'/><path d='M66 34Q68 84 100 92Q132 84 134 34'/><path d='M68 50Q100 62 132 50M72 66Q100 78 128 66M82 80Q100 88 118 80M84 44Q88 74 98 90M100 46V92M116 44Q112 74 102 90' class='acc'/><path d='M69 28L16 10'/>"
+          },
+    "洛":  {
+              "caption":                              "a river winding down from mountains past a city of tall buildings on its bank: the Luo River",
+                            "svg":  "<path d='M10 36L30 10 50 36M34 36L52 18 70 36'/><path d='M68 34C38 52 98 70 62 100'/><path d='M98 34C68 52 128 70 92 100'/><path d='M84 58q5-3 10 0M70 82q5-3 10 0' class='acc'/><rect x='118' y='66' width='14' height='32'/><rect x='134' y='46' width='14' height='52'/><path d='M122 76h6M122 86h6M138 56h6M138 68h6M138 80h6' class='acc'/>"
+          },
+    "容":  {
+              "caption":  "an open jar holding three balls while a fourth is let in: to hold / allow",
+              "svg":  "\u003cpath d=\u0027M52 24h56M58 24v6q-12 6-12 20v36q0 12 12 12h44q12 0 12-12V50q0-14-12-20v-6\u0027/\u003e\u003ccircle cx=\u002766\u0027 cy=\u002778\u0027 r=\u00279\u0027/\u003e\u003ccircle cx=\u002794\u0027 cy=\u002778\u0027 r=\u00279\u0027/\u003e\u003ccircle cx=\u002780\u0027 cy=\u002760\u0027 r=\u00279\u0027/\u003e\u003ccircle cx=\u0027128\u0027 cy=\u002724\u0027 r=\u00277\u0027 class=\u0027acc\u0027/\u003e\u003cpath d=\u0027M120 26q-18 0-28 8\u0027 class=\u0027acc dash\u0027/\u003e"
+          },
+    "括":  {
+              "caption":  "curly brackets enclosing a group of three dots: to include",
+              "svg":  "\u003cpath d=\u0027M40 20q-14 0-14 12v10q0 8-8 10 8 2 8 10v10q0 12 14 12\u0027/\u003e\u003cpath d=\u0027M120 20q14 0 14 12v10q0 8 8 10-8 2-8 10v10q0 12-14 12\u0027/\u003e\u003ccircle cx=\u002762\u0027 cy=\u002740\u0027 r=\u00278\u0027 class=\u0027acc\u0027/\u003e\u003ccircle cx=\u002798\u0027 cy=\u002740\u0027 r=\u00278\u0027 class=\u0027acc\u0027/\u003e\u003ccircle cx=\u002780\u0027 cy=\u002766\u0027 r=\u00278\u0027 class=\u0027acc\u0027/\u003e"
+          },
+    "限":  {
+              "caption":  "a person halted by a striped barrier bar, with a blocked dashed arrow beyond: a limit",
+              "svg":  "\u003ccircle cx=\u002726\u0027 cy=\u002734\u0027 r=\u00277\u0027/\u003e\u003cpath d=\u0027M26 41v24M26 65l-8 28M26 65l8 28M26 48l16-4\u0027/\u003e\u003cpath d=\u0027M70 62v36M110 62v36\u0027/\u003e\u003crect x=\u002762\u0027 y=\u002746\u0027 width=\u002756\u0027 height=\u002716\u0027/\u003e\u003cpath d=\u0027M74 46l-8 16M90 46l-8 16M106 46l-8 16\u0027 class=\u0027acc\u0027/\u003e\u003cpath d=\u0027M126 34h18\u0027 class=\u0027acc dash\u0027/\u003e"
+          },
+    "禁":  {
+              "caption":  "a no-smoking sign: a cigarette inside a circle with a red slash: to forbid",
+              "svg":  "\u003ccircle cx=\u002780\u0027 cy=\u002755\u0027 r=\u002738\u0027/\u003e\u003cpath d=\u0027M58 52h30v8H58z\u0027/\u003e\u003cpath d=\u0027M88 52h8v8h-8z\u0027 class=\u0027f\u0027/\u003e\u003cpath d=\u0027M102 46q-6-8 2-16\u0027 class=\u0027dash\u0027/\u003e\u003cpath d=\u0027M53 82L107 28\u0027 class=\u0027acc\u0027/\u003e"
+          },
+    "附":  {
+              "caption":  "a sticky note attached to a page with a paperclip: to attach",
+              "svg":  "\u003crect x=\u002722\u0027 y=\u002714\u0027 width=\u002760\u0027 height=\u002780\u0027/\u003e\u003cpath d=\u0027M32 30h38M32 44h38M32 58h22\u0027/\u003e\u003crect x=\u002776\u0027 y=\u002752\u0027 width=\u002760\u0027 height=\u002742\u0027 class=\u0027soft\u0027/\u003e\u003crect x=\u002776\u0027 y=\u002752\u0027 width=\u002760\u0027 height=\u002742\u0027/\u003e\u003cpath d=\u0027M82 24V64a7 7 0 0 0 14 0V30a11 11 0 0 0-22 0V56\u0027 class=\u0027acc\u0027/\u003e"
+          },
+    "密":  {
+              "caption":  "a sealed envelope with a padlock on it: something secret",
+              "svg":  "\u003crect x=\u002726\u0027 y=\u002728\u0027 width=\u0027108\u0027 height=\u002768\u0027/\u003e\u003cpath d=\u0027M26 28l54 38 54-38\u0027/\u003e\u003crect x=\u002764\u0027 y=\u002762\u0027 width=\u002732\u0027 height=\u002726\u0027 rx=\u00274\u0027 class=\u0027accf\u0027/\u003e\u003cpath d=\u0027M71 62v-6a9 9 0 0 1 18 0v6\u0027 class=\u0027acc\u0027/\u003e"
+          },
+    "藏":  {
+              "caption":  "only a rabbit\u0027s ears and eyes peeking from behind a rock, while a magnifier searches: to hide",
+              "svg":  "\u003cpath d=\u0027M16 100Q16 66 56 64Q80 62 92 76Q114 78 114 100z\u0027/\u003e\u003cpath d=\u0027M44 66a12 12 0 0 1 24 0\u0027/\u003e\u003cellipse cx=\u002750\u0027 cy=\u002742\u0027 rx=\u00274\u0027 ry=\u002712\u0027/\u003e\u003cellipse cx=\u002762\u0027 cy=\u002742\u0027 rx=\u00274\u0027 ry=\u002712\u0027/\u003e\u003ccircle cx=\u002751\u0027 cy=\u002759\u0027 r=\u00272\u0027 class=\u0027f\u0027/\u003e\u003ccircle cx=\u002761\u0027 cy=\u002759\u0027 r=\u00272\u0027 class=\u0027f\u0027/\u003e\u003ccircle cx=\u0027128\u0027 cy=\u002734\u0027 r=\u002712\u0027 class=\u0027acc\u0027/\u003e\u003cpath d=\u0027M120 43l-8 10\u0027 class=\u0027acc\u0027/\u003e"
+          },
+    "避":  {
+              "caption":  "a person stepping out of the way of an oncoming car: to avoid",
+              "svg":  "\u003crect x=\u002792\u0027 y=\u002756\u0027 width=\u002746\u0027 height=\u002722\u0027 rx=\u00276\u0027/\u003e\u003cpath d=\u0027M100 56l8-14h18l6 14\u0027/\u003e\u003ccircle cx=\u0027106\u0027 cy=\u002780\u0027 r=\u00276\u0027/\u003e\u003ccircle cx=\u0027128\u0027 cy=\u002780\u0027 r=\u00276\u0027/\u003e\u003cpath d=\u0027M146 62h-6M146 72h-6\u0027 class=\u0027acc\u0027/\u003e\u003ccircle cx=\u002742\u0027 cy=\u002746\u0027 r=\u00277\u0027/\u003e\u003cpath d=\u0027M44 53l-4 24M40 77l-14 18M40 77l14 16M44 60l14 6M44 60l-12 8\u0027/\u003e\u003cpath d=\u0027M62 76Q70 40 50 22\u0027 class=\u0027acc dash\u0027/\u003e\u003cpath d=\u0027M50 22l8 2M50 22l2 8\u0027 class=\u0027acc\u0027/\u003e"
+          },
+    "超":  {
+              "caption":  "one car pulling ahead of another in the passing lane: to overtake / exceed",
+              "svg":  "\u003crect x=\u002716\u0027 y=\u002768\u0027 width=\u002746\u0027 height=\u002718\u0027 rx=\u00275\u0027/\u003e\u003cpath d=\u0027M24 68l7-12h18l7 12\u0027/\u003e\u003ccircle cx=\u002728\u0027 cy=\u002788\u0027 r=\u00275\u0027/\u003e\u003ccircle cx=\u002752\u0027 cy=\u002788\u0027 r=\u00275\u0027/\u003e\u003crect x=\u002772\u0027 y=\u002728\u0027 width=\u002746\u0027 height=\u002718\u0027 rx=\u00275\u0027 class=\u0027acc\u0027/\u003e\u003cpath d=\u0027M80 28l7-12h18l7 12\u0027 class=\u0027acc\u0027/\u003e\u003ccircle cx=\u002784\u0027 cy=\u002748\u0027 r=\u00275\u0027 class=\u0027acc\u0027/\u003e\u003ccircle cx=\u0027108\u0027 cy=\u002748\u0027 r=\u00275\u0027 class=\u0027acc\u0027/\u003e\u003cpath d=\u0027M10 56h140\u0027 class=\u0027dash\u0027/\u003e\u003cpath d=\u0027M126 36h20m-6-5 6 5-6 5\u0027 class=\u0027acc\u0027/\u003e"
+          },
+    "米":  {
+              "caption":  "a bowl heaped with rice grains and a few grains scattered beside it",
+              "svg":  "\u003cpath d=\u0027M28 58h104q0 40-52 40T28 58z\u0027/\u003e\u003cpath d=\u0027M40 58q40-44 80 0\u0027/\u003e\u003cellipse cx=\u002764\u0027 cy=\u002746\u0027 rx=\u00275\u0027 ry=\u00272.5\u0027 transform=\u0027rotate(30 64 46)\u0027/\u003e\u003cellipse cx=\u002784\u0027 cy=\u002740\u0027 rx=\u00275\u0027 ry=\u00272.5\u0027 transform=\u0027rotate(-20 84 40)\u0027/\u003e\u003cellipse cx=\u002798\u0027 cy=\u002750\u0027 rx=\u00275\u0027 ry=\u00272.5\u0027 transform=\u0027rotate(40 98 50)\u0027/\u003e\u003cellipse cx=\u0027142\u0027 cy=\u002796\u0027 rx=\u00274\u0027 ry=\u00272\u0027 class=\u0027f\u0027/\u003e\u003cellipse cx=\u002716\u0027 cy=\u002794\u0027 rx=\u00274\u0027 ry=\u00272\u0027 class=\u0027f\u0027/\u003e\u003cellipse cx=\u0027146\u0027 cy=\u002780\u0027 rx=\u00274\u0027 ry=\u00272\u0027 class=\u0027f\u0027/\u003e"
+          },
+    "吃":  {
+              "caption":  "a face with its mouth wide open as chopsticks bring a dumpling toward it: to eat",
+              "svg":  "\u003ccircle cx=\u002756\u0027 cy=\u002756\u0027 r=\u002730\u0027/\u003e\u003ccircle cx=\u002746\u0027 cy=\u002746\u0027 r=\u00272.5\u0027 class=\u0027f\u0027/\u003e\u003ccircle cx=\u002766\u0027 cy=\u002746\u0027 r=\u00272.5\u0027 class=\u0027f\u0027/\u003e\u003cellipse cx=\u002756\u0027 cy=\u002770\u0027 rx=\u002710\u0027 ry=\u00278\u0027/\u003e\u003cpath d=\u0027M92 70q18-22 36 0q-18 6-36 0z\u0027 class=\u0027soft\u0027/\u003e\u003cpath d=\u0027M132 30L104 64M140 34L110 66\u0027/\u003e\u003cpath d=\u0027M96 80H76m6-5-6 5 6 5\u0027 class=\u0027acc\u0027/\u003e"
+          },
+    "喝":  {
+              "caption":                              "a person sipping a drink through a straw from a tall glass: to drink",
+                            "svg":  "<circle cx='46' cy='38' r='14'/><circle cx='43' cy='34' r='2' class='f'/><path d='M46 52v32M46 84l-8 16M46 84l8 16M46 62L84 78'/><path d='M80 52L86 98H112L118 52'/><path d='M83 66h32' class='acc'/><path d='M100 84V44H59' class='acc'/><circle cx='94' cy='80' r='3'/><circle cx='106' cy='74' r='2.5'/><path d='M132 56c-6 8-6 14 0 14s6-6 0-14z' class='accf'/>"
+          },
+    "饭":  {
+              "caption":  "a steaming bowl of rice and a plate with fish plus chopsticks: a meal",
+              "svg":  "\u003cpath d=\u0027M20 62h54q0 28-27 28T20 62z\u0027/\u003e\u003cpath d=\u0027M26 62q21-22 42 0\u0027/\u003e\u003cpath d=\u0027M36 46q-6-6 0-12M50 46q-6-6 0-12\u0027 class=\u0027acc\u0027/\u003e\u003cellipse cx=\u0027114\u0027 cy=\u002780\u0027 rx=\u002728\u0027 ry=\u002710\u0027/\u003e\u003cellipse cx=\u0027112\u0027 cy=\u002776\u0027 rx=\u002715\u0027 ry=\u00276\u0027 class=\u0027soft\u0027/\u003e\u003cpath d=\u0027M127 76l10-6v12z\u0027/\u003e\u003cpath d=\u0027M140 16L108 66M148 20L116 70\u0027/\u003e"
+          },
+    "食":  {
+              "caption":  "an apple, a loaf of bread and a drumstick laid out as food",
+              "svg":  "\u003ccircle cx=\u002736\u0027 cy=\u002764\u0027 r=\u002717\u0027/\u003e\u003cpath d=\u0027M36 47q0-8 6-10\u0027 /\u003e\u003cpath d=\u0027M40 40q8-6 12 0q-6 6-12 0z\u0027 class=\u0027acc\u0027/\u003e\u003cellipse cx=\u002784\u0027 cy=\u002766\u0027 rx=\u002720\u0027 ry=\u002713\u0027/\u003e\u003cpath d=\u0027M74 58l6 14M86 56l6 14\u0027/\u003e\u003cellipse cx=\u0027126\u0027 cy=\u002754\u0027 rx=\u002713\u0027 ry=\u002711\u0027/\u003e\u003cpath d=\u0027M118 63l-14 20M100 80a4 4 0 1 0 6 6\u0027 /\u003e\u003cpath d=\u0027M12 96h136\u0027/\u003e"
+          },
+    "酒":  {
+              "caption":  "a wine bottle with a label beside a glass of wine: alcohol",
+              "svg":  "\u003cpath d=\u0027M42 14h10v24q12 8 12 26v34H30V64q0-18 12-26z\u0027/\u003e\u003crect x=\u002734\u0027 y=\u002764\u0027 width=\u002726\u0027 height=\u002718\u0027 class=\u0027soft\u0027/\u003e\u003cpath d=\u0027M94 28h46q0 32-23 34-23-2-23-34z\u0027/\u003e\u003cpath d=\u0027M97 42h40\u0027 class=\u0027acc\u0027/\u003e\u003cpath d=\u0027M117 62v30M103 94h28\u0027/\u003e"
+          },
+    "牙":  {
+              "caption":  "a molar tooth with two roots and a shine mark",
+              "svg":  "\u003cpath d=\u0027M44 36q4-14 20-10 8 4 16 0 16-6 20 10 2 16-6 30-4 10-6 28-1 6-8 4-6-2-6-14-2-12-8-12t-8 12q0 12-6 14-7 2-8-4-2-18-6-28-8-14-6-30z\u0027/\u003e\u003cpath d=\u0027M54 40q2-6 9-6\u0027 class=\u0027acc\u0027/\u003e\u003cpath d=\u0027M132 24v12M126 30h12M26 70v8M22 74h8\u0027 class=\u0027acc\u0027/\u003e"
+          },
+    "额":  {
+              "caption":  "a face with the forehead highlighted by a band and an arrow pointing to it: forehead",
+              "svg":  "\u003ccircle cx=\u002780\u0027 cy=\u002760\u0027 r=\u002734\u0027/\u003e\u003cpath d=\u0027M50 42q30-32 60 0\u0027/\u003e\u003cpath d=\u0027M58 38q22-14 44 0v12q-22-8-44 0z\u0027 class=\u0027soft\u0027/\u003e\u003ccircle cx=\u002768\u0027 cy=\u002766\u0027 r=\u00272.5\u0027 class=\u0027f\u0027/\u003e\u003ccircle cx=\u002792\u0027 cy=\u002766\u0027 r=\u00272.5\u0027 class=\u0027f\u0027/\u003e\u003cpath d=\u0027M62 58h12M86 58h12\u0027/\u003e\u003cpath d=\u0027M80 68v10M72 86q8 5 16 0\u0027/\u003e\u003cpath d=\u0027M136 20L112 38M112 38h10M112 38l1-10\u0027 class=\u0027acc\u0027/\u003e"
+          },
+    "背":  {
+              "caption":  "a person seen from behind with a backpack on their back: back / carry on the back",
+              "svg":  "\u003ccircle cx=\u002780\u0027 cy=\u002720\u0027 r=\u002710\u0027/\u003e\u003cpath d=\u0027M46 56q0-18 34-18t34 18v36H46z\u0027/\u003e\u003crect x=\u002756\u0027 y=\u002746\u0027 width=\u002748\u0027 height=\u002740\u0027 rx=\u00276\u0027 class=\u0027acc\u0027/\u003e\u003cpath d=\u0027M56 68h48M64 46v-8M96 46v-8\u0027/\u003e\u003cpath d=\u0027M62 92v10M98 92v10\u0027/\u003e"
+          },
+    "指":  {
+              "caption":  "a fist with the index finger stretched out pointing at a star: finger / to point",
+              "svg":  "\u003crect x=\u002724\u0027 y=\u002758\u0027 width=\u002744\u0027 height=\u002734\u0027 rx=\u002710\u0027/\u003e\u003crect x=\u002762\u0027 y=\u002760\u0027 width=\u002750\u0027 height=\u002710\u0027 rx=\u00275\u0027/\u003e\u003cpath d=\u0027M34 58q0-14 10-12M40 78h24M40 86h20\u0027/\u003e\u003cpolygon points=\u0027134,38 138,48 148,48 140,54 143,64 134,58 125,64 128,54 120,48 130,48\u0027 class=\u0027acc\u0027/\u003e\u003cpath d=\u0027M118 62l-4 0\u0027 class=\u0027acc\u0027/\u003e"
+          },
+    "掌":  {
+              "caption":  "an open hand with spread fingers and the palm marked in the middle: palm",
+              "svg":  "\u003crect x=\u002750\u0027 y=\u002754\u0027 width=\u002760\u0027 height=\u002746\u0027 rx=\u002714\u0027/\u003e\u003crect x=\u002752\u0027 y=\u002716\u0027 width=\u002710\u0027 height=\u002742\u0027 rx=\u00275\u0027/\u003e\u003crect x=\u002766\u0027 y=\u00278\u0027 width=\u002710\u0027 height=\u002748\u0027 rx=\u00275\u0027/\u003e\u003crect x=\u002780\u0027 y=\u002710\u0027 width=\u002710\u0027 height=\u002746\u0027 rx=\u00275\u0027/\u003e\u003crect x=\u002794\u0027 y=\u002720\u0027 width=\u002710\u0027 height=\u002736\u0027 rx=\u00275\u0027/\u003e\u003cpath d=\u0027M52 86Q30 74 28 54q0-6 6-4 10 12 20 20\u0027/\u003e\u003ccircle cx=\u002780\u0027 cy=\u002778\u0027 r=\u002710\u0027 class=\u0027acc dash\u0027/\u003e"
+          },
+    "破":  {
+              "caption":  "a round plate with a big zigzag crack through it and a chip flying off: broken",
+              "svg":  "\u003ccircle cx=\u002776\u0027 cy=\u002758\u0027 r=\u002738\u0027/\u003e\u003ccircle cx=\u002776\u0027 cy=\u002758\u0027 r=\u002724\u0027 class=\u0027dash\u0027/\u003e\u003cpath d=\u0027M60 22l12 18-12 14 16 14-10 22\u0027 class=\u0027acc\u0027/\u003e\u003cpolygon points=\u0027122,22 140,16 134,34\u0027 class=\u0027accf\u0027/\u003e\u003cpath d=\u0027M112 30l6-4M120 44l8 2\u0027 class=\u0027acc\u0027/\u003e"
+          },
+    "困":  {
+              "caption":  "a small bird trapped inside a cage with bars: trapped",
+              "svg":  "\u003cpath d=\u0027M40 96V50a40 40 0 0 1 80 0v46z\u0027/\u003e\u003cpath d=\u0027M60 96V16M80 96V10M100 96V16\u0027/\u003e\u003cpath d=\u0027M30 96h100\u0027/\u003e\u003cellipse cx=\u002780\u0027 cy=\u002780\u0027 rx=\u002712\u0027 ry=\u00279\u0027 class=\u0027soft\u0027/\u003e\u003ccircle cx=\u002792\u0027 cy=\u002770\u0027 r=\u00275\u0027/\u003e\u003cpath d=\u0027M97 70l5 2-5 2\u0027/\u003e"
+          },
+    "遗":  {
+              "caption":  "a bag forgotten on a bench while a person walks away: to leave behind",
+              "svg":  "\u003cpath d=\u0027M16 66h72M24 66v28M80 66v28M20 46h64\u0027/\u003e\u003crect x=\u002738\u0027 y=\u002746\u0027 width=\u002734\u0027 height=\u002720\u0027 rx=\u00274\u0027 class=\u0027soft\u0027/\u003e\u003cpath d=\u0027M48 46q6-12 14 0\u0027/\u003e\u003ccircle cx=\u0027124\u0027 cy=\u002732\u0027 r=\u00277\u0027/\u003e\u003cpath d=\u0027M124 39v26M124 65l-8 26M124 65l10 26M124 46l-12 14\u0027/\u003e\u003cpath d=\u0027M100 14h40m-6-5 6 5-6 5\u0027 class=\u0027acc\u0027/\u003e"
+          },
+    "留":  {
+              "caption":  "a person staying in the doorway of a house while another walks away: to stay",
+              "svg":  "\u003cpath d=\u0027M20 100V32l32-20 32 20v68z\u0027/\u003e\u003ccircle cx=\u002752\u0027 cy=\u002756\u0027 r=\u00278\u0027/\u003e\u003cpath d=\u0027M52 64v20M52 84l-8 16M52 84l8 16M52 70l-12 10M52 70l12 10\u0027 class=\u0027acc\u0027/\u003e\u003ccircle cx=\u0027128\u0027 cy=\u002746\u0027 r=\u00277\u0027/\u003e\u003cpath d=\u0027M128 53v22M128 75l-8 20M128 75l8 20M128 58l-10 8\u0027/\u003e\u003cpath d=\u0027M112 30h32m-6-5 6 5-6 5\u0027 class=\u0027dash\u0027/\u003e"
+          },
+    "灭":  {
+              "caption":                "a lit candle, an arrow, then the same candle snuffed out with only a wisp of smoke rising: to extinguish",
+                            "svg":  "<rect x='24' y='54' width='26' height='44'/><path d='M37 54v-8'/><path d='M37 46q-12-12 0-30 12 18 0 30z' class='accf'/><path d='M60 74h34m-8-6l8 6-8 6' class='acc'/><rect x='110' y='54' width='26' height='44'/><path d='M123 54v-8'/><path d='M123 44q-12-8 0-16t0-14q4-6 10-6' class='acc'/><path d='M14 98H146'/>"
+          },
+    "影":  {
+              "caption":  "a person standing in the sun casting a long shadow on the ground",
+              "svg":  "\u003ccircle cx=\u002726\u0027 cy=\u002724\u0027 r=\u00279\u0027/\u003e\u003cpath d=\u0027M26 8v4M10 24h4M42 24h4M14 12l3 3M38 12l-3 3\u0027 /\u003e\u003ccircle cx=\u002766\u0027 cy=\u002736\u0027 r=\u00278\u0027/\u003e\u003cpath d=\u0027M66 44v26M66 70l-8 24M66 70l8 24M66 52l-12 12M66 52l12 12\u0027/\u003e\u003cpath d=\u0027M58 96H110L134 99 110 101H70z\u0027 class=\u0027soft\u0027/\u003e\u003cellipse cx=\u0027130\u0027 cy=\u002799\u0027 rx=\u00278\u0027 ry=\u00273\u0027 class=\u0027soft\u0027/\u003e"
+          },
+    "剧":  {
+              "caption":  "a smiling mask and a frowning mask: theatre drama",
+              "svg":  "\u003cpath d=\u0027M24 28h50v26q0 26-25 32-25-6-25-32z\u0027/\u003e\u003cpath d=\u0027M36 44q5-5 10 0M54 44q5-5 10 0M36 62q13 14 26 0\u0027/\u003e\u003cpath d=\u0027M86 22h50v26q0 26-25 32-25-6-25-32z\u0027 class=\u0027acc\u0027/\u003e\u003cpath d=\u0027M98 38l10 4M126 38l-10 4M98 68q13-12 26 0\u0027 class=\u0027acc\u0027/\u003e"
+          },
+    "诗":  {
+              "caption":  "a sheet with short centred lines of verse, a flower and a moon: a poem",
+              "svg":  "\u003crect x=\u002738\u0027 y=\u002710\u0027 width=\u002780\u0027 height=\u002788\u0027 rx=\u00274\u0027/\u003e\u003cpath d=\u0027M70 26h20M64 38h32M72 50h16M62 62h36\u0027/\u003e\u003ccircle cx=\u002780\u0027 cy=\u002782\u0027 r=\u00274\u0027 class=\u0027acc\u0027/\u003e\u003cpath d=\u0027M80 78v-4M80 86v4M76 82h-4M84 82h4\u0027 class=\u0027acc\u0027/\u003e\u003cpath d=\u0027M138 22q-14 6-6 20 10-4 6-20z\u0027 class=\u0027acc\u0027/\u003e\u003ccircle cx=\u002724\u0027 cy=\u002770\u0027 r=\u00273\u0027 class=\u0027f\u0027/\u003e"
+          },
+    "艺":  {
+              "caption":  "a painter\u0027s palette with colour blobs and a brush: art / skill",
+              "svg":  "\u003cpath d=\u0027M26 60q0-34 50-40 44 0 56 28 4 20-14 22-14 0-14 12-2 16-26 14-52-2-52-36z\u0027/\u003e\u003ccircle cx=\u002748\u0027 cy=\u002752\u0027 r=\u00276\u0027 class=\u0027f\u0027/\u003e\u003ccircle cx=\u002764\u0027 cy=\u002736\u0027 r=\u00276\u0027 class=\u0027accf\u0027/\u003e\u003ccircle cx=\u002788\u0027 cy=\u002734\u0027 r=\u00276\u0027 class=\u0027f\u0027/\u003e\u003ccircle cx=\u002758\u0027 cy=\u002778\u0027 r=\u00276\u0027/\u003e\u003cpath d=\u0027M104 74L144 22\u0027 class=\u0027acc\u0027/\u003e\u003cpath d=\u0027M98 82l6-8\u0027 class=\u0027f\u0027/\u003e"
+          },
+    "画":  {
+              "caption":  "an easel with a canvas showing a mountain landscape and a brush painting it: to draw",
+              "svg":  "\u003crect x=\u002736\u0027 y=\u002712\u0027 width=\u002780\u0027 height=\u002756\u0027/\u003e\u003cpath d=\u0027M40 60l24-26 16 18 12-12 20 20\u0027/\u003e\u003ccircle cx=\u002798\u0027 cy=\u002726\u0027 r=\u00276\u0027 class=\u0027acc\u0027/\u003e\u003cpath d=\u0027M56 98l10-30M96 98L86 68M76 68v30\u0027/\u003e\u003cpath d=\u0027M146 24L122 50\u0027 class=\u0027acc\u0027/\u003e\u003cpath d=\u0027M122 50l-6 6\u0027 class=\u0027f\u0027/\u003e"
+          },
+    "跑":  {
+              "caption":  "a runner leaning forward at speed with motion lines behind: to run",
+              "svg":  "\u003ccircle cx=\u002784\u0027 cy=\u002724\u0027 r=\u00278\u0027/\u003e\u003cpath d=\u0027M82 33l-4 28M80 40l18 10 10-8M80 42l-18 8-8-8M78 61l22 14-4 22M78 61l-18 14-18 4\u0027/\u003e\u003cpath d=\u0027M14 40h24M10 56h22M16 72h20\u0027 class=\u0027acc\u0027/\u003e\u003cpath d=\u0027M30 100h112\u0027/\u003e"
+          },
+    "飞":  {
+              "caption":                "a bird in mid-flight with one wing raised, a forked tail, speed lines and a cloud: to fly",
+                            "svg":  "<path d='M54 66Q72 48 102 54Q114 56 118 66Q104 78 82 76Q64 76 54 66z' class='soft'/><path d='M54 66Q72 48 102 54Q114 56 118 66Q104 78 82 76Q64 76 54 66z'/><path d='M54 66L28 58M54 66L30 74'/><circle cx='110' cy='48' r='9'/><circle cx='112' cy='46' r='2' class='f'/><path d='M118 46l14 5-14 5'/><path d='M74 56Q70 26 40 12Q44 40 56 62z' class='soft'/><path d='M74 56Q70 26 40 12Q44 40 56 62z'/><path d='M96 96q4-10 14-6 4-8 14-2 8-2 8 8z' class='acc'/><path d='M14 84h22M20 96h18' class='acc dash'/>"
+          },
+    "跳":  {
+              "caption":  "a frog leaping in an arc from one lily pad to another: to jump",
+              "svg":  "\u003cellipse cx=\u002736\u0027 cy=\u002794\u0027 rx=\u002722\u0027 ry=\u00276\u0027/\u003e\u003cellipse cx=\u0027126\u0027 cy=\u002794\u0027 rx=\u002722\u0027 ry=\u00276\u0027/\u003e\u003cellipse cx=\u002780\u0027 cy=\u002746\u0027 rx=\u002722\u0027 ry=\u002715\u0027/\u003e\u003ccircle cx=\u002770\u0027 cy=\u002730\u0027 r=\u00275\u0027/\u003e\u003ccircle cx=\u002790\u0027 cy=\u002730\u0027 r=\u00275\u0027/\u003e\u003ccircle cx=\u002770\u0027 cy=\u002730\u0027 r=\u00271.5\u0027 class=\u0027f\u0027/\u003e\u003ccircle cx=\u002790\u0027 cy=\u002730\u0027 r=\u00271.5\u0027 class=\u0027f\u0027/\u003e\u003cpath d=\u0027M62 52l-18 20 10 2M98 52l14 18M72 50q8 6 16 0\u0027/\u003e\u003cpath d=\u0027M44 80Q60 50 66 62\u0027 class=\u0027acc dash\u0027/\u003e\u003cpath d=\u0027M96 70Q114 56 120 82\u0027 class=\u0027acc dash\u0027/\u003e"
+          },
+    "逃":  {
+              "caption":                "a person running through a gap in a broken brick wall toward freedom, with an arrow: to escape",
+                            "svg":  "<polygon points='14,14 38,14 30,34 40,54 30,74 38,100 14,100'/><polygon points='90,14 114,14 114,100 90,100 98,74 88,54 98,34'/><path d='M14 34h14M14 54h16M14 74h14M104 34h10M100 54h14M104 74h10'/><circle cx='66' cy='34' r='7'/><path d='M64 42L58 68M58 68L76 80 72 98M58 68L46 82 50 98M62 50L80 44M62 50L48 58'/><path d='M120 56h26m-8-6l8 6-8 6' class='acc'/>"
+          },
+    "追":  {
+              "caption":  "a cat running after a mouse that is scurrying ahead: to chase",
+              "svg":  "\u003cellipse cx=\u002740\u0027 cy=\u002762\u0027 rx=\u002720\u0027 ry=\u002712\u0027/\u003e\u003ccircle cx=\u002766\u0027 cy=\u002752\u0027 r=\u002710\u0027/\u003e\u003cpath d=\u0027M60 44l2-8 6 6M70 42l4-7 2 9\u0027/\u003e\u003cpath d=\u0027M20 58q-12-14 0-24M30 72l-4 14M52 72l8 12\u0027/\u003e\u003ccircle cx=\u002770\u0027 cy=\u002751\u0027 r=\u00271.5\u0027 class=\u0027f\u0027/\u003e\u003cellipse cx=\u0027122\u0027 cy=\u002784\u0027 rx=\u002712\u0027 ry=\u00277\u0027 class=\u0027soft\u0027/\u003e\u003ccircle cx=\u0027130\u0027 cy=\u002776\u0027 r=\u00274\u0027/\u003e\u003cpath d=\u0027M110 84q-16 0-20 10M134 84l6 2\u0027/\u003e\u003cpath d=\u0027M82 34h32m-6-5 6 5-6 5\u0027 class=\u0027acc\u0027/\u003e"
+          },
+    "丽":  {
+              "caption":  "a blooming five-petal flower with a stem, leaf and sparkles: beautiful",
+              "svg":  "\u003ccircle cx=\u002780\u0027 cy=\u002736\u0027 r=\u002710\u0027/\u003e\u003ccircle cx=\u002795\u0027 cy=\u002747\u0027 r=\u002710\u0027/\u003e\u003ccircle cx=\u002789\u0027 cy=\u002765\u0027 r=\u002710\u0027/\u003e\u003ccircle cx=\u002771\u0027 cy=\u002765\u0027 r=\u002710\u0027/\u003e\u003ccircle cx=\u002765\u0027 cy=\u002747\u0027 r=\u002710\u0027/\u003e\u003ccircle cx=\u002780\u0027 cy=\u002752\u0027 r=\u00276\u0027 class=\u0027f\u0027/\u003e\u003cpath d=\u0027M80 76V98M80 92q-16-2-20-14 14 0 20 14\u0027/\u003e\u003cpath d=\u0027M124 22v12M118 28h12M32 28v8M28 32h8\u0027 class=\u0027acc\u0027/\u003e"
+          },
+    "善":  {
+              "caption":                "a person holding an umbrella over a small child in the rain, with a heart between them: kind, caring",
+                            "svg":  "<path d='M22 44Q22 14 70 14T118 44Q106 36 94 44 82 36 70 44 58 36 46 44 34 36 22 44z'/><path d='M70 44V98q0 4-6 4'/><circle cx='46' cy='56' r='8'/><path d='M46 64v20M46 84l-8 16M46 84l8 16M46 70L70 64'/><circle cx='94' cy='76' r='6'/><path d='M94 82v10M94 92l-5 10M94 92l5 10M94 86l-10 6'/><path d='M94 54c-2-5-9-2-6 2l6 6 6-6c3-4-4-7-6-2z' class='accf'/><path d='M130 18l-4 12M142 32l-4 12M132 52l-4 12M16 62l-3 10M20 82l-3 10' class='acc'/>"
+          },
+    "良":  {
+              "caption":  "a hand giving a thumbs-up with a tick mark: good",
+              "svg":  "\u003crect x=\u002744\u0027 y=\u002758\u0027 width=\u002754\u0027 height=\u002738\u0027 rx=\u00278\u0027/\u003e\u003crect x=\u002750\u0027 y=\u002722\u0027 width=\u002716\u0027 height=\u002742\u0027 rx=\u00278\u0027/\u003e\u003cpath d=\u0027M44 72h54M44 84h54\u0027/\u003e\u003cpath d=\u0027M26 58h14v38H26z\u0027/\u003e\u003cpath d=\u0027M112 36l8 8 16-18\u0027 class=\u0027acc\u0027/\u003e"
+          },
+    "优":  {
+              "caption":  "a first-prize medal with a star and ribbons: excellent",
+              "svg":  "\u003cpath d=\u0027M58 12l22 34M102 12L80 46\u0027 class=\u0027acc\u0027/\u003e\u003ccircle cx=\u002780\u0027 cy=\u002768\u0027 r=\u002728\u0027/\u003e\u003cpolygon points=\u002780,50 85,62 98,62 88,70 92,84 80,76 68,84 72,70 62,62 75,62\u0027 class=\u0027f\u0027/\u003e"
+          },
+    "恶":  {
+              "caption":  "a snarling devil face with horns, angry eyes and fangs: evil",
+              "svg":  "\u003ccircle cx=\u002780\u0027 cy=\u002758\u0027 r=\u002730\u0027/\u003e\u003cpath d=\u0027M58 36L52 14l16 14M102 36l6-22-16 14\u0027/\u003e\u003cpath d=\u0027M60 50l14 6M100 50l-14 6\u0027/\u003e\u003ccircle cx=\u002770\u0027 cy=\u002758\u0027 r=\u00272.5\u0027 class=\u0027f\u0027/\u003e\u003ccircle cx=\u002790\u0027 cy=\u002758\u0027 r=\u00272.5\u0027 class=\u0027f\u0027/\u003e\u003cpath d=\u0027M60 74q20 14 40 0\u0027/\u003e\u003cpath d=\u0027M68 80l3 8 3-6M92 80l-3 8-3-6\u0027 class=\u0027acc\u0027/\u003e"
+          },
+    "炮":  {
+              "caption":  "a cannon on a wheel firing a cannonball with smoke: cannon",
+              "svg":  "\u003ccircle cx=\u002756\u0027 cy=\u002778\u0027 r=\u002716\u0027/\u003e\u003cpath d=\u0027M56 62v32M40 78h32\u0027/\u003e\u003cg transform=\u0027rotate(-20 60 56)\u0027\u003e\u003crect x=\u002744\u0027 y=\u002744\u0027 width=\u002770\u0027 height=\u002722\u0027 rx=\u00278\u0027/\u003e\u003c/g\u003e\u003ccircle cx=\u0027130\u0027 cy=\u002724\u0027 r=\u00277\u0027 class=\u0027f\u0027/\u003e\u003cpath d=\u0027M114 40l10 4M110 26l6-8\u0027 class=\u0027acc\u0027/\u003e\u003cpath d=\u0027M120 28l-6 2\u0027 class=\u0027dash\u0027/\u003e\u003cpath d=\u0027M14 98h132\u0027/\u003e"
+          },
+    "枪":  {
+              "caption":  "a pistol seen from the side with barrel, grip and trigger: gun",
+              "svg":  "\u003crect x=\u002728\u0027 y=\u002734\u0027 width=\u002794\u0027 height=\u002718\u0027 rx=\u00273\u0027/\u003e\u003cpath d=\u0027M28 52h54v10H28z\u0027/\u003e\u003cpath d=\u0027M68 62L58 96h22l8-34\u0027/\u003e\u003cpath d=\u0027M96 52q0 14-12 14\u0027/\u003e\u003cpath d=\u0027M112 34v-5h6v5\u0027/\u003e\u003cpath d=\u0027M136 40h10M136 48h8\u0027 class=\u0027acc\u0027/\u003e"
+          },
+    "剑":  {
+              "caption":  "an upright sword with a pointed blade, crossguard and pommel",
+              "svg":  "\u003cpath d=\u0027M82 8l9 10v50H73V18z\u0027/\u003e\u003cpath d=\u0027M82 22v44\u0027 class=\u0027acc\u0027/\u003e\u003cpath d=\u0027M54 68h56\u0027/\u003e\u003crect x=\u002776\u0027 y=\u002768\u0027 width=\u002712\u0027 height=\u002720\u0027/\u003e\u003ccircle cx=\u002782\u0027 cy=\u002794\u0027 r=\u00275\u0027/\u003e"
+          },
+    "弹":  {
+              "caption":  "a single bullet: a pointed tip on a cartridge casing with a rim",
+              "svg":  "\u003cpath d=\u0027M64 52V38q0-24 16-28 16 4 16 28v14\u0027/\u003e\u003cpath d=\u0027M64 52h32v44H64z\u0027/\u003e\u003cpath d=\u0027M60 96h40\u0027/\u003e\u003cpath d=\u0027M64 60h32\u0027 class=\u0027acc\u0027/\u003e\u003cpath d=\u0027M120 28v12M114 34h12M34 70v8M30 74h8\u0027 class=\u0027acc\u0027/\u003e"
+          },
+    "射":  {
+              "caption":  "a drawn bow with an arrow flying toward a target: to shoot",
+              "svg":  "\u003cpath d=\u0027M44 12q-30 42 0 86\u0027/\u003e\u003cpath d=\u0027M44 12L70 55 44 98\u0027 class=\u0027acc\u0027/\u003e\u003cpath d=\u0027M70 55H118m-8-5 8 5-8 5M70 55l-8-6M70 55l-8 6\u0027/\u003e\u003ccircle cx=\u0027134\u0027 cy=\u002755\u0027 r=\u002714\u0027/\u003e\u003ccircle cx=\u0027134\u0027 cy=\u002755\u0027 r=\u00276\u0027/\u003e"
+          },
+    "球":  {
+              "caption":  "a basketball-style ball with seam lines and a shadow beneath: ball",
+              "svg":  "\u003ccircle cx=\u002780\u0027 cy=\u002754\u0027 r=\u002736\u0027/\u003e\u003cpath d=\u0027M44 54h72M80 18v72\u0027/\u003e\u003cpath d=\u0027M56 28q18 26 0 52M104 28q-18 26 0 52\u0027/\u003e\u003cellipse cx=\u002780\u0027 cy=\u002798\u0027 rx=\u002728\u0027 ry=\u00274\u0027 class=\u0027soft\u0027/\u003e"
+          },
+    "板":  {
+              "caption":  "a wooden plank with wavy grain, a knot and nails at the corners: board",
+              "svg":  "\u003crect x=\u002714\u0027 y=\u002732\u0027 width=\u0027132\u0027 height=\u002742\u0027 rx=\u00273\u0027/\u003e\u003cpath d=\u0027M30 46q20-6 40 0t40 0M34 62q20 6 40 0t30 0\u0027/\u003e\u003ccircle cx=\u0027122\u0027 cy=\u002754\u0027 r=\u00275\u0027/\u003e\u003ccircle cx=\u002722\u0027 cy=\u002740\u0027 r=\u00272\u0027 class=\u0027f\u0027/\u003e\u003ccircle cx=\u002722\u0027 cy=\u002766\u0027 r=\u00272\u0027 class=\u0027f\u0027/\u003e\u003ccircle cx=\u0027138\u0027 cy=\u002740\u0027 r=\u00272\u0027 class=\u0027f\u0027/\u003e\u003ccircle cx=\u0027138\u0027 cy=\u002766\u0027 r=\u00272\u0027 class=\u0027f\u0027/\u003e\u003cpath d=\u0027M20 84h120\u0027 class=\u0027soft\u0027/\u003e"
+          },
+    "钟":  {
+              "caption":  "a ringing bell with a clapper and swing marks on both sides: bell / clock",
+              "svg":  "\u003cpath d=\u0027M50 78q4-12 4-30 0-24 26-24t26 24q0 18 4 30z\u0027/\u003e\u003cpath d=\u0027M44 78h72\u0027/\u003e\u003ccircle cx=\u002780\u0027 cy=\u002788\u0027 r=\u00276\u0027 class=\u0027f\u0027/\u003e\u003cpath d=\u0027M80 24V12\u0027/\u003e\u003cpath d=\u0027M28 44q-8 14 0 28M20 36q-14 20 0 44M132 44q8 14 0 28M140 36q14 20 0 44\u0027 class=\u0027acc\u0027/\u003e"
+          },
+    "宝":  {
+              "caption":  "an open treasure chest with a big gem and sparkles: treasure",
+              "svg":  "\u003crect x=\u002728\u0027 y=\u002762\u0027 width=\u0027104\u0027 height=\u002736\u0027/\u003e\u003cpath d=\u0027M32 62L44 32h72l12 30\u0027/\u003e\u003cpolygon points=\u002780,30 94,42 80,58 66,42\u0027 class=\u0027accf\u0027/\u003e\u003ccircle cx=\u002780\u0027 cy=\u002778\u0027 r=\u00274\u0027 class=\u0027f\u0027/\u003e\u003cpath d=\u0027M28 76h104\u0027/\u003e\u003cpath d=\u0027M140 24v12M134 30h12M20 30v8M16 34h8\u0027 class=\u0027acc\u0027/\u003e"
+          },
+    "角":  {
+              "caption":  "a right-angle corner marked with a square, beside a curved animal horn: corner / horn",
+              "svg":  "\u003cpath d=\u0027M20 24V92H84\u0027/\u003e\u003cpath d=\u0027M20 76h16v16\u0027 class=\u0027acc\u0027/\u003e\u003cpath d=\u0027M104 96q-2-34 20-52 10-6 20-2-12 6-18 20-6 14-6 34z\u0027/\u003e\u003cpath d=\u0027M110 82h22\u0027 class=\u0027acc\u0027/\u003e"
+          },
+    "赶":  {
+              "caption":  "a person running to catch a departing bus, with a clock overhead: to hurry / catch up",
+              "svg":  "\u003crect x=\u002778\u0027 y=\u002734\u0027 width=\u002764\u0027 height=\u002736\u0027 rx=\u00276\u0027/\u003e\u003cpath d=\u0027M86 44h12v12H86M104 44h12v12h-12M122 44h12v12h-12\u0027/\u003e\u003ccircle cx=\u002794\u0027 cy=\u002772\u0027 r=\u00276\u0027/\u003e\u003ccircle cx=\u0027126\u0027 cy=\u002772\u0027 r=\u00276\u0027/\u003e\u003cpath d=\u0027M70 44h-8M72 58h-12\u0027 class=\u0027acc\u0027/\u003e\u003ccircle cx=\u002728\u0027 cy=\u002742\u0027 r=\u00277\u0027/\u003e\u003cpath d=\u0027M30 49l8 22M38 71l16 12v12M38 71l-14 8-12 6M33 54l14-8M33 54l-12 6\u0027/\u003e\u003cpath d=\u0027M10 100h140\u0027/\u003e"
+          },
+    "游":  {
+              "caption":  "a swimmer with one arm stroking forward through the waves: to swim",
+              "svg":  "\u003ccircle cx=\u002776\u0027 cy=\u002756\u0027 r=\u00278\u0027/\u003e\u003cpath d=\u0027M84 56q14-16 26-6M68 60q-14-6-20 2\u0027/\u003e\u003cpath d=\u0027M14 74q10-8 20 0t20 0t20 0t20 0t20 0t20 0\u0027/\u003e\u003cpath d=\u0027M14 90q10-8 20 0t20 0t20 0t20 0t20 0t20 0\u0027/\u003e\u003cpath d=\u0027M40 62l-6-8M46 60l-2-10\u0027 class=\u0027acc\u0027/\u003e"
+          },
+    "冲":  {
+              "caption":  "a tap with a strong jet of water flushing into a cup with splashes: to flush / rinse",
+              "svg":  "\u003cpath d=\u0027M14 22h50q16 0 16 16v6\u0027/\u003e\u003cpath d=\u0027M72 44h16\u0027/\u003e\u003cpath d=\u0027M30 22v-8M22 14h16\u0027/\u003e\u003cpath d=\u0027M74 48v32M80 48v32M86 48v32\u0027 class=\u0027acc\u0027/\u003e\u003cpath d=\u0027M54 84h52l-6 16H60z\u0027/\u003e\u003cpath d=\u0027M48 80l-10-6M112 80l10-6M60 76l-6-10M100 76l6-10\u0027 class=\u0027acc\u0027/\u003e"
+          },
+    "摇":  {
+              "caption":  "a maraca being shaken with motion arcs on both sides: to shake",
+              "svg":  "\u003cellipse cx=\u002780\u0027 cy=\u002738\u0027 rx=\u002720\u0027 ry=\u002724\u0027/\u003e\u003cpath d=\u0027M62 38q18 8 36 0\u0027/\u003e\u003cpath d=\u0027M80 62v36\u0027/\u003e\u003ccircle cx=\u002774\u0027 cy=\u002726\u0027 r=\u00272\u0027 class=\u0027f\u0027/\u003e\u003ccircle cx=\u002788\u0027 cy=\u002730\u0027 r=\u00272\u0027 class=\u0027f\u0027/\u003e\u003ccircle cx=\u002780\u0027 cy=\u002748\u0027 r=\u00272\u0027 class=\u0027f\u0027/\u003e\u003cpath d=\u0027M44 30q-10 14 0 28M36 24q-16 20 0 40M116 30q10 14 0 28M124 24q16 20 0 40\u0027 class=\u0027acc\u0027/\u003e"
+          },
+    "予":  {
+              "caption":  "one person handing a wrapped gift across to another person: to give",
+              "svg":  "\u003ccircle cx=\u002728\u0027 cy=\u002736\u0027 r=\u00278\u0027/\u003e\u003cpath d=\u0027M28 44v28M28 72l-8 22M28 72l8 22M28 52L62 62\u0027/\u003e\u003ccircle cx=\u0027132\u0027 cy=\u002736\u0027 r=\u00278\u0027/\u003e\u003cpath d=\u0027M132 44v28M132 72l-8 22M132 72l8 22M132 52L98 62\u0027/\u003e\u003crect x=\u002762\u0027 y=\u002756\u0027 width=\u002736\u0027 height=\u002728\u0027/\u003e\u003cpath d=\u0027M80 56v28M62 66h36\u0027/\u003e\u003cpath d=\u0027M80 56q-10-12-12-2 2 8 12 2 10 6 12-2-2-10-12 2z\u0027 class=\u0027acc\u0027/\u003e"
+          },
+    "幸":  {
+              "caption":  "a four-leaf clover with sparkles: good luck / fortunate",
+              "svg":  "\u003ccircle cx=\u002770\u0027 cy=\u002740\u0027 r=\u002711\u0027/\u003e\u003ccircle cx=\u002790\u0027 cy=\u002740\u0027 r=\u002711\u0027/\u003e\u003ccircle cx=\u002770\u0027 cy=\u002760\u0027 r=\u002711\u0027/\u003e\u003ccircle cx=\u002790\u0027 cy=\u002760\u0027 r=\u002711\u0027/\u003e\u003cpath d=\u0027M80 52Q76 80 92 98\u0027/\u003e\u003cpath d=\u0027M124 24v14M117 31h14M32 70v8M28 74h8\u0027 class=\u0027acc\u0027/\u003e"
+          },
+    "福":  {
+              "caption":                "a rainbow arching over a cloud and ending in a pot of gold coins, with sparkles: good fortune",
+                            "svg":  "<path d='M18 92A48 48 0 0 1 114 92'/><path d='M30 92A36 36 0 0 1 102 92' class='acc'/><path d='M42 92A24 24 0 0 1 90 92'/><path d='M10 100q-4-10 8-10 2-10 16-6 10 0 10 12z'/><path d='M120 84h26q2 16-13 16t-13-16z'/><path d='M116 84h34'/><circle cx='126' cy='78' r='4' class='accf'/><circle cx='134' cy='75' r='4' class='accf'/><circle cx='142' cy='78' r='4' class='accf'/><path d='M126 24v12M120 30h12M32 28v8M28 32h8' class='acc'/>"
+          },
+    "吉":  {
+              "caption":  "a horseshoe with nail holes and stars: lucky",
+              "svg":  "\u003cpath d=\u0027M42 94V54a38 38 0 0 1 76 0v40h-16V54a22 22 0 0 0-44 0v40z\u0027/\u003e\u003ccircle cx=\u002750\u0027 cy=\u002784\u0027 r=\u00272.5\u0027 class=\u0027f\u0027/\u003e\u003ccircle cx=\u002750\u0027 cy=\u002770\u0027 r=\u00272.5\u0027 class=\u0027f\u0027/\u003e\u003ccircle cx=\u0027110\u0027 cy=\u002784\u0027 r=\u00272.5\u0027 class=\u0027f\u0027/\u003e\u003ccircle cx=\u0027110\u0027 cy=\u002770\u0027 r=\u00272.5\u0027 class=\u0027f\u0027/\u003e\u003cpath d=\u0027M138 18v10M133 23h10M22 22v8M18 26h8\u0027 class=\u0027acc\u0027/\u003e"
+          },
+    "恩":  {
+              "caption":  "the sun shining kindly on a small seedling with a heart: kindness / favour",
+              "svg":  "\u003ccircle cx=\u0027116\u0027 cy=\u002726\u0027 r=\u002712\u0027/\u003e\u003cpath d=\u0027M104 44L76 66\u0027 class=\u0027acc dash\u0027/\u003e\u003cpath d=\u0027M60 98V70M60 80q-16-2-18-16 14 0 18 16M60 74q14-2 18-18-14 2-18 18\u0027/\u003e\u003cpath d=\u0027M30 98h64\u0027/\u003e\u003cpath d=\u0027M44 38c-4-8-14-2-8 6l8 8 8-8c6-8-4-14-8-6z\u0027 class=\u0027acc\u0027/\u003e"
+          },
+    "谢":  {
+              "caption":  "a person with hands pressed together in a respectful gesture and a heart above: to thank",
+              "svg":  "\u003ccircle cx=\u002776\u0027 cy=\u002730\u0027 r=\u00279\u0027/\u003e\u003cpath d=\u0027M76 39v34M76 73l-10 26M76 73l10 26M76 46l-16 12 16 6M76 46l16 12-16 6\u0027/\u003e\u003ccircle cx=\u002776\u0027 cy=\u002762\u0027 r=\u00273\u0027 class=\u0027f\u0027/\u003e\u003cpath d=\u0027M112 36c-4-8-14-2-8 6l8 8 8-8c6-8-4-14-8-6z\u0027 class=\u0027acc\u0027/\u003e\u003cpath d=\u0027M104 64q10 10 0 22\u0027 class=\u0027acc dash\u0027/\u003e"
+          },
+    "呼":  {
+              "caption":  "a person with a cupped hand calling out, sound waves travelling to a distant person: to call",
+              "svg":  "\u003ccircle cx=\u002728\u0027 cy=\u002750\u0027 r=\u002710\u0027/\u003e\u003cpath d=\u0027M28 60v32M28 70l12-14 10-4M28 92l-8 8M28 92l10 8\u0027/\u003e\u003cpath d=\u0027M60 44q10 10 0 22M72 36q16 18 0 38M84 28q22 26 0 54\u0027 class=\u0027acc\u0027/\u003e\u003ccircle cx=\u0027132\u0027 cy=\u002758\u0027 r=\u00276\u0027/\u003e\u003cpath d=\u0027M132 64v22M132 70l-10-6M132 86l-6 12M132 86l6 12\u0027/\u003e"
+          },
+    "词":  {
+              "caption":  "a speech bubble containing a single word tile: a word",
+              "svg":  "\u003cpath d=\u0027M30 16h100q10 0 10 10v34q0 10-10 10H80L64 86V70H30q-10 0-10-10V26q0-10 10-10z\u0027/\u003e\u003crect x=\u002754\u0027 y=\u002730\u0027 width=\u002752\u0027 height=\u002720\u0027 rx=\u00274\u0027 class=\u0027soft\u0027/\u003e\u003crect x=\u002754\u0027 y=\u002730\u0027 width=\u002752\u0027 height=\u002720\u0027 rx=\u00274\u0027 class=\u0027acc\u0027/\u003e\u003cpath d=\u0027M62 40h36\u0027 class=\u0027acc\u0027/\u003e"
+          },
+    "句":  {
+              "caption":  "a row of word blocks ending in a full stop, bracketed as one sentence",
+              "svg":  "\u003crect x=\u002714\u0027 y=\u002738\u0027 width=\u002722\u0027 height=\u002718\u0027/\u003e\u003crect x=\u002740\u0027 y=\u002738\u0027 width=\u002714\u0027 height=\u002718\u0027/\u003e\u003crect x=\u002758\u0027 y=\u002738\u0027 width=\u002730\u0027 height=\u002718\u0027/\u003e\u003crect x=\u002792\u0027 y=\u002738\u0027 width=\u002718\u0027 height=\u002718\u0027/\u003e\u003crect x=\u0027114\u0027 y=\u002738\u0027 width=\u002716\u0027 height=\u002718\u0027/\u003e\u003ccircle cx=\u0027140\u0027 cy=\u002752\u0027 r=\u00273\u0027 class=\u0027f\u0027/\u003e\u003cpath d=\u0027M14 70v10h126V70\u0027 class=\u0027acc\u0027/\u003e"
+          },
+    "笔":  {
+              "caption":  "a pencil and an upright writing brush side by side: pen / brush",
+              "svg":  "\u003cpath d=\u0027M102 22l10 10-52 52-14 4 4-14z\u0027/\u003e\u003cpath d=\u0027M96 28l10 10\u0027/\u003e\u003cpath d=\u0027M126 12V66\u0027 class=\u0027acc\u0027/\u003e\u003cpath d=\u0027M120 66h12v8h-12z\u0027 class=\u0027acc\u0027/\u003e\u003cpath d=\u0027M120 74q0 16 6 26 6-10 6-26z\u0027 class=\u0027accf\u0027/\u003e\u003cpath d=\u0027M38 98h44\u0027 class=\u0027dash\u0027/\u003e"
+          },
+    "著":  {
+              "caption":  "an open book with a feather quill writing and a star for a notable work: to write",
+              "svg":  "\u003cpath d=\u0027M20 32q30-10 60 4 30-14 60-4v56q-30-10-60 4-30-14-60-4z\u0027/\u003e\u003cpath d=\u0027M80 36v56\u0027/\u003e\u003cpath d=\u0027M32 46q18-4 36 2M32 58q18-4 36 2M92 48q18-6 36-2M92 60q18-6 36-2\u0027/\u003e\u003cpath d=\u0027M140 10L102 62\u0027/\u003e\u003cpath d=\u0027M140 10q-18 6-30 36 24-6 30-36z\u0027 class=\u0027acc\u0027/\u003e\u003cpolygon points=\u002734,6 36,12 42,12 37,16 39,22 34,18 29,22 31,16 26,12 32,12\u0027 class=\u0027accf\u0027/\u003e"
+          },
+    "痛":  {
+              "caption":  "a face wincing in pain with a lightning bolt of pain striking: ache / pain",
+              "svg":  "\u003ccircle cx=\u002768\u0027 cy=\u002758\u0027 r=\u002728\u0027/\u003e\u003cpath d=\u0027M54 50l8 4-8 4M84 50l-8 4 8 4\u0027/\u003e\u003cpath d=\u0027M58 74q5-6 10 0t10 0\u0027/\u003e\u003cpolygon points=\u0027122,12 102,44 116,44 108,76 136,40 122,40 132,12\u0027 class=\u0027accf\u0027/\u003e\u003cpath d=\u0027M24 30l10 10M34 30L24 40\u0027 class=\u0027acc\u0027/\u003e"
+          },
+    "健":  {
+              "caption":  "a person lifting a heavy barbell overhead: strong and healthy",
+              "svg":  "\u003ccircle cx=\u002780\u0027 cy=\u002746\u0027 r=\u00278\u0027/\u003e\u003cpath d=\u0027M80 54v26M80 80l-10 20M80 80l10 20M80 60l-20-22M80 60l20-22\u0027/\u003e\u003cpath d=\u0027M34 30h92\u0027 class=\u0027acc\u0027/\u003e\u003crect x=\u002730\u0027 y=\u002720\u0027 width=\u00276\u0027 height=\u002720\u0027 class=\u0027accf\u0027/\u003e\u003crect x=\u002724\u0027 y=\u002724\u0027 width=\u00276\u0027 height=\u002712\u0027 class=\u0027accf\u0027/\u003e\u003crect x=\u0027124\u0027 y=\u002720\u0027 width=\u00276\u0027 height=\u002720\u0027 class=\u0027accf\u0027/\u003e\u003crect x=\u0027130\u0027 y=\u002724\u0027 width=\u00276\u0027 height=\u002712\u0027 class=\u0027accf\u0027/\u003e"
+          },
+    "康":  {
+              "caption":  "a healthy heart with a steady heartbeat line across it: health",
+              "svg":  "\u003cpath d=\u0027M80 94L34 52q-10-18 8-28 14-6 24 8l14 14 14-14q10-14 24-8 18 10 8 28z\u0027/\u003e\u003cpath d=\u0027M30 58h24l8-16 12 32 10-24h36\u0027 class=\u0027acc\u0027/\u003e\u003cpath d=\u0027M136 14v12M130 20h12M20 14v12M14 20h12\u0027 class=\u0027acc\u0027/\u003e"
+          },
+    "毒":  {
+              "caption":  "a poison bottle with a skull on its label and venom drops: poison",
+              "svg":  "\u003cpath d=\u0027M70 14h20v8H70z\u0027/\u003e\u003cpath d=\u0027M64 22h32v14q16 6 16 24v26q0 12-12 12H60q-12 0-12-12V60q0-18 16-24z\u0027/\u003e\u003ccircle cx=\u002780\u0027 cy=\u002756\u0027 r=\u002710\u0027/\u003e\u003ccircle cx=\u002776\u0027 cy=\u002754\u0027 r=\u00272.5\u0027 class=\u0027f\u0027/\u003e\u003ccircle cx=\u002784\u0027 cy=\u002754\u0027 r=\u00272.5\u0027 class=\u0027f\u0027/\u003e\u003cpath d=\u0027M74 66h12v6H74z\u0027/\u003e\u003cpath d=\u0027M66 78l28 10M94 78L66 88\u0027/\u003e\u003cpath d=\u0027M130 40c-6 8-6 14 0 14s6-6 0-14zM26 48c-6 8-6 14 0 14s6-6 0-14z\u0027 class=\u0027accf\u0027/\u003e"
+          },
+    "养":  {
+              "caption":  "two chicks feeding on grain from a bowl, being raised with care: to raise / nourish",
+              "svg":  "\u003cpath d=\u0027M50 80h60q0 14-30 14T50 80z\u0027/\u003e\u003ccircle cx=\u002770\u0027 cy=\u002776\u0027 r=\u00272\u0027 class=\u0027f\u0027/\u003e\u003ccircle cx=\u002780\u0027 cy=\u002774\u0027 r=\u00272\u0027 class=\u0027f\u0027/\u003e\u003ccircle cx=\u002790\u0027 cy=\u002776\u0027 r=\u00272\u0027 class=\u0027f\u0027/\u003e\u003ccircle cx=\u002734\u0027 cy=\u002772\u0027 r=\u002712\u0027/\u003e\u003ccircle cx=\u002740\u0027 cy=\u002754\u0027 r=\u00278\u0027/\u003e\u003cpath d=\u0027M48 54l6 2-6 2M32 84v8M38 84v8\u0027/\u003e\u003ccircle cx=\u0027126\u0027 cy=\u002772\u0027 r=\u002712\u0027/\u003e\u003ccircle cx=\u0027120\u0027 cy=\u002754\u0027 r=\u00278\u0027/\u003e\u003cpath d=\u0027M112 54l-6 2 6 2M122 84v8M128 84v8\u0027/\u003e\u003cpath d=\u0027M80 36c-4-8-14-2-8 6l8 8 8-8c6-8-4-14-8-6z\u0027 class=\u0027acc\u0027/\u003e"
+          },
+    "岸":  {
+              "caption":  "waves meeting a sloping shoreline with grass and a palm tree: shore",
+              "svg":  "\u003cpath d=\u0027M150 100V52Q120 46 100 62 84 74 76 100\u0027/\u003e\u003cpath d=\u0027M108 54l-2-8M116 52v-10M124 51l2-9\u0027/\u003e\u003cpath d=\u0027M130 50q-4-14 2-28M132 22q-14-8-24 2M132 22q10-10 16-4M132 22q-6-10 0-14\u0027 class=\u0027acc\u0027/\u003e\u003cpath d=\u0027M14 78q8-6 16 0t16 0t16 0M14 92q8-6 16 0t16 0t16 0\u0027/\u003e"
+          },
+    "港":  {
+              "caption":  "a ship moored between two harbour piers with a lighthouse on one side: harbour",
+              "svg":  "\u003cpath d=\u0027M10 70h46v10H10z\u0027/\u003e\u003cpath d=\u0027M110 70h40v10h-40z\u0027/\u003e\u003cpath d=\u0027M60 66h42l-8 14H68z\u0027/\u003e\u003cpath d=\u0027M72 66V52h16v14M86 52V38l10 6-10 6\u0027 class=\u0027acc\u0027/\u003e\u003cpath d=\u0027M128 70l4-30h8l4 30M130 40h12M136 40v-8\u0027/\u003e\u003cpath d=\u0027M14 94q8-6 16 0t16 0t16 0t16 0t16 0t16 0t16 0t16 0\u0027/\u003e"
+          },
+    "泽":  {
+              "caption":  "cattail reeds standing in shallow marshy water with ripples: marsh",
+              "svg":  "\u003cpath d=\u0027M44 84V50M68 84V40M92 84V54M116 84V44\u0027/\u003e\u003cellipse cx=\u002744\u0027 cy=\u002742\u0027 rx=\u00274\u0027 ry=\u002710\u0027/\u003e\u003cellipse cx=\u002768\u0027 cy=\u002730\u0027 rx=\u00274\u0027 ry=\u002710\u0027/\u003e\u003cellipse cx=\u002792\u0027 cy=\u002746\u0027 rx=\u00274\u0027 ry=\u002710\u0027/\u003e\u003cellipse cx=\u0027116\u0027 cy=\u002736\u0027 rx=\u00274\u0027 ry=\u002710\u0027/\u003e\u003cpath d=\u0027M68 74q14-20 24-24\u0027 class=\u0027acc\u0027/\u003e\u003cpath d=\u0027M14 88q10-6 20 0t20 0t20 0t20 0t20 0t20 0M26 98q10-6 20 0t20 0t20 0\u0027/\u003e"
+          },
+    "沙":  {
+              "caption":  "rolling sand dunes dotted with grains under the sun: sand",
+              "svg":  "\u003ccircle cx=\u0027122\u0027 cy=\u002726\u0027 r=\u002710\u0027/\u003e\u003cpath d=\u0027M10 96q30-50 60-40t80 40\u0027/\u003e\u003cpath d=\u0027M10 100H150\u0027/\u003e\u003ccircle cx=\u002750\u0027 cy=\u002780\u0027 r=\u00271.5\u0027 class=\u0027f\u0027/\u003e\u003ccircle cx=\u002764\u0027 cy=\u002770\u0027 r=\u00271.5\u0027 class=\u0027f\u0027/\u003e\u003ccircle cx=\u002780\u0027 cy=\u002778\u0027 r=\u00271.5\u0027 class=\u0027f\u0027/\u003e\u003ccircle cx=\u002796\u0027 cy=\u002786\u0027 r=\u00271.5\u0027 class=\u0027f\u0027/\u003e\u003ccircle cx=\u0027112\u0027 cy=\u002792\u0027 r=\u00271.5\u0027 class=\u0027f\u0027/\u003e\u003ccircle cx=\u002736\u0027 cy=\u002792\u0027 r=\u00271.5\u0027 class=\u0027f\u0027/\u003e\u003ccircle cx=\u002786\u0027 cy=\u002794\u0027 r=\u00271.5\u0027 class=\u0027f\u0027/\u003e\u003ccircle cx=\u002770\u0027 cy=\u002790\u0027 r=\u00271.5\u0027 class=\u0027f\u0027/\u003e"
+          },
+    "沉":  {
+              "caption":  "an anchor sinking below the water surface with bubbles and a downward arrow: to sink",
+              "svg":  "\u003cpath d=\u0027M14 36q10-6 20 0t20 0t20 0t20 0t20 0t20 0\u0027/\u003e\u003ccircle cx=\u002776\u0027 cy=\u002756\u0027 r=\u00274\u0027/\u003e\u003cpath d=\u0027M76 60v34M66 68h20M54 84q4 12 22 12t22-12\u0027/\u003e\u003ccircle cx=\u002756\u0027 cy=\u002754\u0027 r=\u00273\u0027 class=\u0027acc\u0027/\u003e\u003ccircle cx=\u0027100\u0027 cy=\u002760\u0027 r=\u00273\u0027 class=\u0027acc\u0027/\u003e\u003ccircle cx=\u002752\u0027 cy=\u002768\u0027 r=\u00272\u0027 class=\u0027acc\u0027/\u003e\u003cpath d=\u0027M128 50v40m-6-7 6 7 6-7\u0027 class=\u0027acc\u0027/\u003e"
+          },
+    "户":  {
+              "caption":  "a front door with panels and a knob, with a family standing beside it: household",
+              "svg":  "\u003crect x=\u002736\u0027 y=\u002712\u0027 width=\u002754\u0027 height=\u002788\u0027/\u003e\u003crect x=\u002744\u0027 y=\u002722\u0027 width=\u002738\u0027 height=\u002730\u0027/\u003e\u003crect x=\u002744\u0027 y=\u002760\u0027 width=\u002738\u0027 height=\u002730\u0027/\u003e\u003ccircle cx=\u002784\u0027 cy=\u002756\u0027 r=\u00273\u0027 class=\u0027f\u0027/\u003e\u003ccircle cx=\u0027112\u0027 cy=\u002760\u0027 r=\u00276\u0027 class=\u0027acc\u0027/\u003e\u003cpath d=\u0027M112 66v22\u0027 class=\u0027acc\u0027/\u003e\u003ccircle cx=\u0027132\u0027 cy=\u002774\u0027 r=\u00274\u0027 class=\u0027acc\u0027/\u003e\u003cpath d=\u0027M132 78v10\u0027 class=\u0027acc\u0027/\u003e"
+          },
+    "楼":  {
+              "caption":  "a tall multi-storey building with rows of windows on each floor: building / floor",
+              "svg":  "\u003crect x=\u002740\u0027 y=\u002710\u0027 width=\u002780\u0027 height=\u002790\u0027/\u003e\u003cpath d=\u0027M40 40h80M40 70h80\u0027/\u003e\u003crect x=\u002750\u0027 y=\u002718\u0027 width=\u002712\u0027 height=\u002714\u0027/\u003e\u003crect x=\u002774\u0027 y=\u002718\u0027 width=\u002712\u0027 height=\u002714\u0027/\u003e\u003crect x=\u002798\u0027 y=\u002718\u0027 width=\u002712\u0027 height=\u002714\u0027/\u003e\u003crect x=\u002750\u0027 y=\u002748\u0027 width=\u002712\u0027 height=\u002714\u0027/\u003e\u003crect x=\u002774\u0027 y=\u002748\u0027 width=\u002712\u0027 height=\u002714\u0027/\u003e\u003crect x=\u002798\u0027 y=\u002748\u0027 width=\u002712\u0027 height=\u002714\u0027/\u003e\u003crect x=\u002750\u0027 y=\u002778\u0027 width=\u002712\u0027 height=\u002714\u0027/\u003e\u003crect x=\u002772\u0027 y=\u002778\u0027 width=\u002716\u0027 height=\u002722\u0027 class=\u0027acc\u0027/\u003e\u003crect x=\u002798\u0027 y=\u002778\u0027 width=\u002712\u0027 height=\u002714\u0027/\u003e"
+          },
+    "庭":  {
+              "caption":  "a courtyard enclosed on three sides by buildings with a tree in the middle: courtyard",
+              "svg":  "\u003cpath d=\u0027M14 24h132v76h-26V52H40v48H14z\u0027/\u003e\u003cpath d=\u0027M14 24l8-10h116l8 10\u0027/\u003e\u003ccircle cx=\u002780\u0027 cy=\u002772\u0027 r=\u002712\u0027/\u003e\u003cpath d=\u0027M80 84v14M70 98h20\u0027/\u003e\u003cpath d=\u0027M24 40h8M24 54h8M128 40h8M128 54h8\u0027 class=\u0027acc\u0027/\u003e"
+          },
+    "堂":  {
+              "caption":  "a grand hall with a pediment roof, columns, steps and an arched entrance: hall",
+              "svg":  "\u003cpath d=\u0027M24 36L80 12l56 24z\u0027/\u003e\u003cpath d=\u0027M24 36h112\u0027/\u003e\u003cpath d=\u0027M38 36v52M64 36v52M96 36v52M122 36v52\u0027/\u003e\u003cpath d=\u0027M70 88V68a10 10 0 0 1 20 0v20\u0027 class=\u0027acc\u0027/\u003e\u003cpath d=\u0027M26 88h108M18 98h124\u0027/\u003e"
+          },
+    "宫":  {
+              "caption":  "a palace with two upturned tiled roofs on a raised platform: palace",
+              "svg":  "\u003cpath d=\u0027M14 98h132M24 98v-8h112v8\u0027/\u003e\u003cpath d=\u0027M12 62q26-2 34-16h68q8 14 34 16z\u0027/\u003e\u003cpath d=\u0027M34 62v28M54 62v28M106 62v28M126 62v28\u0027/\u003e\u003cpath d=\u0027M44 46q16-2 22-14h28q6 12 22 14\u0027/\u003e\u003cpath d=\u0027M66 32q4-16 14-18 10 2 14 18\u0027 class=\u0027acc\u0027/\u003e\u003cpath d=\u0027M70 62v28h20V62\u0027 class=\u0027acc\u0027/\u003e"
+          }
+}

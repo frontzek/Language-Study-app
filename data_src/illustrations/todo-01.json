@@ -1,0 +1,802 @@
+[
+ {
+  "hanzi": "我",
+  "pinyin": "wǒ",
+  "meaning": "I; me",
+  "dictionary": "I, me, my; our, us",
+  "theme": "Pronouns",
+  "shape": "⿰扌戈"
+ },
+ {
+  "hanzi": "你",
+  "pinyin": "nǐ",
+  "meaning": "you",
+  "dictionary": "you, second person pronoun",
+  "theme": "Pronouns",
+  "shape": "⿰亻尔"
+ },
+ {
+  "hanzi": "他",
+  "pinyin": "tā",
+  "meaning": "he; him",
+  "dictionary": "other, another; he, she, it",
+  "theme": "Pronouns",
+  "shape": "⿰亻也"
+ },
+ {
+  "hanzi": "她",
+  "pinyin": "tā",
+  "meaning": "she; her",
+  "dictionary": "she, her",
+  "theme": "Pronouns",
+  "shape": "⿰女也"
+ },
+ {
+  "hanzi": "它",
+  "pinyin": "tā",
+  "meaning": "it",
+  "dictionary": "it; other",
+  "theme": "Pronouns",
+  "shape": "⿱宀匕"
+ },
+ {
+  "hanzi": "也",
+  "pinyin": "yě",
+  "meaning": "also; too",
+  "dictionary": "also, too",
+  "theme": "Time & frequency adverbs",
+  "shape": "⿻？乚"
+ },
+ {
+  "hanzi": "还",
+  "pinyin": "hái",
+  "meaning": "still; also; yet",
+  "dictionary": "also, besides; still, yet; to return",
+  "theme": "Time & frequency adverbs",
+  "shape": "⿺辶不"
+ },
+ {
+  "hanzi": "就",
+  "pinyin": "jiù",
+  "meaning": "then; right away; only",
+  "dictionary": "just, simply; to go to; to approach, near",
+  "theme": "Time & frequency adverbs",
+  "shape": "⿰京尤"
+ },
+ {
+  "hanzi": "都",
+  "pinyin": "dōu",
+  "meaning": "all; both",
+  "dictionary": "all, each, entirely, whole; metropolis; capital",
+  "theme": "Time & frequency adverbs",
+  "shape": "⿰者阝"
+ },
+ {
+  "hanzi": "只",
+  "pinyin": "zhǐ",
+  "meaning": "only; just",
+  "dictionary": "only, merely, just",
+  "theme": "Time & frequency adverbs",
+  "shape": "⿱口八"
+ },
+ {
+  "hanzi": "这",
+  "pinyin": "zhè",
+  "meaning": "this",
+  "dictionary": "this, these; such; here",
+  "theme": "Pointing words",
+  "shape": "⿺辶文"
+ },
+ {
+  "hanzi": "那",
+  "pinyin": "nà",
+  "meaning": "that",
+  "dictionary": "that, that one, those",
+  "theme": "Pointing words",
+  "shape": "⿰⿹？？阝"
+ },
+ {
+  "hanzi": "此",
+  "pinyin": "cǐ",
+  "meaning": "this; these",
+  "dictionary": "this, these; in this case, then",
+  "theme": "Pointing words",
+  "shape": "⿰止匕"
+ },
+ {
+  "hanzi": "其",
+  "pinyin": "qí",
+  "meaning": "his; her; its; that",
+  "dictionary": "his, her, its, their; that",
+  "theme": "Pointing words",
+  "shape": "⿱甘⿱一八"
+ },
+ {
+  "hanzi": "些",
+  "pinyin": "xiē",
+  "meaning": "some; a few",
+  "dictionary": "little, few; rather, somewhat",
+  "theme": "Pointing words",
+  "shape": "⿱此二"
+ },
+ {
+  "hanzi": "年",
+  "pinyin": "nián",
+  "meaning": "year",
+  "dictionary": "year; anniversary; a person's age",
+  "theme": "Time units",
+  "shape": "⿻干？"
+ },
+ {
+  "hanzi": "月",
+  "pinyin": "yuè",
+  "meaning": "month; moon",
+  "dictionary": "moon; month",
+  "theme": "Time units",
+  "shape": "⿵冂二"
+ },
+ {
+  "hanzi": "日",
+  "pinyin": "rì",
+  "meaning": "day; sun",
+  "dictionary": "sun; day; daytime",
+  "theme": "Time units",
+  "shape": "⿴口一"
+ },
+ {
+  "hanzi": "天",
+  "pinyin": "tiān",
+  "meaning": "day; sky",
+  "dictionary": "sky, heaven; god, celestial",
+  "theme": "Time units",
+  "shape": "⿱一大"
+ },
+ {
+  "hanzi": "时",
+  "pinyin": "shí",
+  "meaning": "time; hour",
+  "dictionary": "time, season; period, era, age",
+  "theme": "Time units",
+  "shape": "⿰日寸"
+ },
+ {
+  "hanzi": "在",
+  "pinyin": "zài",
+  "meaning": "at; in; to be at",
+  "dictionary": "at, in, on; to exist; used to indicate the present progressive tense",
+  "theme": "Prepositions",
+  "shape": "⿸才土"
+ },
+ {
+  "hanzi": "从",
+  "pinyin": "cóng",
+  "meaning": "from; to follow",
+  "dictionary": "from, by, since, whence, through",
+  "theme": "Prepositions",
+  "shape": "⿰人人"
+ },
+ {
+  "hanzi": "向",
+  "pinyin": "xiàng",
+  "meaning": "toward; direction",
+  "dictionary": "towards; direction, trend",
+  "theme": "Prepositions",
+  "shape": "⿵？口"
+ },
+ {
+  "hanzi": "对",
+  "pinyin": "duì",
+  "meaning": "correct; towards; to face",
+  "dictionary": "correct, right; facing, opposed",
+  "theme": "Prepositions",
+  "shape": "⿰又寸"
+ },
+ {
+  "hanzi": "被",
+  "pinyin": "bèi",
+  "meaning": "by (passive marker); quilt",
+  "dictionary": "bedding; a passive particle meaning \"by\"",
+  "theme": "Prepositions",
+  "shape": "⿰衤皮"
+ },
+ {
+  "hanzi": "要",
+  "pinyin": "yào",
+  "meaning": "to want; must; will",
+  "dictionary": "essential, necessary; to ask for; to coerce; to demand",
+  "theme": "Modal verbs",
+  "shape": "⿱覀女"
+ },
+ {
+  "hanzi": "能",
+  "pinyin": "néng",
+  "meaning": "can; to be able",
+  "dictionary": "can, may; capable, full of energy",
+  "theme": "Modal verbs",
+  "shape": "⿰⿱厶⺼⿱匕匕"
+ },
+ {
+  "hanzi": "会",
+  "pinyin": "huì",
+  "meaning": "can; will; meeting",
+  "dictionary": "to assemble, to meet; meeting; association, group",
+  "theme": "Modal verbs",
+  "shape": "⿱人云"
+ },
+ {
+  "hanzi": "可",
+  "pinyin": "kě",
+  "meaning": "may; can; -able",
+  "dictionary": "may, can, -able; possibly",
+  "theme": "Modal verbs",
+  "shape": "⿻丁口"
+ },
+ {
+  "hanzi": "该",
+  "pinyin": "gāi",
+  "meaning": "should; ought",
+  "dictionary": "should, ought to, must",
+  "theme": "Modal verbs",
+  "shape": "⿰讠亥"
+ },
+ {
+  "hanzi": "事",
+  "pinyin": "shì",
+  "meaning": "matter; thing",
+  "dictionary": "affair, matter, business; to serve; accident, incident",
+  "theme": "Things & matters",
+  "shape": "⿻⿳一口彐亅"
+ },
+ {
+  "hanzi": "物",
+  "pinyin": "wù",
+  "meaning": "thing; object",
+  "dictionary": "thing, substance, matter; creature",
+  "theme": "Things & matters",
+  "shape": "⿰牛勿"
+ },
+ {
+  "hanzi": "所",
+  "pinyin": "suǒ",
+  "meaning": "place; that which",
+  "dictionary": "place, location; \"that which\", a particle introducing a passive clause",
+  "theme": "Things & matters",
+  "shape": "⿰户斤"
+ },
+ {
+  "hanzi": "点",
+  "pinyin": "diǎn",
+  "meaning": "point; dot",
+  "dictionary": "dot, point, speck",
+  "theme": "Things & matters",
+  "shape": "⿱占灬"
+ },
+ {
+  "hanzi": "方",
+  "pinyin": "fāng",
+  "meaning": "square; direction; method",
+  "dictionary": "square, rectangle; side; region; flag",
+  "theme": "Things & matters",
+  "shape": "⿱亠？"
+ },
+ {
+  "hanzi": "来",
+  "pinyin": "lái",
+  "meaning": "to come",
+  "dictionary": "to arrive, to come, to return; in the future, later on",
+  "theme": "Coming & going",
+  "shape": "⿻未丷"
+ },
+ {
+  "hanzi": "去",
+  "pinyin": "qù",
+  "meaning": "to go",
+  "dictionary": "to go away, to leave, to depart",
+  "theme": "Coming & going",
+  "shape": "⿱土厶"
+ },
+ {
+  "hanzi": "回",
+  "pinyin": "huí",
+  "meaning": "to return",
+  "dictionary": "to return, to turn around; a time",
+  "theme": "Coming & going",
+  "shape": "⿴囗口"
+ },
+ {
+  "hanzi": "出",
+  "pinyin": "chū",
+  "meaning": "to go out",
+  "dictionary": "to go out, to send out; stand; produce",
+  "theme": "Coming & going",
+  "shape": "⿱屮凵"
+ },
+ {
+  "hanzi": "入",
+  "pinyin": "rù",
+  "meaning": "to enter",
+  "dictionary": "to enter, to come in; to join",
+  "theme": "Coming & going",
+  "shape": "？"
+ },
+ {
+  "hanzi": "里",
+  "pinyin": "lǐ",
+  "meaning": "inside; village; li",
+  "dictionary": "unit of distance equal to 0.5km; village; lane",
+  "theme": "Positions",
+  "shape": "⿱田土"
+ },
+ {
+  "hanzi": "内",
+  "pinyin": "nèi",
+  "meaning": "inside; inner",
+  "dictionary": "inside",
+  "theme": "Positions",
+  "shape": "⿻冂人"
+ },
+ {
+  "hanzi": "外",
+  "pinyin": "wài",
+  "meaning": "outside; foreign",
+  "dictionary": "out, outside, external; foreign; in addition",
+  "theme": "Positions",
+  "shape": "⿰夕卜"
+ },
+ {
+  "hanzi": "前",
+  "pinyin": "qián",
+  "meaning": "front; before",
+  "dictionary": "in front, forward; former, preceding",
+  "theme": "Positions",
+  "shape": "⿱⿱丷一刖"
+ },
+ {
+  "hanzi": "后",
+  "pinyin": "hòu",
+  "meaning": "back; after",
+  "dictionary": "after; behind, rear; descendants",
+  "theme": "Positions",
+  "shape": "⿸？口"
+ },
+ {
+  "hanzi": "和",
+  "pinyin": "hé",
+  "meaning": "and; with; harmony",
+  "dictionary": "harmony, peace; calm, peaceful",
+  "theme": "Conjunctions",
+  "shape": "⿰禾口"
+ },
+ {
+  "hanzi": "与",
+  "pinyin": "yǔ",
+  "meaning": "and; with; to give",
+  "dictionary": "and; with; to; for; to give, to grant",
+  "theme": "Conjunctions",
+  "shape": "⿹？一"
+ },
+ {
+  "hanzi": "及",
+  "pinyin": "jí",
+  "meaning": "and; to reach",
+  "dictionary": "to extend; to reach; and; in time",
+  "theme": "Conjunctions",
+  "shape": "⿻？又"
+ },
+ {
+  "hanzi": "而",
+  "pinyin": "ér",
+  "meaning": "and; but; yet",
+  "dictionary": "and, and then, and yet; but",
+  "theme": "Conjunctions",
+  "shape": "？"
+ },
+ {
+  "hanzi": "并",
+  "pinyin": "bìng",
+  "meaning": "and; also; moreover",
+  "dictionary": "to combine, to annex; also, what's more",
+  "theme": "Conjunctions",
+  "shape": "⿱丷开"
+ },
+ {
+  "hanzi": "大",
+  "pinyin": "dà",
+  "meaning": "big",
+  "dictionary": "big, great, vast, high, deep",
+  "theme": "Size & amount",
+  "shape": "⿻一人"
+ },
+ {
+  "hanzi": "小",
+  "pinyin": "xiǎo",
+  "meaning": "small",
+  "dictionary": "small, tiny, insignificant",
+  "theme": "Size & amount",
+  "shape": "⿻亅八"
+ },
+ {
+  "hanzi": "多",
+  "pinyin": "duō",
+  "meaning": "many; much",
+  "dictionary": "much, many, multi-; more than, over",
+  "theme": "Size & amount",
+  "shape": "⿱夕夕"
+ },
+ {
+  "hanzi": "少",
+  "pinyin": "shǎo",
+  "meaning": "few; less",
+  "dictionary": "few, little; less; inadequate",
+  "theme": "Size & amount",
+  "shape": "⿱小丿"
+ },
+ {
+  "hanzi": "高",
+  "pinyin": "gāo",
+  "meaning": "tall; high",
+  "dictionary": "tall, lofty; high, elevated",
+  "theme": "Size & amount",
+  "shape": "⿳亠口冋"
+ },
+ {
+  "hanzi": "的",
+  "pinyin": "de",
+  "meaning": "possessive/modifying particle",
+  "dictionary": "aim, goal; of; possessive particle; -self suffix",
+  "theme": "Particles",
+  "shape": "⿰白勺"
+ },
+ {
+  "hanzi": "了",
+  "pinyin": "le",
+  "meaning": "completed-action particle",
+  "dictionary": "clear; to finish; particle of completed action",
+  "theme": "Particles",
+  "shape": "⿱乛亅"
+ },
+ {
+  "hanzi": "着",
+  "pinyin": "zhe",
+  "meaning": "ongoing-action particle",
+  "dictionary": "to make a move, to take action",
+  "theme": "Particles",
+  "shape": "⿸羊目"
+ },
+ {
+  "hanzi": "得",
+  "pinyin": "de",
+  "meaning": "particle: verb + result (跑得快)",
+  "dictionary": "to obtain, to get, to acquire; suitable, proper; ready",
+  "theme": "Particles",
+  "shape": "⿰彳⿱旦寸"
+ },
+ {
+  "hanzi": "吧",
+  "pinyin": "ba",
+  "meaning": "suggestion particle (so, OK?)",
+  "dictionary": "emphatic final particle",
+  "theme": "Particles",
+  "shape": "⿰口巴"
+ },
+ {
+  "hanzi": "一",
+  "pinyin": "yī",
+  "meaning": "one",
+  "dictionary": "one; a, an; alone",
+  "theme": "Numbers 1-10",
+  "shape": "？"
+ },
+ {
+  "hanzi": "二",
+  "pinyin": "èr",
+  "meaning": "two",
+  "dictionary": "two; twice",
+  "theme": "Numbers 1-10",
+  "shape": "⿱一一"
+ },
+ {
+  "hanzi": "三",
+  "pinyin": "sān",
+  "meaning": "three",
+  "dictionary": "three",
+  "theme": "Numbers 1-10",
+  "shape": "⿱一二"
+ },
+ {
+  "hanzi": "四",
+  "pinyin": "sì",
+  "meaning": "four",
+  "dictionary": "four",
+  "theme": "Numbers 1-10",
+  "shape": "⿴囗儿"
+ },
+ {
+  "hanzi": "五",
+  "pinyin": "wǔ",
+  "meaning": "five",
+  "dictionary": "five; surname",
+  "theme": "Numbers 1-10",
+  "shape": "⿴二？"
+ },
+ {
+  "hanzi": "不",
+  "pinyin": "bù",
+  "meaning": "not; no",
+  "dictionary": "no, not, un-; negative prefix",
+  "theme": "Negation",
+  "shape": "⿱一？"
+ },
+ {
+  "hanzi": "没",
+  "pinyin": "méi",
+  "meaning": "not have; (did) not",
+  "dictionary": "not, none, gone; to bury; to sink, to drown",
+  "theme": "Negation",
+  "shape": "⿰氵殳"
+ },
+ {
+  "hanzi": "无",
+  "pinyin": "wú",
+  "meaning": "without; none",
+  "dictionary": "no, not; lacking, -less",
+  "theme": "Negation",
+  "shape": "⿱一尢"
+ },
+ {
+  "hanzi": "未",
+  "pinyin": "wèi",
+  "meaning": "not yet",
+  "dictionary": "not yet; 8th terrestrial branch",
+  "theme": "Negation",
+  "shape": "⿻一木"
+ },
+ {
+  "hanzi": "非",
+  "pinyin": "fēi",
+  "meaning": "not; wrong; non-",
+  "dictionary": "not, negative, non-; to oppose",
+  "theme": "Negation",
+  "shape": "⿰？？"
+ },
+ {
+  "hanzi": "给",
+  "pinyin": "gěi",
+  "meaning": "to give; for; to",
+  "dictionary": "to give, to lend; for, by",
+  "theme": "Prepositions",
+  "shape": "⿰纟合"
+ },
+ {
+  "hanzi": "往",
+  "pinyin": "wǎng",
+  "meaning": "toward; to go",
+  "dictionary": "to go, to depart; past, former",
+  "theme": "Prepositions",
+  "shape": "⿰彳⿱？王"
+ },
+ {
+  "hanzi": "于",
+  "pinyin": "yú",
+  "meaning": "at; in; on; to",
+  "dictionary": "at, in, on; to, from; alas!",
+  "theme": "Prepositions",
+  "shape": "⿻二亅"
+ },
+ {
+  "hanzi": "为",
+  "pinyin": "wèi",
+  "meaning": "for; because of; to be",
+  "dictionary": "to do, to act; to handle, to govern; to be",
+  "theme": "Prepositions",
+  "shape": "⿻丶⿴力丶"
+ },
+ {
+  "hanzi": "至",
+  "pinyin": "zhì",
+  "meaning": "until; to reach",
+  "dictionary": "reach, arrive; very, extremely",
+  "theme": "Prepositions",
+  "shape": "⿱⿱一厶土"
+ },
+ {
+  "hanzi": "您",
+  "pinyin": "nín",
+  "meaning": "you (polite)",
+  "dictionary": "honorific for 'you'",
+  "theme": "Pronouns",
+  "shape": "⿱你心"
+ },
+ {
+  "hanzi": "们",
+  "pinyin": "men",
+  "meaning": "plural suffix for people",
+  "dictionary": "plural marker for pronouns and some nouns",
+  "theme": "Pronouns",
+  "shape": "⿰亻门"
+ },
+ {
+  "hanzi": "自",
+  "pinyin": "zì",
+  "meaning": "self; from",
+  "dictionary": "self; private, personal; from",
+  "theme": "Pronouns",
+  "shape": "⿻目？"
+ },
+ {
+  "hanzi": "己",
+  "pinyin": "jǐ",
+  "meaning": "oneself",
+  "dictionary": "self, oneself; personal, private; 6th heavenly stem",
+  "theme": "Pronouns",
+  "shape": "⿱？乚"
+ },
+ {
+  "hanzi": "者",
+  "pinyin": "zhě",
+  "meaning": "-er; one who",
+  "dictionary": "that which; they who; those who",
+  "theme": "Pronouns",
+  "shape": "⿸耂日"
+ },
+ {
+  "hanzi": "是",
+  "pinyin": "shì",
+  "meaning": "to be; yes",
+  "dictionary": "to be; indeed, right, yes; okay",
+  "theme": "Being & having",
+  "shape": "⿱日疋"
+ },
+ {
+  "hanzi": "有",
+  "pinyin": "yǒu",
+  "meaning": "to have; there is",
+  "dictionary": "to have, to own, to possess; to exist",
+  "theme": "Being & having",
+  "shape": "⿸？月"
+ },
+ {
+  "hanzi": "存",
+  "pinyin": "cún",
+  "meaning": "to exist; to store",
+  "dictionary": "to exist; to survive, to maintain; to keep, to store; to deposit",
+  "theme": "Being & having",
+  "shape": "⿸才子"
+ },
+ {
+  "hanzi": "成",
+  "pinyin": "chéng",
+  "meaning": "to become; to succeed",
+  "dictionary": "to accomplish; to become; to complete, to finish; to succeed",
+  "theme": "Being & having",
+  "shape": "⿰丁戈"
+ },
+ {
+  "hanzi": "属",
+  "pinyin": "shǔ",
+  "meaning": "to belong to",
+  "dictionary": "class, category, type; family; affiliated, belonging to",
+  "theme": "Being & having",
+  "shape": "⿸尸禹"
+ },
+ {
+  "hanzi": "发",
+  "pinyin": "fā",
+  "meaning": "to send out; to develop",
+  "dictionary": "to issue, to dispatch, to send out; hair",
+  "theme": "Change & development",
+  "shape": "⿸？又"
+ },
+ {
+  "hanzi": "展",
+  "pinyin": "zhǎn",
+  "meaning": "to expand",
+  "dictionary": "to open, to unfold; to extend, to stretch",
+  "theme": "Change & development",
+  "shape": "⿸尸⿻？衣"
+ },
+ {
+  "hanzi": "变",
+  "pinyin": "biàn",
+  "meaning": "to change",
+  "dictionary": "to change, to transform, to alter; rebel",
+  "theme": "Change & development",
+  "shape": "⿱亦又"
+ },
+ {
+  "hanzi": "化",
+  "pinyin": "huà",
+  "meaning": "to transform",
+  "dictionary": "to change, to convert, to reform; -ize",
+  "theme": "Change & development",
+  "shape": "⿰亻匕"
+ },
+ {
+  "hanzi": "改",
+  "pinyin": "gǎi",
+  "meaning": "to change",
+  "dictionary": "to alter, to change, to improve, to remodel",
+  "theme": "Change & development",
+  "shape": "⿰己攵"
+ },
+ {
+  "hanzi": "很",
+  "pinyin": "hěn",
+  "meaning": "very",
+  "dictionary": "very, quite, much",
+  "theme": "Degree adverbs",
+  "shape": "⿰彳艮"
+ },
+ {
+  "hanzi": "最",
+  "pinyin": "zuì",
+  "meaning": "most",
+  "dictionary": "most, extremely, exceedingly; superlative",
+  "theme": "Degree adverbs",
+  "shape": "⿱日取"
+ },
+ {
+  "hanzi": "太",
+  "pinyin": "tài",
+  "meaning": "too; extremely",
+  "dictionary": "very, too much; big; extreme",
+  "theme": "Degree adverbs",
+  "shape": "⿵大丶"
+ },
+ {
+  "hanzi": "更",
+  "pinyin": "gèng",
+  "meaning": "more; even more",
+  "dictionary": "more, further; to shift, to alternate; to modify",
+  "theme": "Degree adverbs",
+  "shape": "⿱一⿻曰乂"
+ },
+ {
+  "hanzi": "极",
+  "pinyin": "jí",
+  "meaning": "extreme; very",
+  "dictionary": "extreme, top; final, furthest, utmost; pole",
+  "theme": "Degree adverbs",
+  "shape": "⿰木及"
+ },
+ {
+  "hanzi": "人",
+  "pinyin": "rén",
+  "meaning": "person",
+  "dictionary": "man, person; people",
+  "theme": "People & roles",
+  "shape": "？"
+ },
+ {
+  "hanzi": "民",
+  "pinyin": "mín",
+  "meaning": "people; citizens",
+  "dictionary": "citizens, subjects; a nation's people",
+  "theme": "People & roles",
+  "shape": "⿻巳戈"
+ },
+ {
+  "hanzi": "员",
+  "pinyin": "yuán",
+  "meaning": "member; staff",
+  "dictionary": "employee; member; personnel, staff",
+  "theme": "People & roles",
+  "shape": "⿱口贝"
+ },
+ {
+  "hanzi": "士",
+  "pinyin": "shì",
+  "meaning": "scholar; soldier",
+  "dictionary": "scholar, gentleman; soldier",
+  "theme": "People & roles",
+  "shape": "？"
+ },
+ {
+  "hanzi": "客",
+  "pinyin": "kè",
+  "meaning": "guest; customer",
+  "dictionary": "guest, traveller; customer",
+  "theme": "People & roles",
+  "shape": "⿱宀各"
+ }
+]

@@ -1,0 +1,802 @@
+[
+ {
+  "hanzi": "先",
+  "pinyin": "xiān",
+  "meaning": "first; before",
+  "dictionary": "first, former, previous",
+  "theme": "Sequence",
+  "shape": "⿱⿰？土儿"
+ },
+ {
+  "hanzi": "始",
+  "pinyin": "shǐ",
+  "meaning": "to begin",
+  "dictionary": "to begin, to start; beginning",
+  "theme": "Sequence",
+  "shape": "⿰女台"
+ },
+ {
+  "hanzi": "终",
+  "pinyin": "zhōng",
+  "meaning": "end; finally",
+  "dictionary": "end; finally, in the end",
+  "theme": "Sequence",
+  "shape": "⿰纟冬"
+ },
+ {
+  "hanzi": "初",
+  "pinyin": "chū",
+  "meaning": "beginning; first",
+  "dictionary": "beginning, initial, primary",
+  "theme": "Sequence",
+  "shape": "⿰衤刀"
+ },
+ {
+  "hanzi": "首",
+  "pinyin": "shǒu",
+  "meaning": "head; first",
+  "dictionary": "chief, head, leader",
+  "theme": "Sequence",
+  "shape": "⿱丷自"
+ },
+ {
+  "hanzi": "身",
+  "pinyin": "shēn",
+  "meaning": "body",
+  "dictionary": "body, torso; person; pregnancy",
+  "theme": "Body",
+  "shape": "？"
+ },
+ {
+  "hanzi": "心",
+  "pinyin": "xīn",
+  "meaning": "heart; mind",
+  "dictionary": "heart; mind; soul",
+  "theme": "Body",
+  "shape": "？"
+ },
+ {
+  "hanzi": "血",
+  "pinyin": "xuè",
+  "meaning": "blood",
+  "dictionary": "blood",
+  "theme": "Body",
+  "shape": "⿱丿皿"
+ },
+ {
+  "hanzi": "皮",
+  "pinyin": "pí",
+  "meaning": "skin",
+  "dictionary": "skin, hide, fur, feathers",
+  "theme": "Body",
+  "shape": "⿸？攴"
+ },
+ {
+  "hanzi": "毛",
+  "pinyin": "máo",
+  "meaning": "hair; fur",
+  "dictionary": "hair, fur, feathers; coarse",
+  "theme": "Body",
+  "shape": "⿻乇一"
+ },
+ {
+  "hanzi": "姐",
+  "pinyin": "jiě",
+  "meaning": "older sister",
+  "dictionary": "elder sister; miss, young lady",
+  "theme": "Family",
+  "shape": "⿰女且"
+ },
+ {
+  "hanzi": "孙",
+  "pinyin": "sūn",
+  "meaning": "grandchild",
+  "dictionary": "grandchild, descendent; surname",
+  "theme": "Family",
+  "shape": "⿰子小"
+ },
+ {
+  "hanzi": "儿",
+  "pinyin": "ér",
+  "meaning": "child; son",
+  "dictionary": "son, child",
+  "theme": "Family",
+  "shape": "⿰丿乚"
+ },
+ {
+  "hanzi": "子",
+  "pinyin": "zi",
+  "meaning": "child; suffix; seed",
+  "dictionary": "son, child; seed, egg; fruit; small thing",
+  "theme": "Family",
+  "shape": "⿻了一"
+ },
+ {
+  "hanzi": "女",
+  "pinyin": "nǚ",
+  "meaning": "female; daughter",
+  "dictionary": "woman, girl; female",
+  "theme": "Family",
+  "shape": "？"
+ },
+ {
+  "hanzi": "世",
+  "pinyin": "shì",
+  "meaning": "world; generation",
+  "dictionary": "generation, era, age; world",
+  "theme": "World & borders",
+  "shape": "⿻廿？"
+ },
+ {
+  "hanzi": "界",
+  "pinyin": "jiè",
+  "meaning": "boundary; world",
+  "dictionary": "boundary, limit; domain; society, the world",
+  "theme": "World & borders",
+  "shape": "⿱田介"
+ },
+ {
+  "hanzi": "域",
+  "pinyin": "yù",
+  "meaning": "region",
+  "dictionary": "area, district, field, land, region; boundary; domain (in taxonomy)",
+  "theme": "World & borders",
+  "shape": "⿰土或"
+ },
+ {
+  "hanzi": "境",
+  "pinyin": "jìng",
+  "meaning": "border; condition",
+  "dictionary": "boundary, frontier; area, region",
+  "theme": "World & borders",
+  "shape": "⿰土竟"
+ },
+ {
+  "hanzi": "际",
+  "pinyin": "jì",
+  "meaning": "border; between",
+  "dictionary": "border, boundary, juncture",
+  "theme": "World & borders",
+  "shape": "⿰阝示"
+ },
+ {
+  "hanzi": "家",
+  "pinyin": "jiā",
+  "meaning": "home; family",
+  "dictionary": "house, home, residence; family",
+  "theme": "Home",
+  "shape": "⿱宀豕"
+ },
+ {
+  "hanzi": "房",
+  "pinyin": "fáng",
+  "meaning": "room; house",
+  "dictionary": "building, house, room",
+  "theme": "Home",
+  "shape": "⿸户方"
+ },
+ {
+  "hanzi": "屋",
+  "pinyin": "wū",
+  "meaning": "house; room",
+  "dictionary": "building, house, shelter; room",
+  "theme": "Home",
+  "shape": "⿸尸至"
+ },
+ {
+  "hanzi": "室",
+  "pinyin": "shì",
+  "meaning": "room",
+  "dictionary": "house, home; room, chamber",
+  "theme": "Home",
+  "shape": "⿱宀至"
+ },
+ {
+  "hanzi": "门",
+  "pinyin": "mén",
+  "meaning": "door",
+  "dictionary": "gate, door, entrance, opening",
+  "theme": "Home",
+  "shape": "⿰⿱丶丨？"
+ },
+ {
+  "hanzi": "准",
+  "pinyin": "zhǔn",
+  "meaning": "to allow; accurate",
+  "dictionary": "standard, accurate; to permit, to approve, to allow",
+  "theme": "Mixed: Causing & helping / All, each & other / Measure words",
+  "shape": "⿰冫隹"
+ },
+ {
+  "hanzi": "帮",
+  "pinyin": "bāng",
+  "meaning": "to help",
+  "dictionary": "to help, to assist; to support, to defend; party; gang",
+  "theme": "Mixed: Causing & helping / All, each & other / Measure words",
+  "shape": "⿱邦巾"
+ },
+ {
+  "hanzi": "助",
+  "pinyin": "zhù",
+  "meaning": "to assist",
+  "dictionary": "to help, to aid, to assist",
+  "theme": "Mixed: Causing & helping / All, each & other / Measure words",
+  "shape": "⿰且力"
+ },
+ {
+  "hanzi": "尽",
+  "pinyin": "jǐn",
+  "meaning": "to exhaust; to the utmost",
+  "dictionary": "to exhaust, to use up, to deplete",
+  "theme": "Mixed: Causing & helping / All, each & other / Measure words",
+  "shape": "⿵尺⺀"
+ },
+ {
+  "hanzi": "部",
+  "pinyin": "bù",
+  "meaning": "part; department; ministry",
+  "dictionary": "department, ministry; division, unit; part, section",
+  "theme": "Mixed: Causing & helping / All, each & other / Measure words",
+  "shape": "⿰咅阝"
+ },
+ {
+  "hanzi": "安",
+  "pinyin": "ān",
+  "meaning": "safe; calm",
+  "dictionary": "peaceful, tranquil, quiet",
+  "theme": "Calm & danger",
+  "shape": "⿱宀女"
+ },
+ {
+  "hanzi": "静",
+  "pinyin": "jìng",
+  "meaning": "quiet",
+  "dictionary": "still, quiet, motionless, gentle",
+  "theme": "Calm & danger",
+  "shape": "⿰青争"
+ },
+ {
+  "hanzi": "清",
+  "pinyin": "qīng",
+  "meaning": "clear",
+  "dictionary": "clean, pure; clear, distinct; peaceful",
+  "theme": "Calm & danger",
+  "shape": "⿰氵青"
+ },
+ {
+  "hanzi": "平",
+  "pinyin": "píng",
+  "meaning": "flat; peaceful",
+  "dictionary": "flat, level, even; peaceful",
+  "theme": "Calm & danger",
+  "shape": "⿻干丷"
+ },
+ {
+  "hanzi": "危",
+  "pinyin": "wēi",
+  "meaning": "danger",
+  "dictionary": "dangerous, precarious; high",
+  "theme": "Calm & danger",
+  "shape": "⿱厃㔾"
+ },
+ {
+  "hanzi": "红",
+  "pinyin": "hóng",
+  "meaning": "red",
+  "dictionary": "red, vermillion; to blush, to flush; popular",
+  "theme": "Colors",
+  "shape": "⿰纟工"
+ },
+ {
+  "hanzi": "黄",
+  "pinyin": "huáng",
+  "meaning": "yellow",
+  "dictionary": "yellow; surname",
+  "theme": "Colors",
+  "shape": "⿱？⿱由八"
+ },
+ {
+  "hanzi": "白",
+  "pinyin": "bái",
+  "meaning": "white",
+  "dictionary": "white; clear, pure, unblemished; bright",
+  "theme": "Colors",
+  "shape": "⿻？日"
+ },
+ {
+  "hanzi": "黑",
+  "pinyin": "hēi",
+  "meaning": "black",
+  "dictionary": "black; dark; evil, sinister",
+  "theme": "Colors",
+  "shape": "⿱？灬"
+ },
+ {
+  "hanzi": "青",
+  "pinyin": "qīng",
+  "meaning": "blue-green; young",
+  "dictionary": "nature's color; blue, green, black; young",
+  "theme": "Colors",
+  "shape": "⿱龶月"
+ },
+ {
+  "hanzi": "用",
+  "pinyin": "yòng",
+  "meaning": "to use",
+  "dictionary": "to use, to employ, to apply; use",
+  "theme": "Using & carrying out + Cooperation",
+  "shape": "⿵冂？"
+ },
+ {
+  "hanzi": "施",
+  "pinyin": "shī",
+  "meaning": "to carry out; to apply",
+  "dictionary": "to grant, to bestow; to act; surname",
+  "theme": "Using & carrying out + Cooperation",
+  "shape": "⿰方㐌"
+ },
+ {
+  "hanzi": "执",
+  "pinyin": "zhí",
+  "meaning": "to execute; to hold",
+  "dictionary": "to execute; to grasp, to hold; to keep; to sieze, to detain",
+  "theme": "Using & carrying out + Cooperation",
+  "shape": "⿰扌丸"
+ },
+ {
+  "hanzi": "采",
+  "pinyin": "cǎi",
+  "meaning": "to pick; to adopt",
+  "dictionary": "to collect, to gather; to pick, to pluck",
+  "theme": "Using & carrying out + Cooperation",
+  "shape": "⿱爫木"
+ },
+ {
+  "hanzi": "约",
+  "pinyin": "yuē",
+  "meaning": "to arrange; to agree",
+  "dictionary": "treaty, covenant, agreement",
+  "theme": "Using & carrying out + Cooperation",
+  "shape": "⿰纟勺"
+ },
+ {
+  "hanzi": "律",
+  "pinyin": "lǜ",
+  "meaning": "law; rule",
+  "dictionary": "statute, principle, regulation",
+  "theme": "Laws & rules",
+  "shape": "⿰彳聿"
+ },
+ {
+  "hanzi": "规",
+  "pinyin": "guī",
+  "meaning": "rule; regulation",
+  "dictionary": "rules, regulations, customs, law",
+  "theme": "Laws & rules",
+  "shape": "⿰夫见"
+ },
+ {
+  "hanzi": "例",
+  "pinyin": "lì",
+  "meaning": "example; rule",
+  "dictionary": "precedent, example, case; regulation",
+  "theme": "Laws & rules",
+  "shape": "⿰亻列"
+ },
+ {
+  "hanzi": "度",
+  "pinyin": "dù",
+  "meaning": "degree; system",
+  "dictionary": "degree, system; manner; to consider",
+  "theme": "Laws & rules",
+  "shape": "⿸广⿱廿又"
+ },
+ {
+  "hanzi": "款",
+  "pinyin": "kuǎn",
+  "meaning": "clause; funds",
+  "dictionary": "funds, payment; item, article",
+  "theme": "Laws & rules",
+  "shape": "⿰⿱士示欠"
+ },
+ {
+  "hanzi": "越",
+  "pinyin": "yuè",
+  "meaning": "to exceed; the more...",
+  "dictionary": "to exceed, to surpass, to transcend",
+  "theme": "Degree adverbs",
+  "shape": "⿺走戉"
+ },
+ {
+  "hanzi": "较",
+  "pinyin": "jiào",
+  "meaning": "comparatively; to compare",
+  "dictionary": "to compare; relatively; more",
+  "theme": "Degree adverbs",
+  "shape": "⿰车交"
+ },
+ {
+  "hanzi": "略",
+  "pinyin": "lüè",
+  "meaning": "slightly; brief; strategy",
+  "dictionary": "approximate, rough; outline, summary; plan, plot",
+  "theme": "Degree adverbs",
+  "shape": "⿰田各"
+ },
+ {
+  "hanzi": "甚",
+  "pinyin": "shén",
+  "meaning": "very; even",
+  "dictionary": "considerably; very, extremely; a great extent",
+  "theme": "Degree adverbs",
+  "shape": "⿱甘匹"
+ },
+ {
+  "hanzi": "特",
+  "pinyin": "tè",
+  "meaning": "special; especially",
+  "dictionary": "special, unique, distinguished",
+  "theme": "Degree adverbs",
+  "shape": "⿰牛寺"
+ },
+ {
+  "hanzi": "尔",
+  "pinyin": "ěr",
+  "meaning": "literary 'you'; thus",
+  "dictionary": "you; that, those; final particle",
+  "theme": "Pointing words + Question words + Particles",
+  "shape": "⿱⺈小"
+ },
+ {
+  "hanzi": "谁",
+  "pinyin": "shuí",
+  "meaning": "who",
+  "dictionary": "who? whom? whose? anyone?",
+  "theme": "Pointing words + Question words + Particles",
+  "shape": "⿰讠隹"
+ },
+ {
+  "hanzi": "吗",
+  "pinyin": "ma",
+  "meaning": "question particle",
+  "dictionary": "final interrogative particle",
+  "theme": "Pointing words + Question words + Particles",
+  "shape": "⿰口马"
+ },
+ {
+  "hanzi": "呢",
+  "pinyin": "ne",
+  "meaning": "particle (and you? / progressive)",
+  "dictionary": "wool; interrogative or emphatic final particle",
+  "theme": "Pointing words + Question words + Particles",
+  "shape": "⿰口尼"
+ },
+ {
+  "hanzi": "啊",
+  "pinyin": "a",
+  "meaning": "exclamation particle",
+  "dictionary": "ah, exclamatory particle",
+  "theme": "Pointing words + Question words + Particles",
+  "shape": "⿰口阿"
+ },
+ {
+  "hanzi": "水",
+  "pinyin": "shuǐ",
+  "meaning": "water",
+  "dictionary": "water, liquid, lotion, juice",
+  "theme": "Water",
+  "shape": "⿻亅？"
+ },
+ {
+  "hanzi": "河",
+  "pinyin": "hé",
+  "meaning": "river",
+  "dictionary": "river, stream; the Yellow river",
+  "theme": "Water",
+  "shape": "⿰氵可"
+ },
+ {
+  "hanzi": "江",
+  "pinyin": "jiāng",
+  "meaning": "river",
+  "dictionary": "large river; the Yangtze; surname",
+  "theme": "Water",
+  "shape": "⿰氵工"
+ },
+ {
+  "hanzi": "海",
+  "pinyin": "hǎi",
+  "meaning": "sea",
+  "dictionary": "sea, ocean; maritime",
+  "theme": "Water",
+  "shape": "⿰氵每"
+ },
+ {
+  "hanzi": "湖",
+  "pinyin": "hú",
+  "meaning": "lake",
+  "dictionary": "lake; Hubei, Hunan; bluish-green",
+  "theme": "Water",
+  "shape": "⿰氵胡"
+ },
+ {
+  "hanzi": "张",
+  "pinyin": "zhāng",
+  "meaning": "sheet; to open; (surname)",
+  "dictionary": "to display; to expand, to open; to stretch; a sheet of paper",
+  "theme": "Measure words",
+  "shape": "⿰弓长"
+ },
+ {
+  "hanzi": "片",
+  "pinyin": "piàn",
+  "meaning": "slice; flake",
+  "dictionary": "slice, splinter; page, strip",
+  "theme": "Measure words",
+  "shape": "⿸？？"
+ },
+ {
+  "hanzi": "段",
+  "pinyin": "duàn",
+  "meaning": "section; segment",
+  "dictionary": "section, piece, division",
+  "theme": "Measure words",
+  "shape": "⿰？殳"
+ },
+ {
+  "hanzi": "项",
+  "pinyin": "xiàng",
+  "meaning": "item; term",
+  "dictionary": "neck, nape; item; a term in an equation",
+  "theme": "Measure words",
+  "shape": "⿰工页"
+ },
+ {
+  "hanzi": "批",
+  "pinyin": "pī",
+  "meaning": "batch; to approve",
+  "dictionary": "comment, criticism; batch, lot; wholesale",
+  "theme": "Measure words",
+  "shape": "⿰扌比"
+ },
+ {
+  "hanzi": "克",
+  "pinyin": "kè",
+  "meaning": "gram; to overcome",
+  "dictionary": "to subdue, to restrain, to overcome; used in transliterations",
+  "theme": "Foreign name sounds",
+  "shape": "⿱十兄"
+ },
+ {
+  "hanzi": "斯",
+  "pinyin": "sī",
+  "meaning": "this; (phonetic)",
+  "dictionary": "this, thus, such; emphatic particle; used in transliterations",
+  "theme": "Foreign name sounds",
+  "shape": "⿰其斤"
+ },
+ {
+  "hanzi": "尼",
+  "pinyin": "ní",
+  "meaning": "(phonetic: ni)",
+  "dictionary": "Buddhist nun; used in transliterations",
+  "theme": "Foreign name sounds",
+  "shape": "⿸尸匕"
+ },
+ {
+  "hanzi": "伊",
+  "pinyin": "yī",
+  "meaning": "(phonetic: yi)",
+  "dictionary": "he she; this, that; used in transliterations",
+  "theme": "Foreign name sounds",
+  "shape": "⿰亻尹"
+ },
+ {
+  "hanzi": "兰",
+  "pinyin": "lán",
+  "meaning": "orchid; (phonetic: lan)",
+  "dictionary": "orchid; elegant, graceful",
+  "theme": "Foreign name sounds",
+  "shape": "⿱丷三"
+ },
+ {
+  "hanzi": "久",
+  "pinyin": "jiǔ",
+  "meaning": "long (time)",
+  "dictionary": "long ago; a long time",
+  "theme": "Times of day & ages + Continuing & finishing",
+  "shape": "⿻勹？"
+ },
+ {
+  "hanzi": "古",
+  "pinyin": "gǔ",
+  "meaning": "ancient",
+  "dictionary": "old, classic, ancient",
+  "theme": "Times of day & ages + Continuing & finishing",
+  "shape": "⿱十口"
+ },
+ {
+  "hanzi": "候",
+  "pinyin": "hòu",
+  "meaning": "time; to wait",
+  "dictionary": "to wait, to expect; to visit; to greet",
+  "theme": "Times of day & ages + Continuing & finishing",
+  "shape": "⿰亻矦"
+ },
+ {
+  "hanzi": "结",
+  "pinyin": "jié",
+  "meaning": "to tie; to conclude",
+  "dictionary": "knot, tie; to connect, to join",
+  "theme": "Times of day & ages + Continuing & finishing",
+  "shape": "⿰纟吉"
+ },
+ {
+  "hanzi": "顿",
+  "pinyin": "dùn",
+  "meaning": "to pause; meal (measure)",
+  "dictionary": "to pause; to bow; to arrange",
+  "theme": "Times of day & ages + Continuing & finishing",
+  "shape": "⿰屯页"
+ },
+ {
+  "hanzi": "相",
+  "pinyin": "xiāng",
+  "meaning": "each other; mutual",
+  "dictionary": "mutual, reciprocal; equal; each other",
+  "theme": "Cooperation",
+  "shape": "⿰木目"
+ },
+ {
+  "hanzi": "互",
+  "pinyin": "hù",
+  "meaning": "mutual",
+  "dictionary": "mutually, reciprocally",
+  "theme": "Cooperation",
+  "shape": "⿴二？"
+ },
+ {
+  "hanzi": "协",
+  "pinyin": "xié",
+  "meaning": "to cooperate",
+  "dictionary": "to assist; to cooperate, to join; to harmonize",
+  "theme": "Cooperation",
+  "shape": "⿰十办"
+ },
+ {
+  "hanzi": "参",
+  "pinyin": "cān",
+  "meaning": "to take part",
+  "dictionary": "to take part in, to intervene; ginseng",
+  "theme": "Cooperation",
+  "shape": "⿱⿱厶大彡"
+ },
+ {
+  "hanzi": "交",
+  "pinyin": "jiāo",
+  "meaning": "to hand over; to exchange",
+  "dictionary": "to connect; to deliver, to exchange; to intersect; to mix",
+  "theme": "Cooperation",
+  "shape": "⿱六乂"
+ },
+ {
+  "hanzi": "国",
+  "pinyin": "guó",
+  "meaning": "country",
+  "dictionary": "country, nation, state; national",
+  "theme": "Places",
+  "shape": "⿴囗玉"
+ },
+ {
+  "hanzi": "省",
+  "pinyin": "shěng",
+  "meaning": "province; to save",
+  "dictionary": "province; frugal; to save, to leave out",
+  "theme": "Places",
+  "shape": "⿱少目"
+ },
+ {
+  "hanzi": "县",
+  "pinyin": "xiàn",
+  "meaning": "county",
+  "dictionary": "county, district, subdivision",
+  "theme": "Places",
+  "shape": "⿱且厶"
+ },
+ {
+  "hanzi": "市",
+  "pinyin": "shì",
+  "meaning": "city; market",
+  "dictionary": "city, town; market, fair; to trade",
+  "theme": "Places",
+  "shape": "⿱亠巾"
+ },
+ {
+  "hanzi": "州",
+  "pinyin": "zhōu",
+  "meaning": "state; prefecture",
+  "dictionary": "state, province, prefecture",
+  "theme": "Places",
+  "shape": "⿻川？"
+ },
+ {
+  "hanzi": "利",
+  "pinyin": "lì",
+  "meaning": "profit; sharp",
+  "dictionary": "gains, advantage, profit, merit",
+  "theme": "Profit & benefit + Military",
+  "shape": "⿰禾刂"
+ },
+ {
+  "hanzi": "益",
+  "pinyin": "yì",
+  "meaning": "benefit",
+  "dictionary": "to profit, to benefit; advantage",
+  "theme": "Profit & benefit + Military",
+  "shape": "⿱水皿"
+ },
+ {
+  "hanzi": "效",
+  "pinyin": "xiào",
+  "meaning": "effect",
+  "dictionary": "result, effect; effective",
+  "theme": "Profit & benefit + Military",
+  "shape": "⿰交攵"
+ },
+ {
+  "hanzi": "功",
+  "pinyin": "gōng",
+  "meaning": "merit; achievement",
+  "dictionary": "achievement, good work; merit; service",
+  "theme": "Profit & benefit + Military",
+  "shape": "⿰工力"
+ },
+ {
+  "hanzi": "征",
+  "pinyin": "zhēng",
+  "meaning": "to march; to levy",
+  "dictionary": "to summon, to recruit; levy, tax; journey; invasion",
+  "theme": "Profit & benefit + Military",
+  "shape": "⿰彳正"
+ },
+ {
+  "hanzi": "奇",
+  "pinyin": "qí",
+  "meaning": "strange; odd",
+  "dictionary": "strange, unusual, odd; uncanny, occult",
+  "theme": "Strange & different",
+  "shape": "⿱大可"
+ },
+ {
+  "hanzi": "怪",
+  "pinyin": "guài",
+  "meaning": "strange; to blame",
+  "dictionary": "unusual, strange, peculiar",
+  "theme": "Strange & different",
+  "shape": "⿰忄圣"
+ },
+ {
+  "hanzi": "异",
+  "pinyin": "yì",
+  "meaning": "different",
+  "dictionary": "different, strange, unusual; foreign; surprising",
+  "theme": "Strange & different",
+  "shape": "⿱巳廾"
+ },
+ {
+  "hanzi": "同",
+  "pinyin": "tóng",
+  "meaning": "same; together",
+  "dictionary": "same, similar; together with, alike",
+  "theme": "Strange & different",
+  "shape": "⿵凡口"
+ },
+ {
+  "hanzi": "似",
+  "pinyin": "shì",
+  "meaning": "to seem; similar",
+  "dictionary": "resembling, similar to; as if, to seem",
+  "theme": "Strange & different",
+  "shape": "⿰亻以"
+ }
+]

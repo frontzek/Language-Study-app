@@ -1,0 +1,802 @@
+[
+ {
+  "hanzi": "音",
+  "pinyin": "yīn",
+  "meaning": "sound",
+  "dictionary": "sound, tone, pitch, pronunciation",
+  "theme": "Sound & performance",
+  "shape": "⿱立日"
+ },
+ {
+  "hanzi": "声",
+  "pinyin": "shēng",
+  "meaning": "sound; voice",
+  "dictionary": "sound, noise; voice, tone, music",
+  "theme": "Sound & performance",
+  "shape": "⿱士？"
+ },
+ {
+  "hanzi": "演",
+  "pinyin": "yǎn",
+  "meaning": "to perform",
+  "dictionary": "to perform, to act, to put on a play",
+  "theme": "Sound & performance",
+  "shape": "⿰氵寅"
+ },
+ {
+  "hanzi": "响",
+  "pinyin": "xiǎng",
+  "meaning": "sound; to ring",
+  "dictionary": "to make noise, to make sound; sound",
+  "theme": "Sound & performance",
+  "shape": "⿰口向"
+ },
+ {
+  "hanzi": "乐",
+  "pinyin": "lè",
+  "meaning": "happy; music",
+  "dictionary": "cheerful, happy, laughing; music",
+  "theme": "Sound & performance",
+  "shape": "⿻⿱丿？小"
+ },
+ {
+  "hanzi": "受",
+  "pinyin": "shòu",
+  "meaning": "to receive; to suffer",
+  "dictionary": "to receive, to get, to accept; to bear",
+  "theme": "Giving & receiving",
+  "shape": "⿳爫冖又"
+ },
+ {
+  "hanzi": "收",
+  "pinyin": "shōu",
+  "meaning": "to receive; to collect",
+  "dictionary": "to collect, to gather, to harvest",
+  "theme": "Giving & receiving",
+  "shape": "⿰丩攵"
+ },
+ {
+  "hanzi": "送",
+  "pinyin": "sòng",
+  "meaning": "to send; to give",
+  "dictionary": "to see off, to send off, to dispatch; to give",
+  "theme": "Giving & receiving",
+  "shape": "⿺辶关"
+ },
+ {
+  "hanzi": "付",
+  "pinyin": "fù",
+  "meaning": "to pay",
+  "dictionary": "give, deliver, pay, hand over; entrust",
+  "theme": "Giving & receiving",
+  "shape": "⿰亻寸"
+ },
+ {
+  "hanzi": "供",
+  "pinyin": "gōng",
+  "meaning": "to supply",
+  "dictionary": "to supply, to provide for; to offer in worship",
+  "theme": "Giving & receiving",
+  "shape": "⿰亻共"
+ },
+ {
+  "hanzi": "通",
+  "pinyin": "tōng",
+  "meaning": "to pass through; to connect",
+  "dictionary": "to pass through, to open, to connect; to communicate; common",
+  "theme": "Reaching & leaving",
+  "shape": "⿺辶甬"
+ },
+ {
+  "hanzi": "达",
+  "pinyin": "dá",
+  "meaning": "to reach",
+  "dictionary": "to reach, to arrive at; intelligent",
+  "theme": "Reaching & leaving",
+  "shape": "⿺辶大"
+ },
+ {
+  "hanzi": "离",
+  "pinyin": "lí",
+  "meaning": "to leave; away from",
+  "dictionary": "rare beast; strange; elegant",
+  "theme": "Reaching & leaving",
+  "shape": "⿱⿱亠凶禸"
+ },
+ {
+  "hanzi": "遇",
+  "pinyin": "yù",
+  "meaning": "to meet; to encounter",
+  "dictionary": "to meet, to encounter, to come across",
+  "theme": "Reaching & leaving",
+  "shape": "⿺辶禺"
+ },
+ {
+  "hanzi": "临",
+  "pinyin": "lín",
+  "meaning": "to face; about to",
+  "dictionary": "to draw near, to approach; to descend",
+  "theme": "Reaching & leaving",
+  "shape": "⿰⿰？丨？"
+ },
+ {
+  "hanzi": "派",
+  "pinyin": "pài",
+  "meaning": "faction; to dispatch",
+  "dictionary": "clique, faction, group, sect",
+  "theme": "Organizations + Money + Business & economy",
+  "shape": "⿰氵⿸？氏"
+ },
+ {
+  "hanzi": "税",
+  "pinyin": "shuì",
+  "meaning": "tax",
+  "dictionary": "taxes",
+  "theme": "Organizations + Money + Business & economy",
+  "shape": "⿰禾兑"
+ },
+ {
+  "hanzi": "销",
+  "pinyin": "xiāo",
+  "meaning": "to sell; to cancel",
+  "dictionary": "to fuse, to melt; to market, to sell",
+  "theme": "Organizations + Money + Business & economy",
+  "shape": "⿰钅肖"
+ },
+ {
+  "hanzi": "经",
+  "pinyin": "jīng",
+  "meaning": "to pass through; classic",
+  "dictionary": "the classics; to experience, to undergo",
+  "theme": "Organizations + Money + Business & economy",
+  "shape": "⿰纟⿱？工"
+ },
+ {
+  "hanzi": "济",
+  "pinyin": "jì",
+  "meaning": "to help; to cross",
+  "dictionary": "to aid, to help, to relieve; to ferry across",
+  "theme": "Organizations + Money + Business & economy",
+  "shape": "⿰氵齐"
+ },
+ {
+  "hanzi": "应",
+  "pinyin": "yīng",
+  "meaning": "should; to answer",
+  "dictionary": "should, must; to respond, to handle; to deal with, to cope",
+  "theme": "Modal verbs",
+  "shape": "⿸广⿱⺍一"
+ },
+ {
+  "hanzi": "须",
+  "pinyin": "xū",
+  "meaning": "must; have to",
+  "dictionary": "beard; must; necessary",
+  "theme": "Modal verbs",
+  "shape": "⿰彡页"
+ },
+ {
+  "hanzi": "需",
+  "pinyin": "xū",
+  "meaning": "to need",
+  "dictionary": "to need, to require; must",
+  "theme": "Modal verbs",
+  "shape": "⿱雨而"
+ },
+ {
+  "hanzi": "敢",
+  "pinyin": "gǎn",
+  "meaning": "to dare",
+  "dictionary": "bold, brave; to dare, to venture",
+  "theme": "Modal verbs",
+  "shape": "⿰⿱？耳攵"
+ },
+ {
+  "hanzi": "肯",
+  "pinyin": "kěn",
+  "meaning": "willing; to agree",
+  "dictionary": "to agree to, to consent, to permit; ready, willing",
+  "theme": "Modal verbs",
+  "shape": "⿱止⺼"
+ },
+ {
+  "hanzi": "处",
+  "pinyin": "chù",
+  "meaning": "place",
+  "dictionary": "to reside at, to live in; place, locale; department",
+  "theme": "Places & scenery",
+  "shape": "⿺夂卜"
+ },
+ {
+  "hanzi": "间",
+  "pinyin": "jiān",
+  "meaning": "between; room",
+  "dictionary": "between, among; midpoint; space, place, locality",
+  "theme": "Places & scenery",
+  "shape": "⿵门日"
+ },
+ {
+  "hanzi": "野",
+  "pinyin": "yě",
+  "meaning": "wild; open country",
+  "dictionary": "field, open country; wilderness",
+  "theme": "Places & scenery",
+  "shape": "⿰里予"
+ },
+ {
+  "hanzi": "陆",
+  "pinyin": "lù",
+  "meaning": "land",
+  "dictionary": "land, continent; six (bankers' anti-fraud numeral)",
+  "theme": "Places & scenery",
+  "shape": "⿰阝击"
+ },
+ {
+  "hanzi": "景",
+  "pinyin": "jǐng",
+  "meaning": "scenery",
+  "dictionary": "scenery, view; conditions, circumstances",
+  "theme": "Places & scenery",
+  "shape": "⿱日京"
+ },
+ {
+  "hanzi": "耳",
+  "pinyin": "ěr",
+  "meaning": "ear",
+  "dictionary": "ear; to hear, to hear of; handle",
+  "theme": "Body",
+  "shape": "⿻？二"
+ },
+ {
+  "hanzi": "口",
+  "pinyin": "kǒu",
+  "meaning": "mouth",
+  "dictionary": "mouth; entrance, gate, opening",
+  "theme": "Body",
+  "shape": "⿱冂一"
+ },
+ {
+  "hanzi": "脚",
+  "pinyin": "jiǎo",
+  "meaning": "foot",
+  "dictionary": "leg, foot; foundation, base",
+  "theme": "Body",
+  "shape": "⿰⺼却"
+ },
+ {
+  "hanzi": "脑",
+  "pinyin": "nǎo",
+  "meaning": "brain",
+  "dictionary": "brain",
+  "theme": "Body",
+  "shape": "⿰⺼⿱亠凶"
+ },
+ {
+  "hanzi": "体",
+  "pinyin": "tǐ",
+  "meaning": "body",
+  "dictionary": "body; group, class; form, style, system",
+  "theme": "Body",
+  "shape": "⿰亻本"
+ },
+ {
+  "hanzi": "含",
+  "pinyin": "hán",
+  "meaning": "to contain",
+  "dictionary": "to hold in the mouth; to contain; to cherish",
+  "theme": "Being & having",
+  "shape": "⿱今口"
+ },
+ {
+  "hanzi": "占",
+  "pinyin": "zhàn",
+  "meaning": "to occupy; to take",
+  "dictionary": "to divine; to observe; to versify",
+  "theme": "Being & having",
+  "shape": "⿱⺊口"
+ },
+ {
+  "hanzi": "具",
+  "pinyin": "jù",
+  "meaning": "tool; to possess",
+  "dictionary": "tool, implement; to draw up, to write",
+  "theme": "Being & having",
+  "shape": "⿱目⿱一八"
+ },
+ {
+  "hanzi": "持",
+  "pinyin": "chí",
+  "meaning": "to hold; to keep",
+  "dictionary": "to hold, to support, to sustain",
+  "theme": "Being & having",
+  "shape": "⿰扌寺"
+ },
+ {
+  "hanzi": "保",
+  "pinyin": "bǎo",
+  "meaning": "to protect",
+  "dictionary": "to safeguard, to protect, to defend, to care for",
+  "theme": "Being & having",
+  "shape": "⿰亻呆"
+ },
+ {
+  "hanzi": "修",
+  "pinyin": "xiū",
+  "meaning": "to repair",
+  "dictionary": "to study; to repair; to decorate; to cultivate",
+  "theme": "Making & building",
+  "shape": "⿱攸彡"
+ },
+ {
+  "hanzi": "装",
+  "pinyin": "zhuāng",
+  "meaning": "to install; to pretend",
+  "dictionary": "dress, clothes, attire; to wear, to install",
+  "theme": "Making & building",
+  "shape": "⿱壮衣"
+ },
+ {
+  "hanzi": "织",
+  "pinyin": "zhī",
+  "meaning": "to weave",
+  "dictionary": "to knit, to weave; to organize, to unite",
+  "theme": "Making & building",
+  "shape": "⿰纟只"
+ },
+ {
+  "hanzi": "备",
+  "pinyin": "bèi",
+  "meaning": "to prepare",
+  "dictionary": "to prepare; to get ready, to equip; ready; perfect",
+  "theme": "Making & building",
+  "shape": "⿱夂田"
+ },
+ {
+  "hanzi": "构",
+  "pinyin": "gòu",
+  "meaning": "to construct",
+  "dictionary": "to compose, to make; building, frame, structure",
+  "theme": "Making & building",
+  "shape": "⿰木勾"
+ },
+ {
+  "hanzi": "果",
+  "pinyin": "guǒ",
+  "meaning": "fruit; result",
+  "dictionary": "fruit, nut; result",
+  "theme": "Solving & results",
+  "shape": "⿱田木"
+ },
+ {
+  "hanzi": "致",
+  "pinyin": "zhì",
+  "meaning": "to cause; to lead to",
+  "dictionary": "to send; to present, to deliver; to cause; consequence",
+  "theme": "Solving & results",
+  "shape": "⿰至攵"
+ },
+ {
+  "hanzi": "解",
+  "pinyin": "jiě",
+  "meaning": "to untie; to solve",
+  "dictionary": "to explain; to loosen; to unfasten, to untie",
+  "theme": "Solving & results",
+  "shape": "⿰角⿱刀牛"
+ },
+ {
+  "hanzi": "救",
+  "pinyin": "jiù",
+  "meaning": "to rescue",
+  "dictionary": "aid, help; to rescue, to save",
+  "theme": "Solving & results",
+  "shape": "⿰求攵"
+ },
+ {
+  "hanzi": "补",
+  "pinyin": "bǔ",
+  "meaning": "to repair; to supplement",
+  "dictionary": "to fix, to mend, to patch, to restore",
+  "theme": "Solving & results",
+  "shape": "⿰衤卜"
+ },
+ {
+  "hanzi": "爱",
+  "pinyin": "ài",
+  "meaning": "love",
+  "dictionary": "to love, to like, to be fond of; love, affection",
+  "theme": "Emotions",
+  "shape": "⿱⿱爫冖友"
+ },
+ {
+  "hanzi": "喜",
+  "pinyin": "xǐ",
+  "meaning": "to like; happy",
+  "dictionary": "to love; to enjoy, to be happy; joyful, glad",
+  "theme": "Emotions",
+  "shape": "⿱壴口"
+ },
+ {
+  "hanzi": "欢",
+  "pinyin": "huān",
+  "meaning": "joyful",
+  "dictionary": "happy, glad, joyful",
+  "theme": "Emotions",
+  "shape": "⿰又欠"
+ },
+ {
+  "hanzi": "笑",
+  "pinyin": "xiào",
+  "meaning": "to laugh; to smile",
+  "dictionary": "to smile, to laugh; to giggle; to snicker",
+  "theme": "Emotions",
+  "shape": "⿱⺮夭"
+ },
+ {
+  "hanzi": "怕",
+  "pinyin": "pà",
+  "meaning": "afraid",
+  "dictionary": "to fear, to be afraid of; apprehensive",
+  "theme": "Emotions",
+  "shape": "⿰忄白"
+ },
+ {
+  "hanzi": "负",
+  "pinyin": "fù",
+  "meaning": "to bear",
+  "dictionary": "load, burden; to carry, to bear",
+  "theme": "Duty & work",
+  "shape": "⿱⺈贝"
+ },
+ {
+  "hanzi": "责",
+  "pinyin": "zé",
+  "meaning": "duty; to blame",
+  "dictionary": "one's responsibility, duty",
+  "theme": "Duty & work",
+  "shape": "⿱龶贝"
+ },
+ {
+  "hanzi": "担",
+  "pinyin": "dān",
+  "meaning": "to carry; to bear",
+  "dictionary": "to bear, to carry; burden, responsibility",
+  "theme": "Duty & work",
+  "shape": "⿰扌旦"
+ },
+ {
+  "hanzi": "任",
+  "pinyin": "rèn",
+  "meaning": "duty; to appoint",
+  "dictionary": "to trust, to rely on; to appoint; to bear; duty, office",
+  "theme": "Duty & work",
+  "shape": "⿰亻壬"
+ },
+ {
+  "hanzi": "职",
+  "pinyin": "zhí",
+  "meaning": "duty; post",
+  "dictionary": "duty, profession; office, post",
+  "theme": "Duty & work",
+  "shape": "⿰耳只"
+ },
+ {
+  "hanzi": "睡",
+  "pinyin": "shuì",
+  "meaning": "to sleep",
+  "dictionary": "to sleep, to doze",
+  "theme": "Posture & dwelling",
+  "shape": "⿰目垂"
+ },
+ {
+  "hanzi": "坐",
+  "pinyin": "zuò",
+  "meaning": "to sit",
+  "dictionary": "seat; to sit; to ride, to travel by",
+  "theme": "Posture & dwelling",
+  "shape": "⿻从土"
+ },
+ {
+  "hanzi": "住",
+  "pinyin": "zhù",
+  "meaning": "to live; to stay",
+  "dictionary": "to reside, to live at, to dwell, to lodge; to stop",
+  "theme": "Posture & dwelling",
+  "shape": "⿰亻主"
+ },
+ {
+  "hanzi": "居",
+  "pinyin": "jū",
+  "meaning": "to reside",
+  "dictionary": "to live, to reside; to dwell; to sit",
+  "theme": "Posture & dwelling",
+  "shape": "⿸户古"
+ },
+ {
+  "hanzi": "立",
+  "pinyin": "lì",
+  "meaning": "to stand",
+  "dictionary": "to stand; to establish, to set up",
+  "theme": "Posture & dwelling",
+  "shape": "⿳亠丷一"
+ },
+ {
+  "hanzi": "梦",
+  "pinyin": "mèng",
+  "meaning": "dream",
+  "dictionary": "dream",
+  "theme": "Feeling & wishing + Thinking + Planning",
+  "shape": "⿱林夕"
+ },
+ {
+  "hanzi": "兴",
+  "pinyin": "xìng",
+  "meaning": "interest; to flourish",
+  "dictionary": "to thrive, to prosper, to flourish",
+  "theme": "Feeling & wishing + Thinking + Planning",
+  "shape": "⿳⺍一八"
+ },
+ {
+  "hanzi": "意",
+  "pinyin": "yì",
+  "meaning": "meaning; idea",
+  "dictionary": "thought, idea, opinion; desire, wish; meaning, intention",
+  "theme": "Feeling & wishing + Thinking + Planning",
+  "shape": "⿱音心"
+ },
+ {
+  "hanzi": "算",
+  "pinyin": "suàn",
+  "meaning": "to calculate",
+  "dictionary": "to calculate, to count; to figure, to plan",
+  "theme": "Feeling & wishing + Thinking + Planning",
+  "shape": "⿱⺮具"
+ },
+ {
+  "hanzi": "测",
+  "pinyin": "cè",
+  "meaning": "to measure",
+  "dictionary": "to survey, to measure; to estimate, to conjecture",
+  "theme": "Feeling & wishing + Thinking + Planning",
+  "shape": "⿰氵则"
+ },
+ {
+  "hanzi": "钱",
+  "pinyin": "qián",
+  "meaning": "money",
+  "dictionary": "money, currency, coins",
+  "theme": "Money",
+  "shape": "⿰钅戋"
+ },
+ {
+  "hanzi": "财",
+  "pinyin": "cái",
+  "meaning": "wealth",
+  "dictionary": "riches, wealth, valuables",
+  "theme": "Money",
+  "shape": "⿰贝才"
+ },
+ {
+  "hanzi": "价",
+  "pinyin": "jià",
+  "meaning": "price",
+  "dictionary": "price, value",
+  "theme": "Money",
+  "shape": "⿰亻介"
+ },
+ {
+  "hanzi": "值",
+  "pinyin": "zhí",
+  "meaning": "value; worth",
+  "dictionary": "price, value, worth",
+  "theme": "Money",
+  "shape": "⿰亻直"
+ },
+ {
+  "hanzi": "费",
+  "pinyin": "fèi",
+  "meaning": "fee; to spend",
+  "dictionary": "expenses, fees; to cost, to spend; wasteful",
+  "theme": "Money",
+  "shape": "⿱弗贝"
+ },
+ {
+  "hanzi": "电",
+  "pinyin": "diàn",
+  "meaning": "electricity",
+  "dictionary": "electricity; electric; lightning",
+  "theme": "Electricity & tech",
+  "shape": "⿻曰乚"
+ },
+ {
+  "hanzi": "线",
+  "pinyin": "xiàn",
+  "meaning": "line; thread",
+  "dictionary": "line, thread, wire; clue, trail",
+  "theme": "Electricity & tech",
+  "shape": "⿰纟戋"
+ },
+ {
+  "hanzi": "网",
+  "pinyin": "wǎng",
+  "meaning": "net; web",
+  "dictionary": "net; network",
+  "theme": "Electricity & tech",
+  "shape": "⿵冂⿰乂乂"
+ },
+ {
+  "hanzi": "核",
+  "pinyin": "hé",
+  "meaning": "core; nuclear",
+  "dictionary": "core, kernel; nut, seed; atom",
+  "theme": "Electricity & tech",
+  "shape": "⿰木亥"
+ },
+ {
+  "hanzi": "模",
+  "pinyin": "mó",
+  "meaning": "model; mold",
+  "dictionary": "model, pattern, standard; to copy, to imitate",
+  "theme": "Electricity & tech",
+  "shape": "⿰木莫"
+ },
+ {
+  "hanzi": "拿",
+  "pinyin": "ná",
+  "meaning": "to take; to hold",
+  "dictionary": "to bring, to grasp, to hold, to take",
+  "theme": "Hand actions",
+  "shape": "⿱合手"
+ },
+ {
+  "hanzi": "取",
+  "pinyin": "qǔ",
+  "meaning": "to take; to get",
+  "dictionary": "to take, to receive, to obtain; to select",
+  "theme": "Hand actions",
+  "shape": "⿰耳又"
+ },
+ {
+  "hanzi": "抓",
+  "pinyin": "zhuā",
+  "meaning": "to grab",
+  "dictionary": "to clutch, to grab, to seize",
+  "theme": "Hand actions",
+  "shape": "⿰扌爪"
+ },
+ {
+  "hanzi": "拉",
+  "pinyin": "lā",
+  "meaning": "to pull",
+  "dictionary": "to pull, to drag; to seize, to hold; to lengthen; to play (a violin)",
+  "theme": "Hand actions",
+  "shape": "⿰扌立"
+ },
+ {
+  "hanzi": "推",
+  "pinyin": "tuī",
+  "meaning": "to push",
+  "dictionary": "to push; to expel; to drive; to decline",
+  "theme": "Hand actions",
+  "shape": "⿰扌隹"
+ },
+ {
+  "hanzi": "继",
+  "pinyin": "jì",
+  "meaning": "to continue",
+  "dictionary": "to continue, to carry on; to succeed, to inherit",
+  "theme": "Continuing & finishing",
+  "shape": "⿰纟⿺？米"
+ },
+ {
+  "hanzi": "续",
+  "pinyin": "xù",
+  "meaning": "to continue",
+  "dictionary": "continuous, serial",
+  "theme": "Continuing & finishing",
+  "shape": "⿰纟卖"
+ },
+ {
+  "hanzi": "止",
+  "pinyin": "zhǐ",
+  "meaning": "to stop",
+  "dictionary": "to stop, to halt; to detain; to desist",
+  "theme": "Continuing & finishing",
+  "shape": "⿻上丨"
+ },
+ {
+  "hanzi": "停",
+  "pinyin": "tíng",
+  "meaning": "to stop",
+  "dictionary": "to suspend, to halt, to delay; suitable",
+  "theme": "Continuing & finishing",
+  "shape": "⿰亻亭"
+ },
+ {
+  "hanzi": "完",
+  "pinyin": "wán",
+  "meaning": "to finish; complete",
+  "dictionary": "to complete, to finish, to settle; whole",
+  "theme": "Continuing & finishing",
+  "shape": "⿱宀元"
+ },
+ {
+  "hanzi": "欧",
+  "pinyin": "ōu",
+  "meaning": "Europe",
+  "dictionary": "Europe, ohm; surname",
+  "theme": "Nations",
+  "shape": "⿰区欠"
+ },
+ {
+  "hanzi": "华",
+  "pinyin": "huá",
+  "meaning": "China; splendid",
+  "dictionary": "flowery; illustrious; Chinese",
+  "theme": "Nations",
+  "shape": "⿱化十"
+ },
+ {
+  "hanzi": "汉",
+  "pinyin": "hàn",
+  "meaning": "Han; Chinese",
+  "dictionary": "Chinese people; Chinese language",
+  "theme": "Nations",
+  "shape": "⿰氵又"
+ },
+ {
+  "hanzi": "美",
+  "pinyin": "měi",
+  "meaning": "beautiful",
+  "dictionary": "beautiful, pretty; pleasing",
+  "theme": "Nations",
+  "shape": "⿱羊大"
+ },
+ {
+  "hanzi": "洲",
+  "pinyin": "zhōu",
+  "meaning": "continent",
+  "dictionary": "continent; island",
+  "theme": "Nations",
+  "shape": "⿰氵州"
+ },
+ {
+  "hanzi": "某",
+  "pinyin": "mǒu",
+  "meaning": "certain; some",
+  "dictionary": "some, someone; a certain thing or person",
+  "theme": "All, each & other",
+  "shape": "⿱甘木"
+ },
+ {
+  "hanzi": "另",
+  "pinyin": "lìng",
+  "meaning": "another; other",
+  "dictionary": "another; separate, other",
+  "theme": "All, each & other",
+  "shape": "⿱口力"
+ },
+ {
+  "hanzi": "余",
+  "pinyin": "yú",
+  "meaning": "remainder; surplus",
+  "dictionary": "surplus, remainder; surname",
+  "theme": "All, each & other",
+  "shape": "⿱人？"
+ },
+ {
+  "hanzi": "够",
+  "pinyin": "gòu",
+  "meaning": "enough",
+  "dictionary": "enough, adequate; to reach, to attain; to pass muster",
+  "theme": "All, each & other",
+  "shape": "⿰句多"
+ },
+ {
+  "hanzi": "足",
+  "pinyin": "zú",
+  "meaning": "foot; enough",
+  "dictionary": "foot; to attain, to satisfy; enough",
+  "theme": "All, each & other",
+  "shape": "⿱口？"
+ }
+]

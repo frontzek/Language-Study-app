@@ -1,0 +1,802 @@
+[
+ {
+  "hanzi": "端",
+  "pinyin": "duān",
+  "meaning": "end; tip",
+  "dictionary": "end, extreme; head; beginning",
+  "theme": "Mixed: Compass & edges / Foreign name sounds / Fit & smooth / Planning",
+  "shape": "⿰立耑"
+ },
+ {
+  "hanzi": "勒",
+  "pinyin": "lè",
+  "meaning": "to rein in; (phonetic: le)",
+  "dictionary": "to strangle; to tighten",
+  "theme": "Mixed: Compass & edges / Foreign name sounds / Fit & smooth / Planning",
+  "shape": "⿰革力"
+ },
+ {
+  "hanzi": "顺",
+  "pinyin": "shùn",
+  "meaning": "smooth; to follow",
+  "dictionary": "to submit to, to obey, to go along with",
+  "theme": "Mixed: Compass & edges / Foreign name sounds / Fit & smooth / Planning",
+  "shape": "⿰川页"
+ },
+ {
+  "hanzi": "直",
+  "pinyin": "zhí",
+  "meaning": "straight",
+  "dictionary": "straight, vertical; candid, direct, frank",
+  "theme": "Mixed: Compass & edges / Foreign name sounds / Fit & smooth / Planning",
+  "shape": "⿳十目一"
+ },
+ {
+  "hanzi": "预",
+  "pinyin": "yù",
+  "meaning": "in advance",
+  "dictionary": "to prepare, to arrange; in advance",
+  "theme": "Mixed: Compass & edges / Foreign name sounds / Fit & smooth / Planning",
+  "shape": "⿰予页"
+ },
+ {
+  "hanzi": "男",
+  "pinyin": "nán",
+  "meaning": "male; man",
+  "dictionary": "man, boy; male; baron; surname",
+  "theme": "Relatives & marriage",
+  "shape": "⿱田力"
+ },
+ {
+  "hanzi": "夫",
+  "pinyin": "fū",
+  "meaning": "husband; man",
+  "dictionary": "man, husband; worker; those",
+  "theme": "Relatives & marriage",
+  "shape": "⿻一大"
+ },
+ {
+  "hanzi": "妇",
+  "pinyin": "fù",
+  "meaning": "woman; wife",
+  "dictionary": "married woman; wife",
+  "theme": "Relatives & marriage",
+  "shape": "⿰女彐"
+ },
+ {
+  "hanzi": "娘",
+  "pinyin": "niáng",
+  "meaning": "mother; young woman",
+  "dictionary": "mother; young girl; woman; wife",
+  "theme": "Relatives & marriage",
+  "shape": "⿰女良"
+ },
+ {
+  "hanzi": "婚",
+  "pinyin": "hūn",
+  "meaning": "marriage",
+  "dictionary": "to get married; marriage, wedding",
+  "theme": "Relatives & marriage",
+  "shape": "⿰女昏"
+ },
+ {
+  "hanzi": "失",
+  "pinyin": "shī",
+  "meaning": "to lose",
+  "dictionary": "to lose; to make a mistake, to neglect",
+  "theme": "Loss & damage",
+  "shape": "⿻丿夫"
+ },
+ {
+  "hanzi": "误",
+  "pinyin": "wù",
+  "meaning": "mistake; error",
+  "dictionary": "error, fault, mistake; to delay",
+  "theme": "Loss & damage",
+  "shape": "⿰讠吴"
+ },
+ {
+  "hanzi": "差",
+  "pinyin": "chà",
+  "meaning": "to differ; lacking",
+  "dictionary": "difference, gap; almost, nearly; in error; an officer",
+  "theme": "Loss & damage",
+  "shape": "⿸羊工"
+ },
+ {
+  "hanzi": "损",
+  "pinyin": "sǔn",
+  "meaning": "to damage; to lose",
+  "dictionary": "to damage, to harm",
+  "theme": "Loss & damage",
+  "shape": "⿰扌员"
+ },
+ {
+  "hanzi": "缺",
+  "pinyin": "quē",
+  "meaning": "to lack",
+  "dictionary": "to lack, to be short; vacancy, gap, deficit",
+  "theme": "Loss & damage",
+  "shape": "⿰缶夬"
+ },
+ {
+  "hanzi": "胡",
+  "pinyin": "hú",
+  "meaning": "Hu (surname); recklessly",
+  "dictionary": "recklessly, foolishly; wildly",
+  "theme": "Surnames + Foreign name sounds",
+  "shape": "⿰古⺼"
+ },
+ {
+  "hanzi": "楚",
+  "pinyin": "chǔ",
+  "meaning": "Chu (surname); clear",
+  "dictionary": "clear, distinct; pain, suffering; surname",
+  "theme": "Surnames + Foreign name sounds",
+  "shape": "⿱林疋"
+ },
+ {
+  "hanzi": "卡",
+  "pinyin": "kǎ",
+  "meaning": "card",
+  "dictionary": "card, punch card; calorie",
+  "theme": "Surnames + Foreign name sounds",
+  "shape": "⿱上卜"
+ },
+ {
+  "hanzi": "罗",
+  "pinyin": "luó",
+  "meaning": "(phonetic: luo); net",
+  "dictionary": "gauze, net; to collect, to display",
+  "theme": "Surnames + Foreign name sounds",
+  "shape": "⿱罒夕"
+ },
+ {
+  "hanzi": "洛",
+  "pinyin": "luò",
+  "meaning": "(phonetic: luo)",
+  "dictionary": "a river in the Shanxi province; a city",
+  "theme": "Surnames + Foreign name sounds",
+  "shape": "⿰氵各"
+ },
+ {
+  "hanzi": "容",
+  "pinyin": "róng",
+  "meaning": "to hold; to allow",
+  "dictionary": "appearance, looks; form, figure; to contain, to hold",
+  "theme": "Containing & limiting",
+  "shape": "⿱宀谷"
+ },
+ {
+  "hanzi": "括",
+  "pinyin": "kuò",
+  "meaning": "to include",
+  "dictionary": "to embrace, to enclose, to include",
+  "theme": "Containing & limiting",
+  "shape": "⿰扌舌"
+ },
+ {
+  "hanzi": "限",
+  "pinyin": "xiàn",
+  "meaning": "to limit",
+  "dictionary": "boundary, limit, line",
+  "theme": "Containing & limiting",
+  "shape": "⿰阝艮"
+ },
+ {
+  "hanzi": "禁",
+  "pinyin": "jìn",
+  "meaning": "to forbid",
+  "dictionary": "to restrict, to prohibit, to forbid; to endure",
+  "theme": "Containing & limiting",
+  "shape": "⿱林示"
+ },
+ {
+  "hanzi": "附",
+  "pinyin": "fù",
+  "meaning": "to attach",
+  "dictionary": "nearby; to adhere to, to attach; to rely on",
+  "theme": "Containing & limiting",
+  "shape": "⿰阝付"
+ },
+ {
+  "hanzi": "密",
+  "pinyin": "mì",
+  "meaning": "secret; dense",
+  "dictionary": "secret, confidential; intimate, close; dense, thick",
+  "theme": "Mixed: Secrets & hiding / Intensity / Food & drink",
+  "shape": "⿱宓山"
+ },
+ {
+  "hanzi": "藏",
+  "pinyin": "cáng",
+  "meaning": "to hide",
+  "dictionary": "to conceal, to hide; to hoard, to store",
+  "theme": "Mixed: Secrets & hiding / Intensity / Food & drink",
+  "shape": "⿱艹臧"
+ },
+ {
+  "hanzi": "避",
+  "pinyin": "bì",
+  "meaning": "to avoid",
+  "dictionary": "to avoid, to turn away; to escape, to hide",
+  "theme": "Mixed: Secrets & hiding / Intensity / Food & drink",
+  "shape": "⿺辶辟"
+ },
+ {
+  "hanzi": "超",
+  "pinyin": "chāo",
+  "meaning": "to exceed",
+  "dictionary": "to jump over, to leap over; to overtake, to surpass",
+  "theme": "Mixed: Secrets & hiding / Intensity / Food & drink",
+  "shape": "⿺走召"
+ },
+ {
+  "hanzi": "米",
+  "pinyin": "mǐ",
+  "meaning": "rice; meter",
+  "dictionary": "rice, millet, grain",
+  "theme": "Mixed: Secrets & hiding / Intensity / Food & drink",
+  "shape": "⿻丷木"
+ },
+ {
+  "hanzi": "吃",
+  "pinyin": "chī",
+  "meaning": "to eat",
+  "dictionary": "to eat; to drink; to suffer, to endure, to bear",
+  "theme": "Food & drink",
+  "shape": "⿰口乞"
+ },
+ {
+  "hanzi": "喝",
+  "pinyin": "hē",
+  "meaning": "to drink",
+  "dictionary": "to drink; to shout, to call out",
+  "theme": "Food & drink",
+  "shape": "⿰口曷"
+ },
+ {
+  "hanzi": "饭",
+  "pinyin": "fàn",
+  "meaning": "meal; rice",
+  "dictionary": "meal, food; cooked rice",
+  "theme": "Food & drink",
+  "shape": "⿰饣反"
+ },
+ {
+  "hanzi": "食",
+  "pinyin": "shí",
+  "meaning": "food; to eat",
+  "dictionary": "food; to eat",
+  "theme": "Food & drink",
+  "shape": "⿱人良"
+ },
+ {
+  "hanzi": "酒",
+  "pinyin": "jiǔ",
+  "meaning": "alcohol",
+  "dictionary": "wine, spirits, liquor, alcohol",
+  "theme": "Food & drink",
+  "shape": "⿰氵酉"
+ },
+ {
+  "hanzi": "牙",
+  "pinyin": "yá",
+  "meaning": "tooth",
+  "dictionary": "tooth, molar; fang, tusk; serrated",
+  "theme": "Body",
+  "shape": "？"
+ },
+ {
+  "hanzi": "额",
+  "pinyin": "é",
+  "meaning": "forehead; amount",
+  "dictionary": "forehead; quota, amount",
+  "theme": "Body",
+  "shape": "⿰客页"
+ },
+ {
+  "hanzi": "背",
+  "pinyin": "bèi",
+  "meaning": "back; to carry on back",
+  "dictionary": "back, backside; to betray, to violate",
+  "theme": "Body",
+  "shape": "⿱北⺼"
+ },
+ {
+  "hanzi": "指",
+  "pinyin": "zhǐ",
+  "meaning": "finger; to point",
+  "dictionary": "finger, toe; to point, to indicate",
+  "theme": "Body",
+  "shape": "⿰扌旨"
+ },
+ {
+  "hanzi": "掌",
+  "pinyin": "zhǎng",
+  "meaning": "palm; to control",
+  "dictionary": "in charge; the palm of the hand, the sole of the foot",
+  "theme": "Body",
+  "shape": "⿱尚手"
+ },
+ {
+  "hanzi": "破",
+  "pinyin": "pò",
+  "meaning": "broken; to break",
+  "dictionary": "to break, to rout; to ruin, to destroy",
+  "theme": "Loss & damage",
+  "shape": "⿰石皮"
+ },
+ {
+  "hanzi": "困",
+  "pinyin": "kùn",
+  "meaning": "trapped; sleepy",
+  "dictionary": "to surround; to besiege; surrounded, in distress; poor; tired, sleepy",
+  "theme": "Loss & damage",
+  "shape": "⿴囗木"
+ },
+ {
+  "hanzi": "遗",
+  "pinyin": "yí",
+  "meaning": "to leave behind",
+  "dictionary": "to lose; a lost article",
+  "theme": "Loss & damage",
+  "shape": "⿺辶贵"
+ },
+ {
+  "hanzi": "留",
+  "pinyin": "liú",
+  "meaning": "to stay; to leave behind",
+  "dictionary": "to stay, to remain; to preserve, to keep; to leave a message; ",
+  "theme": "Loss & damage",
+  "shape": "⿱卯田"
+ },
+ {
+  "hanzi": "灭",
+  "pinyin": "miè",
+  "meaning": "to destroy",
+  "dictionary": "to extinguish; to wipe out",
+  "theme": "Loss & damage",
+  "shape": "⿱一火"
+ },
+ {
+  "hanzi": "影",
+  "pinyin": "yǐng",
+  "meaning": "shadow; film",
+  "dictionary": "shadow; image, reflection; photograph",
+  "theme": "Arts",
+  "shape": "⿰景彡"
+ },
+ {
+  "hanzi": "剧",
+  "pinyin": "jù",
+  "meaning": "drama",
+  "dictionary": "theatrical plays, opera, drama; severe, acute",
+  "theme": "Arts",
+  "shape": "⿰居刂"
+ },
+ {
+  "hanzi": "诗",
+  "pinyin": "shī",
+  "meaning": "poem",
+  "dictionary": "poetry; poem, verse, ode",
+  "theme": "Arts",
+  "shape": "⿰讠寺"
+ },
+ {
+  "hanzi": "艺",
+  "pinyin": "yì",
+  "meaning": "art; skill",
+  "dictionary": "art; talent, ability; craft",
+  "theme": "Arts",
+  "shape": "⿱艹乙"
+ },
+ {
+  "hanzi": "画",
+  "pinyin": "huà",
+  "meaning": "to draw; painting",
+  "dictionary": "picture, painting, drawing; to draw",
+  "theme": "Arts",
+  "shape": "⿱一⿶凵田"
+ },
+ {
+  "hanzi": "跑",
+  "pinyin": "pǎo",
+  "meaning": "to run",
+  "dictionary": "to run, to flee, to escape",
+  "theme": "Fast movement",
+  "shape": "⿰足包"
+ },
+ {
+  "hanzi": "飞",
+  "pinyin": "fēi",
+  "meaning": "to fly",
+  "dictionary": "to fly, to dart; high",
+  "theme": "Fast movement",
+  "shape": "⿻？？"
+ },
+ {
+  "hanzi": "跳",
+  "pinyin": "tiào",
+  "meaning": "to jump",
+  "dictionary": "to hop, to skip; to jump, to leap; to vault; to dance",
+  "theme": "Fast movement",
+  "shape": "⿰足兆"
+ },
+ {
+  "hanzi": "逃",
+  "pinyin": "táo",
+  "meaning": "to escape",
+  "dictionary": "to abscond, to dodge, to escape, to flee",
+  "theme": "Fast movement",
+  "shape": "⿺辶兆"
+ },
+ {
+  "hanzi": "追",
+  "pinyin": "zhuī",
+  "meaning": "to chase",
+  "dictionary": "to pursue, to chase after; to expel",
+  "theme": "Fast movement",
+  "shape": "⿺辶⿱丿㠯"
+ },
+ {
+  "hanzi": "丽",
+  "pinyin": "lì",
+  "meaning": "beautiful",
+  "dictionary": "beautiful, elegant, magnificent",
+  "theme": "Beautiful & good",
+  "shape": "⿱一⿰⿵冂丶⿵冂丶"
+ },
+ {
+  "hanzi": "善",
+  "pinyin": "shàn",
+  "meaning": "kind; good",
+  "dictionary": "good, virtuous, charitable, kind",
+  "theme": "Beautiful & good",
+  "shape": "⿱羊⿱⿱丷一口"
+ },
+ {
+  "hanzi": "良",
+  "pinyin": "liáng",
+  "meaning": "good; fine",
+  "dictionary": "good, virtuous, respectable",
+  "theme": "Beautiful & good",
+  "shape": "⿱丶艮"
+ },
+ {
+  "hanzi": "优",
+  "pinyin": "yōu",
+  "meaning": "excellent",
+  "dictionary": "superior; elegant",
+  "theme": "Beautiful & good",
+  "shape": "⿰亻尤"
+ },
+ {
+  "hanzi": "恶",
+  "pinyin": "è",
+  "meaning": "evil; bad",
+  "dictionary": "bad, evil, wicked; to hate, to loathe; foul, nauseating",
+  "theme": "Beautiful & good",
+  "shape": "⿱亚心"
+ },
+ {
+  "hanzi": "炮",
+  "pinyin": "pào",
+  "meaning": "cannon",
+  "dictionary": "cannon, artillery",
+  "theme": "Weapons",
+  "shape": "⿰火包"
+ },
+ {
+  "hanzi": "枪",
+  "pinyin": "qiāng",
+  "meaning": "gun; spear",
+  "dictionary": "gun, rife; lance, spear",
+  "theme": "Weapons",
+  "shape": "⿰木仓"
+ },
+ {
+  "hanzi": "剑",
+  "pinyin": "jiàn",
+  "meaning": "sword",
+  "dictionary": "sword, dagger, saber",
+  "theme": "Weapons",
+  "shape": "⿰佥刂"
+ },
+ {
+  "hanzi": "弹",
+  "pinyin": "dàn",
+  "meaning": "bullet; to bounce",
+  "dictionary": "bullet, pellet, shell; elastic, springy",
+  "theme": "Weapons",
+  "shape": "⿰弓单"
+ },
+ {
+  "hanzi": "射",
+  "pinyin": "shè",
+  "meaning": "to shoot",
+  "dictionary": "to shoot, to eject, to emit",
+  "theme": "Weapons",
+  "shape": "⿰身寸"
+ },
+ {
+  "hanzi": "球",
+  "pinyin": "qiú",
+  "meaning": "ball",
+  "dictionary": "ball, globe, sphere; round",
+  "theme": "Objects",
+  "shape": "⿰王求"
+ },
+ {
+  "hanzi": "板",
+  "pinyin": "bǎn",
+  "meaning": "board",
+  "dictionary": "board, plank; plate, slab; unnatural, stiff",
+  "theme": "Objects",
+  "shape": "⿰木反"
+ },
+ {
+  "hanzi": "钟",
+  "pinyin": "zhōng",
+  "meaning": "clock; bell",
+  "dictionary": "clock; bell",
+  "theme": "Objects",
+  "shape": "⿰钅中"
+ },
+ {
+  "hanzi": "宝",
+  "pinyin": "bǎo",
+  "meaning": "treasure",
+  "dictionary": "treasure, jewel; rare, precious",
+  "theme": "Objects",
+  "shape": "⿱宀玉"
+ },
+ {
+  "hanzi": "角",
+  "pinyin": "jiǎo",
+  "meaning": "corner; horn; angle",
+  "dictionary": "angle, corner; horn, horn-shaped",
+  "theme": "Objects",
+  "shape": "⿱⺈用"
+ },
+ {
+  "hanzi": "赶",
+  "pinyin": "gǎn",
+  "meaning": "to catch up; to hurry",
+  "dictionary": "to pursue, to overtake; to hurry; to expel",
+  "theme": "Fast movement + Falling & dropping + Giving & receiving",
+  "shape": "⿺走干"
+ },
+ {
+  "hanzi": "游",
+  "pinyin": "yóu",
+  "meaning": "to swim; to travel",
+  "dictionary": "to wander, to travel, to tour, to roam",
+  "theme": "Fast movement + Falling & dropping + Giving & receiving",
+  "shape": "⿰氵斿"
+ },
+ {
+  "hanzi": "冲",
+  "pinyin": "chōng",
+  "meaning": "to rush; to flush",
+  "dictionary": "wash, rinse, flush; dash; soar",
+  "theme": "Fast movement + Falling & dropping + Giving & receiving",
+  "shape": "⿰冫中"
+ },
+ {
+  "hanzi": "摇",
+  "pinyin": "yáo",
+  "meaning": "to shake",
+  "dictionary": "to rock, to shake; to swing, to wave",
+  "theme": "Fast movement + Falling & dropping + Giving & receiving",
+  "shape": "⿰扌䍃"
+ },
+ {
+  "hanzi": "予",
+  "pinyin": "yǔ",
+  "meaning": "to give",
+  "dictionary": "to give; to award",
+  "theme": "Fast movement + Falling & dropping + Giving & receiving",
+  "shape": "⿱？丁"
+ },
+ {
+  "hanzi": "幸",
+  "pinyin": "xìng",
+  "meaning": "fortunate",
+  "dictionary": "favor, fortune, luck; surname",
+  "theme": "Fortune & thanks",
+  "shape": "⿱土⿱丷干"
+ },
+ {
+  "hanzi": "福",
+  "pinyin": "fú",
+  "meaning": "blessing; fortune",
+  "dictionary": "happiness, good fortune, blessings",
+  "theme": "Fortune & thanks",
+  "shape": "⿰礻畐"
+ },
+ {
+  "hanzi": "吉",
+  "pinyin": "jí",
+  "meaning": "lucky",
+  "dictionary": "lucky, propitious, good",
+  "theme": "Fortune & thanks",
+  "shape": "⿱士口"
+ },
+ {
+  "hanzi": "恩",
+  "pinyin": "ēn",
+  "meaning": "kindness; favor",
+  "dictionary": "kindness, mercy, charity",
+  "theme": "Fortune & thanks",
+  "shape": "⿱因心"
+ },
+ {
+  "hanzi": "谢",
+  "pinyin": "xiè",
+  "meaning": "to thank",
+  "dictionary": "to thank; to refuse politely",
+  "theme": "Fortune & thanks",
+  "shape": "⿰讠射"
+ },
+ {
+  "hanzi": "呼",
+  "pinyin": "hū",
+  "meaning": "to call; to exhale",
+  "dictionary": "to breathe, to exhale, to sigh; to call, to shout",
+  "theme": "Speaking + Writing + Records & publishing",
+  "shape": "⿰口乎"
+ },
+ {
+  "hanzi": "词",
+  "pinyin": "cí",
+  "meaning": "word",
+  "dictionary": "phrase, expression; words, speech",
+  "theme": "Speaking + Writing + Records & publishing",
+  "shape": "⿰讠司"
+ },
+ {
+  "hanzi": "句",
+  "pinyin": "jù",
+  "meaning": "sentence",
+  "dictionary": "sentence, clause, phrase, paragraph; stanza",
+  "theme": "Speaking + Writing + Records & publishing",
+  "shape": "⿹勹口"
+ },
+ {
+  "hanzi": "笔",
+  "pinyin": "bǐ",
+  "meaning": "pen; brush",
+  "dictionary": "pen, pencil, writing brush; to compose, to write; Hanzi stroke",
+  "theme": "Speaking + Writing + Records & publishing",
+  "shape": "⿱⺮毛"
+ },
+ {
+  "hanzi": "著",
+  "pinyin": "zhù",
+  "meaning": "to write; notable",
+  "dictionary": "to show, to prove, to make known",
+  "theme": "Speaking + Writing + Records & publishing",
+  "shape": "⿱艹者"
+ },
+ {
+  "hanzi": "痛",
+  "pinyin": "tòng",
+  "meaning": "pain",
+  "dictionary": "ache, pain; bitterness, sorrow; deeply, thoroughly",
+  "theme": "Health",
+  "shape": "⿸疒甬"
+ },
+ {
+  "hanzi": "健",
+  "pinyin": "jiàn",
+  "meaning": "healthy",
+  "dictionary": "strong, robust, healthy; strength",
+  "theme": "Health",
+  "shape": "⿰亻建"
+ },
+ {
+  "hanzi": "康",
+  "pinyin": "kāng",
+  "meaning": "healthy",
+  "dictionary": "health; peace, quiet",
+  "theme": "Health",
+  "shape": "⿸广隶"
+ },
+ {
+  "hanzi": "毒",
+  "pinyin": "dú",
+  "meaning": "poison",
+  "dictionary": "poison, venom; drug, narcotic",
+  "theme": "Health",
+  "shape": "⿱龶母"
+ },
+ {
+  "hanzi": "养",
+  "pinyin": "yǎng",
+  "meaning": "to raise; to nourish",
+  "dictionary": "to raise, to rear, to bring up; to support",
+  "theme": "Health",
+  "shape": "⿱羊儿"
+ },
+ {
+  "hanzi": "岸",
+  "pinyin": "àn",
+  "meaning": "shore",
+  "dictionary": "beach, coast, shore",
+  "theme": "Water",
+  "shape": "⿱山⿸厂干"
+ },
+ {
+  "hanzi": "港",
+  "pinyin": "gǎng",
+  "meaning": "harbor",
+  "dictionary": "port, harbor, bay; Hong Kong",
+  "theme": "Water",
+  "shape": "⿰氵巷"
+ },
+ {
+  "hanzi": "泽",
+  "pinyin": "zé",
+  "meaning": "marsh; luster",
+  "dictionary": "marsh, swamp; brilliance, grace",
+  "theme": "Water",
+  "shape": "⿰氵？"
+ },
+ {
+  "hanzi": "沙",
+  "pinyin": "shā",
+  "meaning": "sand",
+  "dictionary": "sand, gravel, pebbles; granulated",
+  "theme": "Water",
+  "shape": "⿰氵少"
+ },
+ {
+  "hanzi": "沉",
+  "pinyin": "chén",
+  "meaning": "to sink; heavy",
+  "dictionary": "to sink, to submerge; profound, deep",
+  "theme": "Water",
+  "shape": "⿰氵冗"
+ },
+ {
+  "hanzi": "户",
+  "pinyin": "hù",
+  "meaning": "household; door",
+  "dictionary": "door; family",
+  "theme": "Home",
+  "shape": "⿱丶尸"
+ },
+ {
+  "hanzi": "楼",
+  "pinyin": "lóu",
+  "meaning": "building; floor",
+  "dictionary": "multi-story building; floor",
+  "theme": "Home",
+  "shape": "⿰木娄"
+ },
+ {
+  "hanzi": "庭",
+  "pinyin": "tíng",
+  "meaning": "courtyard",
+  "dictionary": "court; courtyard; spacious hall or yard",
+  "theme": "Home",
+  "shape": "⿸广廷"
+ },
+ {
+  "hanzi": "堂",
+  "pinyin": "táng",
+  "meaning": "hall",
+  "dictionary": "hall, large room; government office; cousins",
+  "theme": "Home",
+  "shape": "⿱尚土"
+ },
+ {
+  "hanzi": "宫",
+  "pinyin": "gōng",
+  "meaning": "palace",
+  "dictionary": "palace; surname",
+  "theme": "Home",
+  "shape": "⿱宀吕"
+ }
+]

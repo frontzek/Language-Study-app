@@ -1,0 +1,802 @@
+[
+ {
+  "hanzi": "让",
+  "pinyin": "ràng",
+  "meaning": "to let; to yield",
+  "dictionary": "to allow, to permit, to yield",
+  "theme": "Causing & helping",
+  "shape": "⿰讠上"
+ },
+ {
+  "hanzi": "使",
+  "pinyin": "shǐ",
+  "meaning": "to cause; to use",
+  "dictionary": "cause, mission, orders; envoy, messenger, ambassador",
+  "theme": "Causing & helping",
+  "shape": "⿰亻吏"
+ },
+ {
+  "hanzi": "令",
+  "pinyin": "lìng",
+  "meaning": "to order; to cause",
+  "dictionary": "command, decree, order; magistrate; to allow, to cause",
+  "theme": "Causing & helping",
+  "shape": "⿱人？"
+ },
+ {
+  "hanzi": "叫",
+  "pinyin": "jiào",
+  "meaning": "to call; to be called",
+  "dictionary": "cry, shout; to call, to greet, to hail",
+  "theme": "Causing & helping",
+  "shape": "⿰口丩"
+ },
+ {
+  "hanzi": "请",
+  "pinyin": "qǐng",
+  "meaning": "please; to invite",
+  "dictionary": "to ask, to request; to invite; please",
+  "theme": "Causing & helping",
+  "shape": "⿰讠青"
+ },
+ {
+  "hanzi": "联",
+  "pinyin": "lián",
+  "meaning": "to connect; to unite",
+  "dictionary": "ally, associate; to connect, to join",
+  "theme": "Joining & gathering",
+  "shape": "⿰耳关"
+ },
+ {
+  "hanzi": "连",
+  "pinyin": "lián",
+  "meaning": "to link; even",
+  "dictionary": "to join, to connect; continuous; even",
+  "theme": "Joining & gathering",
+  "shape": "⿺辶车"
+ },
+ {
+  "hanzi": "合",
+  "pinyin": "hé",
+  "meaning": "to combine",
+  "dictionary": "to combine, to join, to unite; to gather",
+  "theme": "Joining & gathering",
+  "shape": "⿱亼口"
+ },
+ {
+  "hanzi": "组",
+  "pinyin": "zǔ",
+  "meaning": "to form; group",
+  "dictionary": "to form, to assemble; section, department",
+  "theme": "Joining & gathering",
+  "shape": "⿰纟且"
+ },
+ {
+  "hanzi": "集",
+  "pinyin": "jí",
+  "meaning": "to gather",
+  "dictionary": "to gather, to collect; set, collection",
+  "theme": "Joining & gathering",
+  "shape": "⿱隹木"
+ },
+ {
+  "hanzi": "但",
+  "pinyin": "dàn",
+  "meaning": "but; however",
+  "dictionary": "only; but, however, yet, still",
+  "theme": "Conjunctions",
+  "shape": "⿰亻旦"
+ },
+ {
+  "hanzi": "且",
+  "pinyin": "qiě",
+  "meaning": "moreover; and yet",
+  "dictionary": "moreover, also (post-subject); about to, will soon (pre-verb)",
+  "theme": "Conjunctions",
+  "shape": "⿱月一"
+ },
+ {
+  "hanzi": "或",
+  "pinyin": "huò",
+  "meaning": "or; perhaps",
+  "dictionary": "or, either, else; maybe, perhaps, possibly",
+  "theme": "Conjunctions",
+  "shape": "⿹戈⿱口一"
+ },
+ {
+  "hanzi": "若",
+  "pinyin": "ruò",
+  "meaning": "if; as if",
+  "dictionary": "if, supposing, assuming; similar",
+  "theme": "Conjunctions",
+  "shape": "⿱艹右"
+ },
+ {
+  "hanzi": "虽",
+  "pinyin": "suī",
+  "meaning": "although",
+  "dictionary": "although, even though",
+  "theme": "Conjunctions",
+  "shape": "⿱口虫"
+ },
+ {
+  "hanzi": "真",
+  "pinyin": "zhēn",
+  "meaning": "real; truly",
+  "dictionary": "real, actual, true, genuine",
+  "theme": "True & false",
+  "shape": "⿱直几"
+ },
+ {
+  "hanzi": "实",
+  "pinyin": "shí",
+  "meaning": "real; solid; fruit",
+  "dictionary": "real, true; honest, sincere",
+  "theme": "True & false",
+  "shape": "⿱宀头"
+ },
+ {
+  "hanzi": "假",
+  "pinyin": "jiǎ",
+  "meaning": "fake; vacation",
+  "dictionary": "fake, false, deceitful; vacation",
+  "theme": "True & false",
+  "shape": "⿰亻叚"
+ },
+ {
+  "hanzi": "正",
+  "pinyin": "zhèng",
+  "meaning": "correct; straight",
+  "dictionary": "straight, right, proper, correct, just, true",
+  "theme": "True & false",
+  "shape": "⿱一止"
+ },
+ {
+  "hanzi": "错",
+  "pinyin": "cuò",
+  "meaning": "wrong; mistake",
+  "dictionary": "error, mistake; incorrect, wrong",
+  "theme": "True & false",
+  "shape": "⿰钅昔"
+ },
+ {
+  "hanzi": "管",
+  "pinyin": "guǎn",
+  "meaning": "to manage; tube",
+  "dictionary": "tube, pipe, duct; to manage, to control",
+  "theme": "Managing",
+  "shape": "⿱⺮官"
+ },
+ {
+  "hanzi": "理",
+  "pinyin": "lǐ",
+  "meaning": "reason; to manage",
+  "dictionary": "science, reason, logic; to manage",
+  "theme": "Managing",
+  "shape": "⿰王里"
+ },
+ {
+  "hanzi": "治",
+  "pinyin": "zhì",
+  "meaning": "to govern; to treat",
+  "dictionary": "to administer, to govern, to regulate",
+  "theme": "Managing",
+  "shape": "⿰氵台"
+ },
+ {
+  "hanzi": "控",
+  "pinyin": "kòng",
+  "meaning": "to control",
+  "dictionary": "to accuse, to charge; to control; to sue",
+  "theme": "Managing",
+  "shape": "⿰扌空"
+ },
+ {
+  "hanzi": "领",
+  "pinyin": "lǐng",
+  "meaning": "to lead; collar",
+  "dictionary": "neck, collar; lead, guide",
+  "theme": "Managing",
+  "shape": "⿰令页"
+ },
+ {
+  "hanzi": "生",
+  "pinyin": "shēng",
+  "meaning": "to be born; life",
+  "dictionary": "life, lifetime; birth; growth",
+  "theme": "Life & death",
+  "shape": "⿻一土"
+ },
+ {
+  "hanzi": "活",
+  "pinyin": "huó",
+  "meaning": "to live",
+  "dictionary": "to exist, to live, to survive; living, working",
+  "theme": "Life & death",
+  "shape": "⿰氵舌"
+ },
+ {
+  "hanzi": "命",
+  "pinyin": "mìng",
+  "meaning": "life; fate",
+  "dictionary": "life; destiny, fate, luck; an order, instruction",
+  "theme": "Life & death",
+  "shape": "⿹令口"
+ },
+ {
+  "hanzi": "死",
+  "pinyin": "sǐ",
+  "meaning": "to die",
+  "dictionary": "dead; death; impassable, inflexible",
+  "theme": "Life & death",
+  "shape": "⿸歹匕"
+ },
+ {
+  "hanzi": "亡",
+  "pinyin": "wáng",
+  "meaning": "to perish",
+  "dictionary": "death, destruction; to lose; to perish",
+  "theme": "Life & death",
+  "shape": "⿱亠？"
+ },
+ {
+  "hanzi": "因",
+  "pinyin": "yīn",
+  "meaning": "cause; because",
+  "dictionary": "cause, reason; by; because",
+  "theme": "Reasons & causes",
+  "shape": "⿴囗大"
+ },
+ {
+  "hanzi": "故",
+  "pinyin": "gù",
+  "meaning": "reason; former",
+  "dictionary": "reason, cause; happening, instance",
+  "theme": "Reasons & causes",
+  "shape": "⿰古攵"
+ },
+ {
+  "hanzi": "由",
+  "pinyin": "yóu",
+  "meaning": "from; reason",
+  "dictionary": "cause, reason; from",
+  "theme": "Reasons & causes",
+  "shape": "田"
+ },
+ {
+  "hanzi": "据",
+  "pinyin": "jù",
+  "meaning": "according to; evidence",
+  "dictionary": "to possess, to occupy; position; base",
+  "theme": "Reasons & causes",
+  "shape": "⿰扌居"
+ },
+ {
+  "hanzi": "源",
+  "pinyin": "yuán",
+  "meaning": "source",
+  "dictionary": "spring; source, root, head; surname",
+  "theme": "Reasons & causes",
+  "shape": "⿰氵原"
+ },
+ {
+  "hanzi": "全",
+  "pinyin": "quán",
+  "meaning": "whole; all",
+  "dictionary": "whole, entire, complete; to preserve",
+  "theme": "All, each & other",
+  "shape": "⿱入玉"
+ },
+ {
+  "hanzi": "共",
+  "pinyin": "gòng",
+  "meaning": "altogether; common",
+  "dictionary": "all, total; together; to share",
+  "theme": "All, each & other",
+  "shape": "⿳廾一八"
+ },
+ {
+  "hanzi": "总",
+  "pinyin": "zǒng",
+  "meaning": "total; always",
+  "dictionary": "to gather, to collect; overall, altogether",
+  "theme": "All, each & other",
+  "shape": "⿳丷口心"
+ },
+ {
+  "hanzi": "均",
+  "pinyin": "jūn",
+  "meaning": "equal; all; evenly",
+  "dictionary": "equal, even, fair; level, uniform; also, too",
+  "theme": "All, each & other",
+  "shape": "⿰土匀"
+ },
+ {
+  "hanzi": "各",
+  "pinyin": "gè",
+  "meaning": "each; every",
+  "dictionary": "individual; each, every; all",
+  "theme": "All, each & other",
+  "shape": "⿱夂口"
+ },
+ {
+  "hanzi": "系",
+  "pinyin": "xì",
+  "meaning": "system; to connect",
+  "dictionary": "system; line, link, connection",
+  "theme": "Systems & standards",
+  "shape": "⿱丿糸"
+ },
+ {
+  "hanzi": "统",
+  "pinyin": "tǒng",
+  "meaning": "to unify; system",
+  "dictionary": "to govern, to command; to gather, to unite",
+  "theme": "Systems & standards",
+  "shape": "⿰纟充"
+ },
+ {
+  "hanzi": "程",
+  "pinyin": "chéng",
+  "meaning": "procedure; journey",
+  "dictionary": "process, rules; journey, trip; agenda, schedule",
+  "theme": "Systems & standards",
+  "shape": "⿰禾呈"
+ },
+ {
+  "hanzi": "范",
+  "pinyin": "fàn",
+  "meaning": "model; pattern",
+  "dictionary": "pattern, model, example; surname",
+  "theme": "Systems & standards",
+  "shape": "⿱艹氾"
+ },
+ {
+  "hanzi": "格",
+  "pinyin": "gé",
+  "meaning": "standard; grid",
+  "dictionary": "form, pattern, standard",
+  "theme": "Systems & standards",
+  "shape": "⿰木各"
+ },
+ {
+  "hanzi": "社",
+  "pinyin": "shè",
+  "meaning": "society; agency",
+  "dictionary": "group, organization, society; a god of the soil",
+  "theme": "Organizations",
+  "shape": "⿰礻土"
+ },
+ {
+  "hanzi": "局",
+  "pinyin": "jú",
+  "meaning": "bureau",
+  "dictionary": "bureau, office; circumstance, game, situation",
+  "theme": "Organizations",
+  "shape": "⿵尺口"
+ },
+ {
+  "hanzi": "院",
+  "pinyin": "yuàn",
+  "meaning": "institution; courtyard",
+  "dictionary": "court, yard, courtyard; school",
+  "theme": "Organizations",
+  "shape": "⿰阝完"
+ },
+ {
+  "hanzi": "司",
+  "pinyin": "sī",
+  "meaning": "to manage; department",
+  "dictionary": "to take charge of, to control, to manage; officer",
+  "theme": "Organizations",
+  "shape": "⿹？口"
+ },
+ {
+  "hanzi": "委",
+  "pinyin": "wěi",
+  "meaning": "committee; to entrust",
+  "dictionary": "to appoint, to commission, to send",
+  "theme": "Organizations",
+  "shape": "⿱禾女"
+ },
+ {
+  "hanzi": "到",
+  "pinyin": "dào",
+  "meaning": "to arrive; to",
+  "dictionary": "to go to, to arrive",
+  "theme": "Prepositions",
+  "shape": "⿰至刂"
+ },
+ {
+  "hanzi": "跟",
+  "pinyin": "gēn",
+  "meaning": "with; to follow; heel",
+  "dictionary": "heel; to accompany, to follow; with",
+  "theme": "Prepositions",
+  "shape": "⿰足艮"
+ },
+ {
+  "hanzi": "按",
+  "pinyin": "àn",
+  "meaning": "according to; to press",
+  "dictionary": "to check, to control, to push, to restrain",
+  "theme": "Prepositions",
+  "shape": "⿰扌安"
+ },
+ {
+  "hanzi": "随",
+  "pinyin": "suí",
+  "meaning": "to follow; along with",
+  "dictionary": "to follow, to listen to, to submit to",
+  "theme": "Prepositions",
+  "shape": "⿰阝迶"
+ },
+ {
+  "hanzi": "比",
+  "pinyin": "bǐ",
+  "meaning": "to compare; than",
+  "dictionary": "to compare, liken; comparison; than",
+  "theme": "Prepositions",
+  "shape": "⿰匕匕"
+ },
+ {
+  "hanzi": "革",
+  "pinyin": "gé",
+  "meaning": "to reform; leather",
+  "dictionary": "leather, animal hide; to reform; to remove",
+  "theme": "Change & development + Managing + Duty & work",
+  "shape": "⿱廿？"
+ },
+ {
+  "hanzi": "加",
+  "pinyin": "jiā",
+  "meaning": "to add",
+  "dictionary": "to add to, to increase, to augment",
+  "theme": "Change & development + Managing + Duty & work",
+  "shape": "⿰力口"
+ },
+ {
+  "hanzi": "调",
+  "pinyin": "diào",
+  "meaning": "to adjust; to transfer",
+  "dictionary": "tune, melody, key; to transfer, to exchange",
+  "theme": "Change & development + Managing + Duty & work",
+  "shape": "⿰讠周"
+ },
+ {
+  "hanzi": "维",
+  "pinyin": "wéi",
+  "meaning": "to maintain",
+  "dictionary": "to preserve, to maintain, to hold together",
+  "theme": "Change & development + Managing + Duty & work",
+  "shape": "⿰纟隹"
+ },
+ {
+  "hanzi": "务",
+  "pinyin": "wù",
+  "meaning": "affair; business",
+  "dictionary": "affairs, business; should; must",
+  "theme": "Change & development + Managing + Duty & work",
+  "shape": "⿱夂力"
+ },
+ {
+  "hanzi": "信",
+  "pinyin": "xìn",
+  "meaning": "letter; to trust",
+  "dictionary": "to trust, to believe; letter, sign",
+  "theme": "Information",
+  "shape": "⿰亻言"
+ },
+ {
+  "hanzi": "息",
+  "pinyin": "xī",
+  "meaning": "news; breath",
+  "dictionary": "to end, to cease, to put a stop to; pause, breath, rest; news",
+  "theme": "Information",
+  "shape": "⿱自心"
+ },
+ {
+  "hanzi": "报",
+  "pinyin": "bào",
+  "meaning": "to report; newspaper",
+  "dictionary": "to announce, to report; newspaper; payback, revenge",
+  "theme": "Information",
+  "shape": "⿰扌⿸卩又"
+ },
+ {
+  "hanzi": "题",
+  "pinyin": "tí",
+  "meaning": "topic; problem",
+  "dictionary": "forehead; headline, title; theme",
+  "theme": "Information",
+  "shape": "⿺是页"
+ },
+ {
+  "hanzi": "闻",
+  "pinyin": "wén",
+  "meaning": "to hear; to smell",
+  "dictionary": "news; to hear, to smell; to make known",
+  "theme": "Information",
+  "shape": "⿵门耳"
+ },
+ {
+  "hanzi": "研",
+  "pinyin": "yán",
+  "meaning": "to research",
+  "dictionary": "to grind, to rub; to study, to research",
+  "theme": "Science & skills",
+  "shape": "⿰石开"
+ },
+ {
+  "hanzi": "究",
+  "pinyin": "jiū",
+  "meaning": "to investigate",
+  "dictionary": "to dig into, to investigate; actually, after all",
+  "theme": "Science & skills",
+  "shape": "⿱穴九"
+ },
+ {
+  "hanzi": "科",
+  "pinyin": "kē",
+  "meaning": "branch; science",
+  "dictionary": "section, department; field, branch; science",
+  "theme": "Science & skills",
+  "shape": "⿰禾斗"
+ },
+ {
+  "hanzi": "技",
+  "pinyin": "jì",
+  "meaning": "skill",
+  "dictionary": "ability, talent; skill, technique",
+  "theme": "Science & skills",
+  "shape": "⿰扌支"
+ },
+ {
+  "hanzi": "术",
+  "pinyin": "shù",
+  "meaning": "art; skill",
+  "dictionary": "skill, art; method, technique; trick",
+  "theme": "Science & skills",
+  "shape": "⿺木丶"
+ },
+ {
+  "hanzi": "百",
+  "pinyin": "bǎi",
+  "meaning": "hundred",
+  "dictionary": "one hundred; numerous, many",
+  "theme": "Counting & totals",
+  "shape": "⿱一白"
+ },
+ {
+  "hanzi": "千",
+  "pinyin": "qiān",
+  "meaning": "thousand",
+  "dictionary": "thousand; many, numerous; very",
+  "theme": "Counting & totals",
+  "shape": "⿱丿十"
+ },
+ {
+  "hanzi": "万",
+  "pinyin": "wàn",
+  "meaning": "ten thousand",
+  "dictionary": "ten thousand; innumerable",
+  "theme": "Counting & totals",
+  "shape": "⿱一？"
+ },
+ {
+  "hanzi": "两",
+  "pinyin": "liǎng",
+  "meaning": "two (before measure words)",
+  "dictionary": "two, both, pair, couple; ounce",
+  "theme": "Counting & totals",
+  "shape": "⿱一⿻冂从"
+ },
+ {
+  "hanzi": "半",
+  "pinyin": "bàn",
+  "meaning": "half",
+  "dictionary": "half; semi-, incomplete",
+  "theme": "Counting & totals",
+  "shape": "⿻丷牛"
+ },
+ {
+  "hanzi": "开",
+  "pinyin": "kāi",
+  "meaning": "to open; to start",
+  "dictionary": "to open; to start, to initiate, to begin",
+  "theme": "Opening & rising",
+  "shape": "⿱一廾"
+ },
+ {
+  "hanzi": "关",
+  "pinyin": "guān",
+  "meaning": "to close; pass; to relate",
+  "dictionary": "frontier pass; to close, to shut; relation",
+  "theme": "Opening & rising",
+  "shape": "⿱丷天"
+ },
+ {
+  "hanzi": "封",
+  "pinyin": "fēng",
+  "meaning": "to seal",
+  "dictionary": "envelope, letter; to confer, to grant; feudal",
+  "theme": "Opening & rising",
+  "shape": "⿰圭寸"
+ },
+ {
+  "hanzi": "起",
+  "pinyin": "qǐ",
+  "meaning": "to rise; to start",
+  "dictionary": "to begin, to initiate; to rise, to stand up",
+  "theme": "Opening & rising",
+  "shape": "⿺走己"
+ },
+ {
+  "hanzi": "登",
+  "pinyin": "dēng",
+  "meaning": "to climb; to register",
+  "dictionary": "to rise, to mount, to board, to climb",
+  "theme": "Opening & rising",
+  "shape": "⿱癶豆"
+ },
+ {
+  "hanzi": "地",
+  "pinyin": "dì",
+  "meaning": "earth; ground; land",
+  "dictionary": "earth, ground, soil; land, region; structural particle used before a verb",
+  "theme": "Earth & plants",
+  "shape": "⿰土也"
+ },
+ {
+  "hanzi": "山",
+  "pinyin": "shān",
+  "meaning": "mountain",
+  "dictionary": "mountain, hill, peak",
+  "theme": "Earth & plants",
+  "shape": "⿶凵丨"
+ },
+ {
+  "hanzi": "石",
+  "pinyin": "shí",
+  "meaning": "stone",
+  "dictionary": "stone, rock, mineral",
+  "theme": "Earth & plants",
+  "shape": "⿸厂口"
+ },
+ {
+  "hanzi": "土",
+  "pinyin": "tǔ",
+  "meaning": "soil",
+  "dictionary": "soil, earth; items made of earth",
+  "theme": "Earth & plants",
+  "shape": "⿱十一"
+ },
+ {
+  "hanzi": "田",
+  "pinyin": "tián",
+  "meaning": "field",
+  "dictionary": "field, farm, arable land; cultivated",
+  "theme": "Earth & plants",
+  "shape": "⿵冂土"
+ },
+ {
+  "hanzi": "节",
+  "pinyin": "jié",
+  "meaning": "section; festival; joint",
+  "dictionary": "festival; knot, joint; segment; to economize, to save",
+  "theme": "Mixed: Measure words / History",
+  "shape": "⿱艹？"
+ },
+ {
+  "hanzi": "史",
+  "pinyin": "shǐ",
+  "meaning": "history",
+  "dictionary": "history, chronicle, annals",
+  "theme": "Mixed: Measure words / History",
+  "shape": "⿻口乂"
+ },
+ {
+  "hanzi": "历",
+  "pinyin": "lì",
+  "meaning": "calendar; to experience",
+  "dictionary": "history; calendar",
+  "theme": "Mixed: Measure words / History",
+  "shape": "⿸厂力"
+ },
+ {
+  "hanzi": "代",
+  "pinyin": "dài",
+  "meaning": "generation; to replace",
+  "dictionary": "era, generation; to substitute for, to replace",
+  "theme": "Mixed: Measure words / History",
+  "shape": "⿰亻弋"
+ },
+ {
+  "hanzi": "元",
+  "pinyin": "yuán",
+  "meaning": "yuan (currency); first",
+  "dictionary": "first; dollar; origin; head",
+  "theme": "Mixed: Measure words / History",
+  "shape": "⿱二儿"
+ },
+ {
+  "hanzi": "六",
+  "pinyin": "liù",
+  "meaning": "six",
+  "dictionary": "six",
+  "theme": "Numbers 1-10",
+  "shape": "⿱亠八"
+ },
+ {
+  "hanzi": "七",
+  "pinyin": "qī",
+  "meaning": "seven",
+  "dictionary": "seven",
+  "theme": "Numbers 1-10",
+  "shape": "⿻一乚"
+ },
+ {
+  "hanzi": "八",
+  "pinyin": "bā",
+  "meaning": "eight",
+  "dictionary": "eight; all around, all sides",
+  "theme": "Numbers 1-10",
+  "shape": "？"
+ },
+ {
+  "hanzi": "九",
+  "pinyin": "jiǔ",
+  "meaning": "nine",
+  "dictionary": "nine",
+  "theme": "Numbers 1-10",
+  "shape": "⿻丿乙"
+ },
+ {
+  "hanzi": "十",
+  "pinyin": "shí",
+  "meaning": "ten",
+  "dictionary": "ten, tenth; complete; perfect",
+  "theme": "Numbers 1-10",
+  "shape": "⿻一丨"
+ },
+ {
+  "hanzi": "读",
+  "pinyin": "dú",
+  "meaning": "to read",
+  "dictionary": "to study, to learn; to read, to pronounce",
+  "theme": "Writing",
+  "shape": "⿰讠卖"
+ },
+ {
+  "hanzi": "写",
+  "pinyin": "xiě",
+  "meaning": "to write",
+  "dictionary": "to write; to draw, to sketch; to compose",
+  "theme": "Writing",
+  "shape": "⿱冖与"
+ },
+ {
+  "hanzi": "书",
+  "pinyin": "shū",
+  "meaning": "book; to write",
+  "dictionary": "book, letter, document; writing",
+  "theme": "Writing",
+  "shape": "⿻？丨"
+ },
+ {
+  "hanzi": "字",
+  "pinyin": "zì",
+  "meaning": "character; word",
+  "dictionary": "character, letter, symbol, word",
+  "theme": "Writing",
+  "shape": "⿱宀子"
+ },
+ {
+  "hanzi": "文",
+  "pinyin": "wén",
+  "meaning": "writing; culture",
+  "dictionary": "culture, literature, writing",
+  "theme": "Writing",
+  "shape": "⿱亠乂"
+ }
+]

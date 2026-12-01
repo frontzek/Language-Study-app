@@ -1,0 +1,802 @@
+[
+ {
+  "hanzi": "依",
+  "pinyin": "yī",
+  "meaning": "to depend on",
+  "dictionary": "to rely on; to consent, to obey; according to",
+  "theme": "Relying & supporting",
+  "shape": "⿰亻衣"
+ },
+ {
+  "hanzi": "靠",
+  "pinyin": "kào",
+  "meaning": "to lean on; to rely on",
+  "dictionary": "nearby; to depend on, to lean on, to trust",
+  "theme": "Relying & supporting",
+  "shape": "⿱告非"
+ },
+ {
+  "hanzi": "承",
+  "pinyin": "chéng",
+  "meaning": "to bear; to undertake",
+  "dictionary": "to undertake, to bear, to accept a duty; inheritance",
+  "theme": "Relying & supporting",
+  "shape": "⿻⿻了三？"
+ },
+ {
+  "hanzi": "支",
+  "pinyin": "zhī",
+  "meaning": "to support; branch",
+  "dictionary": "to support, to sustain; to withdraw, to pay; a branch (of a bank)",
+  "theme": "Relying & supporting",
+  "shape": "⿱十又"
+ },
+ {
+  "hanzi": "待",
+  "pinyin": "dài",
+  "meaning": "to wait; to treat",
+  "dictionary": "to entertain, to receive, to treat; to delay, to wait",
+  "theme": "Relying & supporting",
+  "shape": "⿰彳寺"
+ },
+ {
+  "hanzi": "姑",
+  "pinyin": "gū",
+  "meaning": "aunt (father's sister)",
+  "dictionary": "father's sister; husband's mother",
+  "theme": "Relatives & marriage + Rulers & ranks",
+  "shape": "⿰女古"
+ },
+ {
+  "hanzi": "亲",
+  "pinyin": "qīn",
+  "meaning": "relative; parent; kiss",
+  "dictionary": "relatives, parents; intimate; the hazelnut tree",
+  "theme": "Relatives & marriage + Rulers & ranks",
+  "shape": "⿱立⿻一小"
+ },
+ {
+  "hanzi": "孩",
+  "pinyin": "hái",
+  "meaning": "child",
+  "dictionary": "baby, child; children",
+  "theme": "Relatives & marriage + Rulers & ranks",
+  "shape": "⿰子亥"
+ },
+ {
+  "hanzi": "伯",
+  "pinyin": "bó",
+  "meaning": "uncle; elder brother",
+  "dictionary": "older brother; father's elder brother; sir, sire, count",
+  "theme": "Relatives & marriage + Rulers & ranks",
+  "shape": "⿰亻白"
+ },
+ {
+  "hanzi": "官",
+  "pinyin": "guān",
+  "meaning": "official",
+  "dictionary": "official, public servant",
+  "theme": "Relatives & marriage + Rulers & ranks",
+  "shape": "⿱宀㠯"
+ },
+ {
+  "hanzi": "议",
+  "pinyin": "yì",
+  "meaning": "to discuss",
+  "dictionary": "to consult, to talk over; to criticize, to discuss",
+  "theme": "Discussion",
+  "shape": "⿰讠义"
+ },
+ {
+  "hanzi": "论",
+  "pinyin": "lùn",
+  "meaning": "to discuss; theory",
+  "dictionary": "debate; discussion",
+  "theme": "Discussion",
+  "shape": "⿰讠仑"
+ },
+ {
+  "hanzi": "评",
+  "pinyin": "píng",
+  "meaning": "to comment",
+  "dictionary": "to appraise, to criticize, to evaluate",
+  "theme": "Discussion",
+  "shape": "⿰讠平"
+ },
+ {
+  "hanzi": "讨",
+  "pinyin": "tǎo",
+  "meaning": "to discuss; to demand",
+  "dictionary": "to haggle, to discuss; to demand, to ask for",
+  "theme": "Discussion",
+  "shape": "⿰讠寸"
+ },
+ {
+  "hanzi": "谓",
+  "pinyin": "wèi",
+  "meaning": "to say; to call",
+  "dictionary": "to call, to say, to tell; name, title; meaning",
+  "theme": "Discussion",
+  "shape": "⿰讠胃"
+ },
+ {
+  "hanzi": "病",
+  "pinyin": "bìng",
+  "meaning": "sickness",
+  "dictionary": "sickness, illness, disease",
+  "theme": "Health",
+  "shape": "⿸疒丙"
+ },
+ {
+  "hanzi": "医",
+  "pinyin": "yī",
+  "meaning": "medicine; doctor",
+  "dictionary": "to cure, to heal, to treat; doctor; medicine",
+  "theme": "Health",
+  "shape": "⿷匸矢"
+ },
+ {
+  "hanzi": "药",
+  "pinyin": "yào",
+  "meaning": "medicine",
+  "dictionary": "drugs, medicine; the leaf of the Dahurian angelica plant",
+  "theme": "Health",
+  "shape": "⿱艹约"
+ },
+ {
+  "hanzi": "疗",
+  "pinyin": "liáo",
+  "meaning": "to treat",
+  "dictionary": "cured, healed; to recover",
+  "theme": "Health",
+  "shape": "⿸疒了"
+ },
+ {
+  "hanzi": "伤",
+  "pinyin": "shāng",
+  "meaning": "to injure",
+  "dictionary": "to injure, to harm; wound, injury; to fall ill",
+  "theme": "Health",
+  "shape": "⿰亻⿱？力"
+ },
+ {
+  "hanzi": "龙",
+  "pinyin": "lóng",
+  "meaning": "dragon",
+  "dictionary": "dragon; symbol of the emperor",
+  "theme": "Creatures + Colors + Light & dark + Objects",
+  "shape": "⿻尤丿"
+ },
+ {
+  "hanzi": "鱼",
+  "pinyin": "yú",
+  "meaning": "fish",
+  "dictionary": "fish",
+  "theme": "Creatures + Colors + Light & dark + Objects",
+  "shape": "⿱⿱⺈田一"
+ },
+ {
+  "hanzi": "色",
+  "pinyin": "sè",
+  "meaning": "color",
+  "dictionary": "color, tint, hue, shade; beauty, form; sex",
+  "theme": "Creatures + Colors + Light & dark + Objects",
+  "shape": "⿱⺈巴"
+ },
+ {
+  "hanzi": "照",
+  "pinyin": "zhào",
+  "meaning": "to shine; photo",
+  "dictionary": "to shine, to reflect, to illuminate",
+  "theme": "Creatures + Colors + Light & dark + Objects",
+  "shape": "⿱昭灬"
+ },
+ {
+  "hanzi": "席",
+  "pinyin": "xí",
+  "meaning": "seat; banquet",
+  "dictionary": "seat, place; mat; banquet; to take a seat",
+  "theme": "Creatures + Colors + Light & dark + Objects",
+  "shape": "⿸广⿱廿巾"
+ },
+ {
+  "hanzi": "衣",
+  "pinyin": "yī",
+  "meaning": "clothes",
+  "dictionary": "cloth; clothes, apparel; dress, coat",
+  "theme": "Clothing",
+  "shape": "⿱亠？"
+ },
+ {
+  "hanzi": "穿",
+  "pinyin": "chuān",
+  "meaning": "to wear; to pass through",
+  "dictionary": "to drill, to pierce; to dress, to wear",
+  "theme": "Clothing",
+  "shape": "⿱穴牙"
+ },
+ {
+  "hanzi": "服",
+  "pinyin": "fú",
+  "meaning": "clothes; to serve",
+  "dictionary": "clothes; to dress, to wear; to take medicine",
+  "theme": "Clothing",
+  "shape": "⿰月⿸卩又"
+ },
+ {
+  "hanzi": "布",
+  "pinyin": "bù",
+  "meaning": "cloth",
+  "dictionary": "cotton, linen, textiles; to announce, to declare; to spread",
+  "theme": "Clothing",
+  "shape": "⿸？巾"
+ },
+ {
+  "hanzi": "脱",
+  "pinyin": "tuō",
+  "meaning": "to take off",
+  "dictionary": "to take off, to shed; to escape from",
+  "theme": "Clothing",
+  "shape": "⿰⺼兑"
+ },
+ {
+  "hanzi": "记",
+  "pinyin": "jì",
+  "meaning": "to record; to remember",
+  "dictionary": "mark, sign; to note, to record",
+  "theme": "Records & publishing",
+  "shape": "⿰讠己"
+ },
+ {
+  "hanzi": "录",
+  "pinyin": "lù",
+  "meaning": "to record",
+  "dictionary": "to copy, to record, to write down",
+  "theme": "Records & publishing",
+  "shape": "⿱彐氺"
+ },
+ {
+  "hanzi": "章",
+  "pinyin": "zhāng",
+  "meaning": "chapter; seal",
+  "dictionary": "chapter, section, writing; seal",
+  "theme": "Records & publishing",
+  "shape": "⿱音十"
+ },
+ {
+  "hanzi": "版",
+  "pinyin": "bǎn",
+  "meaning": "edition; version",
+  "dictionary": "printing block, edition; register; volume, version",
+  "theme": "Records & publishing",
+  "shape": "⿰片反"
+ },
+ {
+  "hanzi": "印",
+  "pinyin": "yìn",
+  "meaning": "to print; seal",
+  "dictionary": "print; mark; seal, stamp",
+  "theme": "Records & publishing",
+  "shape": "⿰？卩"
+ },
+ {
+  "hanzi": "罪",
+  "pinyin": "zuì",
+  "meaning": "crime",
+  "dictionary": "sin, vice; fault, guilt; crime",
+  "theme": "Law & crime",
+  "shape": "⿱罒非"
+ },
+ {
+  "hanzi": "犯",
+  "pinyin": "fàn",
+  "meaning": "to commit; criminal",
+  "dictionary": "criminal; to violate, to commit a crime",
+  "theme": "Law & crime",
+  "shape": "⿰犭㔾"
+ },
+ {
+  "hanzi": "警",
+  "pinyin": "jǐng",
+  "meaning": "police; to warn",
+  "dictionary": "to guard, to watch; alarm, alert",
+  "theme": "Law & crime",
+  "shape": "⿱敬言"
+ },
+ {
+  "hanzi": "护",
+  "pinyin": "hù",
+  "meaning": "to protect",
+  "dictionary": "to defend, to guard, to protect; shelter; endorse",
+  "theme": "Law & crime",
+  "shape": "⿰扌户"
+ },
+ {
+  "hanzi": "害",
+  "pinyin": "hài",
+  "meaning": "to harm",
+  "dictionary": "to injure, to harm; to destroy, to kill",
+  "theme": "Law & crime",
+  "shape": "⿱宀⿱丰口"
+ },
+ {
+  "hanzi": "介",
+  "pinyin": "jiè",
+  "meaning": "to introduce",
+  "dictionary": "agent, go-between, intermediary; to introduce; shell, armor",
+  "theme": "Cooperation + Solving & results + Relying & supporting",
+  "shape": "⿱人？"
+ },
+ {
+  "hanzi": "配",
+  "pinyin": "pèi",
+  "meaning": "to match; to pair",
+  "dictionary": "to blend, to mix; to fit, to match",
+  "theme": "Cooperation + Solving & results + Relying & supporting",
+  "shape": "⿰酉己"
+ },
+ {
+  "hanzi": "除",
+  "pinyin": "chú",
+  "meaning": "to remove; except",
+  "dictionary": "to eliminate, to remove, to wipe out",
+  "theme": "Cooperation + Solving & results + Relying & supporting",
+  "shape": "⿰阝余"
+ },
+ {
+  "hanzi": "消",
+  "pinyin": "xiāo",
+  "meaning": "to disappear; to eliminate",
+  "dictionary": "news, rumors; to die out, to melt away, to vanish",
+  "theme": "Cooperation + Solving & results + Relying & supporting",
+  "shape": "⿰氵肖"
+ },
+ {
+  "hanzi": "顾",
+  "pinyin": "gù",
+  "meaning": "to look after",
+  "dictionary": "to look back; to look at; to look after",
+  "theme": "Cooperation + Solving & results + Relying & supporting",
+  "shape": "⿰厄页"
+ },
+ {
+  "hanzi": "道",
+  "pinyin": "dào",
+  "meaning": "road; way",
+  "dictionary": "method, way; path, road",
+  "theme": "Transport",
+  "shape": "⿺辶首"
+ },
+ {
+  "hanzi": "旅",
+  "pinyin": "lǚ",
+  "meaning": "trip; travel",
+  "dictionary": "journey, trip; to travel",
+  "theme": "Transport",
+  "shape": "⿰方⿱？氏"
+ },
+ {
+  "hanzi": "架",
+  "pinyin": "jià",
+  "meaning": "frame; to support",
+  "dictionary": "frame, rack, stand; to prop up",
+  "theme": "Transport",
+  "shape": "⿱加木"
+ },
+ {
+  "hanzi": "票",
+  "pinyin": "piào",
+  "meaning": "ticket",
+  "dictionary": "bank note; ticket; vote; a slip of paper",
+  "theme": "Transport",
+  "shape": "⿱覀示"
+ },
+ {
+  "hanzi": "站",
+  "pinyin": "zhàn",
+  "meaning": "to stand; station",
+  "dictionary": "stand, station; to halt, to stand; website; measure word for stands and stations",
+  "theme": "Transport",
+  "shape": "⿰立占"
+ },
+ {
+  "hanzi": "云",
+  "pinyin": "yún",
+  "meaning": "cloud",
+  "dictionary": "cloud; to say, to speak",
+  "theme": "Weather & sky",
+  "shape": "⿱二厶"
+ },
+ {
+  "hanzi": "雨",
+  "pinyin": "yǔ",
+  "meaning": "rain",
+  "dictionary": "rain",
+  "theme": "Weather & sky",
+  "shape": "⿻帀？"
+ },
+ {
+  "hanzi": "风",
+  "pinyin": "fēng",
+  "meaning": "wind",
+  "dictionary": "wind; air; customs, manners; news",
+  "theme": "Weather & sky",
+  "shape": "⿵几乂"
+ },
+ {
+  "hanzi": "雷",
+  "pinyin": "léi",
+  "meaning": "thunder",
+  "dictionary": "thunder; surname",
+  "theme": "Weather & sky",
+  "shape": "⿱雨田"
+ },
+ {
+  "hanzi": "阳",
+  "pinyin": "yáng",
+  "meaning": "sun; positive",
+  "dictionary": "the male principle; bright, sunny; clear, lit, open",
+  "theme": "Weather & sky",
+  "shape": "⿰阝日"
+ },
+ {
+  "hanzi": "金",
+  "pinyin": "jīn",
+  "meaning": "gold; metal",
+  "dictionary": "gold, metal; money",
+  "theme": "Metals & materials",
+  "shape": "⿱人⿻王丷"
+ },
+ {
+  "hanzi": "银",
+  "pinyin": "yín",
+  "meaning": "silver",
+  "dictionary": "silver; cash, money, wealth",
+  "theme": "Metals & materials",
+  "shape": "⿰钅艮"
+ },
+ {
+  "hanzi": "铁",
+  "pinyin": "tiě",
+  "meaning": "iron",
+  "dictionary": "iron; strong, solid, firm",
+  "theme": "Metals & materials",
+  "shape": "⿰钅失"
+ },
+ {
+  "hanzi": "材",
+  "pinyin": "cái",
+  "meaning": "material",
+  "dictionary": "timber; material, stuff; talent",
+  "theme": "Metals & materials",
+  "shape": "⿰木才"
+ },
+ {
+  "hanzi": "料",
+  "pinyin": "liào",
+  "meaning": "material; to expect",
+  "dictionary": "ingredients, materials; to conjecture, to guess",
+  "theme": "Metals & materials",
+  "shape": "⿰米斗"
+ },
+ {
+  "hanzi": "借",
+  "pinyin": "jiè",
+  "meaning": "to borrow; to lend",
+  "dictionary": "to borrow; to lend; excuse, pretext",
+  "theme": "Giving & receiving + Carrying & moving things",
+  "shape": "⿰亻昔"
+ },
+ {
+  "hanzi": "获",
+  "pinyin": "huò",
+  "meaning": "to obtain",
+  "dictionary": "to get, to obtain, to receive, to sieze",
+  "theme": "Giving & receiving + Carrying & moving things",
+  "shape": "⿱艹犾"
+ },
+ {
+  "hanzi": "纳",
+  "pinyin": "nà",
+  "meaning": "to accept",
+  "dictionary": "to adopt, to accept; to receive, to take",
+  "theme": "Giving & receiving + Carrying & moving things",
+  "shape": "⿰纟内"
+ },
+ {
+  "hanzi": "移",
+  "pinyin": "yí",
+  "meaning": "to move",
+  "dictionary": "to shift, to move about, to drift",
+  "theme": "Giving & receiving + Carrying & moving things",
+  "shape": "⿰禾多"
+ },
+ {
+  "hanzi": "动",
+  "pinyin": "dòng",
+  "meaning": "to move",
+  "dictionary": "to move, to happen; movement, action",
+  "theme": "Giving & receiving + Carrying & moving things",
+  "shape": "⿰云力"
+ },
+ {
+  "hanzi": "考",
+  "pinyin": "kǎo",
+  "meaning": "to test; to examine",
+  "dictionary": "to test, to investigate, to examine",
+  "theme": "Education",
+  "shape": "⿸耂丂"
+ },
+ {
+  "hanzi": "班",
+  "pinyin": "bān",
+  "meaning": "class; shift",
+  "dictionary": "class, squad, team, work shift",
+  "theme": "Education",
+  "shape": "⿲王刂王"
+ },
+ {
+  "hanzi": "试",
+  "pinyin": "shì",
+  "meaning": "to test; to try",
+  "dictionary": "to try, to experiment; exam, test",
+  "theme": "Education",
+  "shape": "⿰讠式"
+ },
+ {
+  "hanzi": "导",
+  "pinyin": "dǎo",
+  "meaning": "to guide",
+  "dictionary": "to direct, to guide, to lead, to conduct",
+  "theme": "Education",
+  "shape": "⿱巳寸"
+ },
+ {
+  "hanzi": "授",
+  "pinyin": "shòu",
+  "meaning": "to teach; to award",
+  "dictionary": "to award, to confer, to instruct, to teach",
+  "theme": "Education",
+  "shape": "⿰扌受"
+ },
+ {
+  "hanzi": "注",
+  "pinyin": "zhù",
+  "meaning": "to note; to pour",
+  "dictionary": "to concentrate, to focus",
+  "theme": "Records & publishing + Science & skills",
+  "shape": "⿰氵主"
+ },
+ {
+  "hanzi": "编",
+  "pinyin": "biān",
+  "meaning": "to edit; to weave",
+  "dictionary": "to knit, to weave; to arrange, to compile",
+  "theme": "Records & publishing + Science & skills",
+  "shape": "⿰纟扁"
+ },
+ {
+  "hanzi": "博",
+  "pinyin": "bó",
+  "meaning": "broad; abundant",
+  "dictionary": "to gamble, to play games; to win; rich, plentiful, extensive; wide, broad",
+  "theme": "Records & publishing + Science & skills",
+  "shape": "⿰十尃"
+ },
+ {
+  "hanzi": "验",
+  "pinyin": "yàn",
+  "meaning": "to test; to verify",
+  "dictionary": "to examine, to inspect, to test, to verify",
+  "theme": "Records & publishing + Science & skills",
+  "shape": "⿰马佥"
+ },
+ {
+  "hanzi": "专",
+  "pinyin": "zhuān",
+  "meaning": "specialized",
+  "dictionary": "concentrated, specialized; to monopolize",
+  "theme": "Records & publishing + Science & skills",
+  "shape": "⿻？一"
+ },
+ {
+  "hanzi": "富",
+  "pinyin": "fù",
+  "meaning": "rich",
+  "dictionary": "abundant, ample; rich, wealthy",
+  "theme": "Rich & plain conditions",
+  "shape": "⿱宀畐"
+ },
+ {
+  "hanzi": "贵",
+  "pinyin": "guì",
+  "meaning": "expensive; noble",
+  "dictionary": "expensive, costly; valuable, precious",
+  "theme": "Rich & plain conditions",
+  "shape": "⿱⿱中一贝"
+ },
+ {
+  "hanzi": "满",
+  "pinyin": "mǎn",
+  "meaning": "full",
+  "dictionary": "to fill; full, packed; satisfied",
+  "theme": "Rich & plain conditions",
+  "shape": "⿰氵⿱艹两"
+ },
+ {
+  "hanzi": "细",
+  "pinyin": "xì",
+  "meaning": "thin; fine; detailed",
+  "dictionary": "fine, detailed; slender, thin",
+  "theme": "Rich & plain conditions",
+  "shape": "⿰纟田"
+ },
+ {
+  "hanzi": "简",
+  "pinyin": "jiǎn",
+  "meaning": "simple",
+  "dictionary": "simple, succinct, terse; a letter",
+  "theme": "Rich & plain conditions",
+  "shape": "⿱⺮间"
+ },
+ {
+  "hanzi": "王",
+  "pinyin": "wáng",
+  "meaning": "king; (surname)",
+  "dictionary": "king, ruler; royal; surname",
+  "theme": "Rulers & ranks",
+  "shape": "⿱一土"
+ },
+ {
+  "hanzi": "帝",
+  "pinyin": "dì",
+  "meaning": "emperor",
+  "dictionary": "supreme ruler, emperor; god",
+  "theme": "Rulers & ranks",
+  "shape": "⿱立巾"
+ },
+ {
+  "hanzi": "皇",
+  "pinyin": "huáng",
+  "meaning": "emperor",
+  "dictionary": "royal, imperial; ruler, superior",
+  "theme": "Rulers & ranks",
+  "shape": "⿱白王"
+ },
+ {
+  "hanzi": "君",
+  "pinyin": "jūn",
+  "meaning": "ruler; lord",
+  "dictionary": "sovereign, ruler, prince, monarch, chief",
+  "theme": "Rulers & ranks",
+  "shape": "⿸尹口"
+ },
+ {
+  "hanzi": "宗",
+  "pinyin": "zōng",
+  "meaning": "clan; ancestor; sect",
+  "dictionary": "ancestry, clan, family, lineage; religion, sect",
+  "theme": "Rulers & ranks",
+  "shape": "⿱宀示"
+ },
+ {
+  "hanzi": "强",
+  "pinyin": "qiáng",
+  "meaning": "strong",
+  "dictionary": "strong, powerful, energetic",
+  "theme": "Strong & firm",
+  "shape": "⿰弓虽"
+ },
+ {
+  "hanzi": "坚",
+  "pinyin": "jiān",
+  "meaning": "firm",
+  "dictionary": "hard, strong; firm, resolute",
+  "theme": "Strong & firm",
+  "shape": "⿱⿰？又土"
+ },
+ {
+  "hanzi": "固",
+  "pinyin": "gù",
+  "meaning": "solid; firm",
+  "dictionary": "to solidify; strength",
+  "theme": "Strong & firm",
+  "shape": "⿴囗古"
+ },
+ {
+  "hanzi": "紧",
+  "pinyin": "jǐn",
+  "meaning": "tight; urgent",
+  "dictionary": "tense, tight, taut; firm, secure",
+  "theme": "Strong & firm",
+  "shape": "⿱⿰？又糸"
+ },
+ {
+  "hanzi": "松",
+  "pinyin": "sōng",
+  "meaning": "loose; pine",
+  "dictionary": "pine tree; fir tree",
+  "theme": "Strong & firm",
+  "shape": "⿰木公"
+ },
+ {
+  "hanzi": "旁",
+  "pinyin": "páng",
+  "meaning": "side; beside",
+  "dictionary": "side; beside, close, nearby",
+  "theme": "Compass & edges",
+  "shape": "⿱立方"
+ },
+ {
+  "hanzi": "央",
+  "pinyin": "yāng",
+  "meaning": "center",
+  "dictionary": "central; to beg; to run out",
+  "theme": "Compass & edges",
+  "shape": "⿻冂大"
+ },
+ {
+  "hanzi": "底",
+  "pinyin": "dǐ",
+  "meaning": "bottom; base",
+  "dictionary": "bottom, underside; below, underneath",
+  "theme": "Compass & edges",
+  "shape": "⿸广氐"
+ },
+ {
+  "hanzi": "顶",
+  "pinyin": "dǐng",
+  "meaning": "top; to support",
+  "dictionary": "top, summit, peak; to carry on the head",
+  "theme": "Compass & edges",
+  "shape": "⿰丁页"
+ },
+ {
+  "hanzi": "面",
+  "pinyin": "miàn",
+  "meaning": "face; surface; side",
+  "dictionary": "face; surface, side; plane, dimension",
+  "theme": "Compass & edges",
+  "shape": "⿱？？"
+ },
+ {
+  "hanzi": "充",
+  "pinyin": "chōng",
+  "meaning": "to fill; sufficient",
+  "dictionary": "to fill, to supply; to be full",
+  "theme": "Containing & limiting",
+  "shape": "⿱亠允"
+ },
+ {
+  "hanzi": "包",
+  "pinyin": "bāo",
+  "meaning": "to wrap; to include",
+  "dictionary": "wrap, pack, bundle; package",
+  "theme": "Containing & limiting",
+  "shape": "⿹勹巳"
+ },
+ {
+  "hanzi": "束",
+  "pinyin": "shù",
+  "meaning": "to bind; bundle",
+  "dictionary": "to bind, to control, to restrain; bale",
+  "theme": "Containing & limiting",
+  "shape": "⿻木口"
+ },
+ {
+  "hanzi": "围",
+  "pinyin": "wéi",
+  "meaning": "to surround",
+  "dictionary": "to surround, to encircle, to corral",
+  "theme": "Containing & limiting",
+  "shape": "⿴囗韦"
+ },
+ {
+  "hanzi": "环",
+  "pinyin": "huán",
+  "meaning": "ring; to surround",
+  "dictionary": "bracelet, ring; to surround, to loop",
+  "theme": "Containing & limiting",
+  "shape": "⿰王不"
+ }
+]

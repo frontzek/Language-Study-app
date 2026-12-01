@@ -1,0 +1,953 @@
+# Numbers 1-10
+一 one
+二 two
+三 three
+四 four
+五 five
+六 six
+七 seven
+八 eight
+九 nine
+十 ten
+# Counting & totals
+百 hundred
+千 thousand
+万 ten thousand
+两 two (before measure words)
+半 half
+几 how many; a few
+第 ordinal prefix (-th)
+双 pair; double
+次 time (occurrence); next in order
+每 every; each
+# All, each & other
+全 whole; all
+共 altogether; common
+总 total; always
+均 equal; all; evenly
+各 each; every
+某 certain; some
+另 another; other
+余 remainder; surplus
+够 enough
+足 foot; enough
+# Measure words
+个 general measure word
+件 measure word for items/matters
+条 strip; measure for long things
+块 piece; lump; yuan
+份 portion; measure for sets
+张 sheet; to open; (surname)
+位 position; polite measure for people
+片 slice; flake
+段 section; segment
+项 item; term
+批 batch; to approve
+群 group; crowd
+把 to hold; handful
+场 field; venue; occasion
+台 platform; stage; machine
+座 seat; measure for buildings
+级 level; grade
+部 part; department; ministry
+节 section; festival; joint
+# Pronouns
+我 I; me
+你 you
+他 he; him
+她 she; her
+它 it
+您 you (polite)
+们 plural suffix for people
+自 self; from
+己 oneself
+者 -er; one who
+# Question words
+什 what (in 什么)
+么 suffix (in 什么, 怎么)
+怎 how
+何 what; how; why
+哪 which; where
+谁 who
+吗 question particle
+呢 particle (and you? / progressive)
+# Particles
+的 possessive/modifying particle
+了 completed-action particle
+着 ongoing-action particle
+得 particle: verb + result (跑得快)@de
+吧 suggestion particle (so, OK?)
+啊 exclamation particle
+呀 soft exclamation particle
+之 literary 'of'; him/her/it
+乎 literary particle (in; at; ?)
+# Conjunctions
+和 and; with; harmony
+与 and; with; to give
+及 and; to reach
+而 and; but; yet
+并 and; also; moreover
+但 but; however
+且 moreover; and yet
+或 or; perhaps
+若 if; as if
+虽 although
+既 since; already
+却 but; yet; however
+则 then; rule (conjunction)
+如 as; if; such as
+然 so; like that; correct
+# Prepositions
+在 at; in; to be at
+从 from; to follow
+向 toward; direction
+对 correct; towards; to face
+被 by (passive marker); quilt
+给 to give; for; to
+往 toward; to go
+于 at; in; on; to
+为 for; because of; to be
+至 until; to reach
+到 to arrive; to
+跟 with; to follow; heel
+按 according to; to press
+随 to follow; along with
+比 to compare; than
+# Degree adverbs
+很 very
+最 most
+太 too; extremely
+更 more; even more
+极 extreme; very
+越 to exceed; the more...
+较 comparatively; to compare
+略 slightly; brief; strategy
+甚 very; even
+特 special; especially
+# Time & frequency adverbs
+也 also; too
+还 still; also; yet
+就 then; right away; only
+都 all; both
+只 only; just@zhǐ
+又 again; also
+再 again; further
+才 only then; talent
+仍 still; yet
+常 often; common
+刚 just now; barely
+已 already
+曾 once; ever
+将 will; about to
+忽 suddenly; to neglect
+竟 unexpectedly; actually
+仅 only; merely
+便 then; convenient
+即 immediately; namely
+# Negation
+不 not; no
+没 not have; (did) not
+无 without; none
+未 not yet
+非 not; wrong; non-
+否 no; whether or not
+别 don't; to leave; other
+莫 do not; there is none
+免 to avoid; to exempt
+毫 tiny bit; hair
+# Modal verbs
+要 to want; must; will
+能 can; to be able
+会 can; will; meeting
+可 may; can; -able
+该 should; ought
+应 should; to answer
+须 must; have to
+需 to need
+敢 to dare
+肯 willing; to agree
+# Causing & helping
+让 to let; to yield
+使 to cause; to use
+令 to order; to cause
+叫 to call; to be called
+请 please; to invite
+许 to permit; perhaps
+准 to allow; accurate
+帮 to help
+助 to assist
+# Being & having
+是 to be; yes
+有 to have; there is
+存 to exist; to store
+成 to become; to succeed
+属 to belong to
+含 to contain
+占 to occupy; to take
+具 tool; to possess
+持 to hold; to keep
+# Time units
+年 year
+月 month; moon
+日 day; sun
+天 day; sky
+时 time; hour
+分 minute; to divide
+刻 quarter hour; to carve
+岁 year of age
+周 week; cycle
+期 period; to expect
+# Times of day & ages
+夜 night
+晚 evening; late
+早 early; morning
+今 today; now
+春 spring
+久 long (time)
+古 ancient
+# Sequence
+先 first; before
+始 to begin
+终 end; finally
+初 beginning; first
+首 head; first
+# Continuing & finishing
+继 to continue
+续 to continue
+止 to stop
+停 to stop
+完 to finish; complete
+结 to tie; to conclude
+# Positions
+上 up; above; on
+下 down; below
+左 left
+右 right
+中 middle; in
+里 inside; village; li
+内 inside; inner
+外 outside; foreign
+前 front; before
+后 back; after
+# Compass & edges
+东 east
+西 west
+南 south
+北 north
+边 side; edge
+旁 side; beside
+央 center
+底 bottom; base
+顶 top; to support
+面 face; surface; side
+# Family
+父 father
+母 mother
+妈 mom
+哥 older brother
+弟 younger brother
+姐 older sister
+孙 grandchild
+儿 child; son
+子 child; suffix; seed
+女 female; daughter
+# Relatives & marriage
+男 male; man
+夫 husband; man
+妇 woman; wife
+娘 mother; young woman
+婚 marriage
+姑 aunt (father's sister)
+亲 relative; parent; kiss
+孩 child
+伯 uncle; elder brother
+# People & roles
+人 person
+民 people; citizens
+员 member; staff
+士 scholar; soldier
+客 guest; customer
+友 friend
+朋 friend
+师 teacher; master
+众 crowd; many
+# Rulers & ranks
+王 king; (surname)
+帝 emperor
+皇 emperor
+君 ruler; lord
+宗 clan; ancestor; sect
+官 official
+朝 dynasty; toward@cháo
+# Gods & spirits
+神 god; spirit
+佛 Buddha
+圣 holy; sage
+灵 spirit; clever
+礼 ceremony; gift; courtesy
+# Body
+手 hand
+头 head
+脸 face
+眼 eye
+睛 eyeball
+耳 ear
+口 mouth
+脚 foot
+脑 brain
+体 body
+身 body
+心 heart; mind
+血 blood
+皮 skin
+毛 hair; fur
+牙 tooth
+额 forehead; amount
+背 back; to carry on back
+指 finger; to point
+掌 palm; to control
+# Water
+水 water
+河 river
+江 river
+海 sea
+湖 lake
+洋 ocean
+波 wave
+流 to flow
+岛 island
+洲 continent
+湾 bay
+岸 shore
+港 harbor
+泽 marsh; luster
+沙 sand
+# Earth & plants
+地 earth; ground; land@dì
+山 mountain
+石 stone
+土 soil
+田 field
+林 forest
+木 wood; tree
+树 tree
+草 grass
+花 flower; to spend
+叶 leaf
+# Weather & sky
+云 cloud
+雨 rain
+风 wind
+雷 thunder
+阳 sun; positive
+星 star
+空 sky; empty
+露 dew; to reveal
+# Heat & cold
+冷 cold
+热 hot
+温 warm
+火 fire
+烟 smoke; cigarette
+炸 to explode; to fry
+烈 fierce; intense
+# Metals & materials
+金 gold; metal
+银 silver
+铁 iron
+材 material
+料 material; to expect
+素 plain; element
+# Creatures
+马 horse
+龙 dragon
+鱼 fish
+# Colors
+红 red
+黄 yellow
+白 white
+黑 black
+青 blue-green; young
+色 color
+# Light & dark
+光 light
+明 bright; clear
+亮 bright; to shine
+暗 dark
+阴 shady; cloudy
+# Size & amount
+大 big
+小 small
+多 many; much
+少 few; less@shǎo
+高 tall; high
+低 low
+长 long; length@cháng
+短 short
+巨 huge
+广 wide; broad
+# Opposites & qualities
+好 good
+坏 bad
+新 new
+旧 old (things)
+老 old (people)
+轻 light (weight)
+重 heavy; important
+快 fast; happy
+慢 slow
+远 far
+近 near
+深 deep
+难 difficult
+易 easy; to change
+# Strong & firm
+强 strong
+坚 firm
+固 solid; firm
+紧 tight; urgent
+松 loose; pine
+严 strict
+# True & false
+真 real; truly
+实 real; solid; fruit
+假 fake; vacation@jiǎ
+正 correct; straight
+错 wrong; mistake
+确 certain; sure
+# Beautiful & good
+美 beautiful
+丽 beautiful
+善 kind; good
+良 good; fine
+优 excellent
+恶 evil; bad
+# Strange & different
+奇 strange; odd
+怪 strange; to blame
+异 different
+同 same; together
+似 to seem; similar
+像 to resemble; image
+样 appearance; kind
+# Calm & danger
+安 safe; calm
+静 quiet
+清 clear
+平 flat; peaceful
+危 danger
+险 danger; risky
+乱 chaotic
+忙 busy
+# Rich & plain conditions
+富 rich
+贵 expensive; noble
+满 full
+细 thin; fine; detailed
+简 simple
+杂 mixed; miscellaneous
+# Emotions
+爱 love
+喜 to like; happy
+欢 joyful
+笑 to laugh; to smile
+怕 afraid
+苦 bitter; hardship
+惊 startled; surprise
+恐 fear
+乐 happy; music@lè
+# Fortune & thanks
+幸 fortunate
+福 blessing; fortune
+吉 lucky
+恩 kindness; favor
+谢 to thank
+# Feeling & wishing
+情 feeling; emotion
+感 to feel
+怀 to cherish; bosom
+愿 to wish; willing
+希 to hope
+望 to hope; to look
+志 will; aspiration
+梦 dream
+# Thinking
+想 to think; to want
+思 to think
+念 to read aloud; to miss
+知 to know
+识 to know; to recognize
+认 to recognize; to admit
+觉 to feel; to sense
+疑 to doubt
+虑 to consider
+智 wisdom
+意 meaning; idea
+# Planning
+计 to plan; to count
+划 to plan; to draw
+策 strategy; plan
+谋 to plot; to seek
+图 picture; plan
+算 to calculate
+测 to measure
+# Senses
+看 to look; to watch
+见 to see; to meet
+听 to listen
+视 to look at; to regard
+观 to watch; view
+察 to observe
+闻 to hear; to smell
+味 taste; flavor
+# Speaking
+说 to speak
+话 words; speech
+言 words; to speak
+语 language; speech
+讲 to speak; to explain
+谈 to talk
+问 to ask
+答 to answer
+告 to tell
+诉 to tell; to sue
+呼 to call; to exhale
+# Discussion
+议 to discuss
+论 to discuss; theory
+评 to comment
+讨 to discuss; to demand
+谓 to say; to call
+称 to call; to weigh
+述 to state
+释 to explain; to release
+诺 to promise
+# Writing
+读 to read
+写 to write
+书 book; to write
+字 character; word
+文 writing; culture
+词 word
+句 sentence
+笔 pen; brush
+# Records & publishing
+记 to record; to remember
+录 to record
+诗 poem
+章 chapter; seal
+版 edition; version
+印 to print; seal
+画 to draw; painting
+# Education
+学 to study
+习 to practice; habit
+教 to teach@jiào
+育 to educate
+校 school
+考 to test; to examine
+班 class; shift
+试 to test; to try
+导 to guide
+授 to teach; to award
+# Science & skills
+研 to research
+究 to investigate
+科 branch; science
+技 skill
+术 art; skill
+艺 art; skill
+博 broad; abundant
+验 to test; to verify
+# Examining & seeking
+查 to check
+检 to inspect
+审 to examine; to review
+探 to explore
+寻 to seek
+找 to look for
+求 to seek; to request
+# Choosing & deciding
+选 to choose
+择 to select
+决 to decide
+定 to fix; to decide
+断 to break; to judge
+判 to judge
+# Coming & going
+来 to come
+去 to go
+回 to return
+出 to go out
+入 to enter
+走 to walk; to go
+过 to pass; past
+退 to retreat
+步 step
+行 to walk; to do@xíng
+# Fast movement
+跑 to run
+飞 to fly
+跳 to jump
+逃 to escape
+追 to chase
+赶 to catch up; to hurry
+游 to swim; to travel
+冲 to rush; to flush
+# Hand actions
+拿 to take; to hold
+取 to take; to get
+抓 to grab
+拉 to pull
+推 to push
+提 to lift; to mention
+托 to support; to hold up
+打 to hit; to play
+挥 to wave
+接 to receive; to connect
+# Falling & dropping
+掉 to drop
+倒 to fall; to pour@dǎo
+落 to fall
+降 to descend; to lower
+沉 to sink; heavy
+脱 to take off
+散 to scatter@sàn
+摇 to shake
+# Giving & receiving
+受 to receive; to suffer
+收 to receive; to collect
+送 to send; to give
+付 to pay
+供 to supply
+予 to give
+借 to borrow; to lend
+获 to obtain
+纳 to accept
+# Carrying & moving things
+带 to bring; belt
+运 to transport; luck
+传 to pass on; to spread
+载 to carry; to load
+输 to lose; to transport
+移 to move
+转 to turn
+动 to move
+# Making & building
+做 to do; to make
+作 to do; to make; work
+造 to build
+制 to make; system
+创 to create
+建 to build
+设 to set up
+办 to handle
+干 to do; dry@gàn
+产 to produce
+修 to repair
+装 to install; to pretend
+织 to weave
+备 to prepare
+# Change & development
+发 to send out; to develop
+展 to expand
+变 to change
+化 to transform
+改 to change
+换 to exchange
+增 to increase
+减 to decrease
+升 to rise
+进 to advance
+# Managing
+管 to manage; tube
+理 reason; to manage
+治 to govern; to treat
+控 to control
+领 to lead; collar
+督 to supervise
+监 to supervise
+# Duty & work
+负 to bear
+责 duty; to blame
+担 to carry; to bear
+任 duty; to appoint
+职 duty; post
+务 affair; business
+劳 labor
+工 work; worker
+业 industry; occupation
+# Joining & gathering
+联 to connect; to unite
+连 to link; even
+合 to combine
+组 to form; group
+集 to gather
+团 group; round
+# Organizations
+社 society; agency
+局 bureau
+院 institution; courtyard
+司 to manage; department
+委 committee; to entrust
+# Places
+国 country
+省 province; to save
+县 county
+市 city; market
+州 state; prefecture
+城 city; wall
+村 village
+乡 countryside
+区 area; district
+京 capital
+# World & borders
+世 world; generation
+界 boundary; world
+域 region
+境 border; condition
+际 border; between
+围 to surround
+环 ring; to surround
+# Nations
+英 England; hero
+法 law; method; France
+德 virtue; Germany
+俄 Russia
+亚 Asia
+欧 Europe
+华 China; splendid
+汉 Han; Chinese
+# Government
+政 politics
+府 government office
+党 party
+权 power; right
+# Laws & rules
+律 law; rule
+规 rule; regulation
+例 example; rule
+度 degree; system
+款 clause; funds
+# Law & crime
+罪 crime
+犯 to commit; criminal
+警 police; to warn
+护 to protect
+害 to harm
+# Money
+钱 money
+财 wealth
+价 price
+值 value; worth
+费 fee; to spend
+货 goods
+买 to buy
+卖 to sell
+票 ticket
+资 resources; capital
+股 share (stock); strand
+税 tax
+# Business & economy
+商 business; trade
+厂 factory
+农 agriculture
+企 enterprise
+营 to operate; camp
+经 to pass through; classic
+济 to help; to cross
+# Profit & benefit
+利 profit; sharp
+益 benefit
+效 effect
+功 merit; achievement
+# Winning & competing
+胜 to win
+败 to lose
+争 to fight over; to compete
+斗 to fight
+荣 glory
+# Military
+军 army
+兵 soldier
+战 war
+武 martial
+# Attack & defend
+攻 to attack
+敌 enemy
+抗 to resist
+守 to guard
+击 to strike
+杀 to kill
+防 to defend
+卫 to guard
+# Weapons
+炮 cannon
+枪 gun; spear
+剑 sword
+弹 bullet; to bounce@dàn
+射 to shoot
+舰 warship
+器 instrument; device
+# Home
+家 home; family
+房 room; house
+屋 house; room
+室 room
+门 door
+户 household; door
+楼 building; floor
+庭 courtyard
+堂 hall
+宫 palace
+层 layer; floor
+# Food & drink
+吃 to eat
+喝 to drink
+饭 meal; rice
+食 food; to eat
+酒 alcohol
+米 rice; meter
+油 oil
+香 fragrant
+鲜 fresh
+# Clothing
+衣 clothes
+穿 to wear; to pass through
+服 clothes; to serve
+布 cloth
+# Posture & dwelling
+睡 to sleep
+坐 to sit
+住 to live; to stay
+居 to reside
+站 to stand; station
+立 to stand
+养 to raise; to nourish
+# Transport
+车 vehicle
+船 boat
+机 machine; opportunity
+航 to navigate
+路 road
+道 road; way
+旅 trip; travel
+架 frame; to support
+# Health
+病 sickness
+医 medicine; doctor
+药 medicine
+疗 to treat
+伤 to injure
+痛 pain
+健 healthy
+康 healthy
+毒 poison
+# Life & death
+生 to be born; life
+活 to live
+命 life; fate
+死 to die
+亡 to perish
+灭 to destroy
+# Sound & performance
+音 sound
+声 sound; voice
+影 shadow; film
+剧 drama
+演 to perform
+# Foreign name sounds
+克 gram; to overcome
+斯 this; (phonetic)
+尼 (phonetic: ni)
+伊 (phonetic: yi)
+兰 orchid; (phonetic: lan)
+伦 ethics; (phonetic: lun)
+奥 mysterious; (phonetic: ao)
+哈 (phonetic: ha)
+阿 prefix; (phonetic: a)
+巴 (phonetic: ba); to hope for
+卡 card
+罗 (phonetic: luo); net@luó
+洛 (phonetic: luo)
+勒 to rein in; (phonetic: le)@lè
+# Surnames
+李 Li (surname); plum
+刘 Liu (surname)
+陈 Chen (surname); to exhibit
+宋 Song (surname)
+唐 Tang (surname); Tang dynasty
+鲁 Lu (surname)
+苏 Su (surname); to revive
+胡 Hu (surname); recklessly
+楚 Chu (surname); clear
+# Reasons & causes
+因 cause; because
+故 reason; former
+由 from; reason
+据 according to; evidence
+源 source
+根 root
+原 original; source
+# Things & matters
+事 matter; thing
+物 thing; object
+所 place; that which
+点 point; dot
+方 square; direction; method
+案 case; plan
+# Foundations
+本 root; origin
+基 foundation
+# Power & nature
+性 nature; sex
+质 quality; nature
+力 strength; force
+量 quantity; to measure
+# Types & forms
+种 kind; seed
+类 category
+式 style; type
+型 model; type
+品 product; goods
+状 shape; condition
+形 shape; form
+# Situation
+势 power; situation
+况 situation
+态 attitude; state
+象 elephant; image
+# Information
+信 letter; to trust
+息 news; breath
+报 to report; newspaper
+题 topic; problem
+号 number; sign
+# Showing
+表 to show; surface
+示 to show
+显 to show; obvious
+现 now; to appear
+标 mark; sign
+# Proof
+证 proof; evidence
+# Levels & order
+等 to wait; grade; etc.
+阶 stage; step
+序 order; sequence
+列 to list; row
+排 to arrange; row
+# Place & arrange
+放 to put; to release
+置 to place
+配 to match; to pair
+# Electricity & tech
+电 electricity
+线 line; thread
+网 net; web
+核 core; nuclear
+模 model; mold
+# Intensity
+威 might; power
+激 to stimulate; intense
+压 to press; pressure

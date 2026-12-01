@@ -1,0 +1,802 @@
+[
+ {
+  "hanzi": "竟",
+  "pinyin": "jìng",
+  "meaning": "unexpectedly; actually",
+  "dictionary": "finally, after all, at last; indeed; unexpected",
+  "theme": "Time & frequency adverbs + Causing & helping",
+  "shape": "⿱音儿"
+ },
+ {
+  "hanzi": "仅",
+  "pinyin": "jǐn",
+  "meaning": "only; merely",
+  "dictionary": "only, merely, solely, just",
+  "theme": "Time & frequency adverbs + Causing & helping",
+  "shape": "⿰亻又"
+ },
+ {
+  "hanzi": "便",
+  "pinyin": "biàn",
+  "meaning": "then; convenient",
+  "dictionary": "easy, convenient; expedient",
+  "theme": "Time & frequency adverbs + Causing & helping",
+  "shape": "⿰亻更"
+ },
+ {
+  "hanzi": "即",
+  "pinyin": "jí",
+  "meaning": "immediately; namely",
+  "dictionary": "promptly, quickly, immediately",
+  "theme": "Time & frequency adverbs + Causing & helping",
+  "shape": "⿰？卩"
+ },
+ {
+  "hanzi": "许",
+  "pinyin": "xǔ",
+  "meaning": "to permit; perhaps",
+  "dictionary": "to consent, to permit; to promise, to betroth",
+  "theme": "Time & frequency adverbs + Causing & helping",
+  "shape": "⿰讠午"
+ },
+ {
+  "hanzi": "个",
+  "pinyin": "gè",
+  "meaning": "general measure word",
+  "dictionary": "this, that; single; measure word for individuals",
+  "theme": "Measure words",
+  "shape": "⿱人丨"
+ },
+ {
+  "hanzi": "件",
+  "pinyin": "jiàn",
+  "meaning": "measure word for items/matters",
+  "dictionary": "item, matter; component, part; measure word for events",
+  "theme": "Measure words",
+  "shape": "⿰亻牛"
+ },
+ {
+  "hanzi": "条",
+  "pinyin": "tiáo",
+  "meaning": "strip; measure for long things",
+  "dictionary": "clause, condition; string, stripe",
+  "theme": "Measure words",
+  "shape": "⿱夂木"
+ },
+ {
+  "hanzi": "块",
+  "pinyin": "kuài",
+  "meaning": "piece; lump; yuan",
+  "dictionary": "piece, lump, chunk; dollar; measure word for currency",
+  "theme": "Measure words",
+  "shape": "⿰土夬"
+ },
+ {
+  "hanzi": "份",
+  "pinyin": "fèn",
+  "meaning": "portion; measure for sets",
+  "dictionary": "job, part, role; duty",
+  "theme": "Measure words",
+  "shape": "⿰亻分"
+ },
+ {
+  "hanzi": "劳",
+  "pinyin": "láo",
+  "meaning": "labor",
+  "dictionary": "to labor, to toil; to do manual work",
+  "theme": "Duty & work + Joining & gathering",
+  "shape": "⿱艹⿱冖力"
+ },
+ {
+  "hanzi": "工",
+  "pinyin": "gōng",
+  "meaning": "work; worker",
+  "dictionary": "labor, work; laborer, worker",
+  "theme": "Duty & work + Joining & gathering",
+  "shape": "⿱一丄"
+ },
+ {
+  "hanzi": "业",
+  "pinyin": "yè",
+  "meaning": "industry; occupation",
+  "dictionary": "business, profession; to study, to work",
+  "theme": "Duty & work + Joining & gathering",
+  "shape": "⿱？一"
+ },
+ {
+  "hanzi": "团",
+  "pinyin": "tuán",
+  "meaning": "group; round",
+  "dictionary": "sphere, circle, ball; mass, lump; group, regiment; to gather",
+  "theme": "Duty & work + Joining & gathering",
+  "shape": "⿴囗才"
+ },
+ {
+  "hanzi": "积",
+  "pinyin": "jī",
+  "meaning": "to accumulate",
+  "dictionary": "to store up, to amass, to accumulate",
+  "theme": "Duty & work + Joining & gathering",
+  "shape": "⿰禾只"
+ },
+ {
+  "hanzi": "谈",
+  "pinyin": "tán",
+  "meaning": "to talk",
+  "dictionary": "to talk, to chat; conversation; surname",
+  "theme": "Speaking",
+  "shape": "⿰讠炎"
+ },
+ {
+  "hanzi": "问",
+  "pinyin": "wèn",
+  "meaning": "to ask",
+  "dictionary": "to ask about, to inquire after",
+  "theme": "Speaking",
+  "shape": "⿵门口"
+ },
+ {
+  "hanzi": "答",
+  "pinyin": "dá",
+  "meaning": "to answer",
+  "dictionary": "answer, reply; to return; to assent to",
+  "theme": "Speaking",
+  "shape": "⿱⺮合"
+ },
+ {
+  "hanzi": "告",
+  "pinyin": "gào",
+  "meaning": "to tell",
+  "dictionary": "to tell, to inform, to announce; to accuse",
+  "theme": "Speaking",
+  "shape": "⿱牛口"
+ },
+ {
+  "hanzi": "诉",
+  "pinyin": "sù",
+  "meaning": "to tell; to sue",
+  "dictionary": "to accuse, to sue; to inform; to narrate",
+  "theme": "Speaking",
+  "shape": "⿰讠斥"
+ },
+ {
+  "hanzi": "近",
+  "pinyin": "jìn",
+  "meaning": "near",
+  "dictionary": "to approach; near, close; intimate",
+  "theme": "Opposites & qualities + Strong & firm",
+  "shape": "⿺辶斤"
+ },
+ {
+  "hanzi": "深",
+  "pinyin": "shēn",
+  "meaning": "deep",
+  "dictionary": "deep, profound; depth",
+  "theme": "Opposites & qualities + Strong & firm",
+  "shape": "⿰氵罙"
+ },
+ {
+  "hanzi": "难",
+  "pinyin": "nán",
+  "meaning": "difficult",
+  "dictionary": "hard, difficult, arduous; unable",
+  "theme": "Opposites & qualities + Strong & firm",
+  "shape": "⿰又隹"
+ },
+ {
+  "hanzi": "易",
+  "pinyin": "yì",
+  "meaning": "easy; to change",
+  "dictionary": "to change; to exchange, to trade; simple, easy",
+  "theme": "Opposites & qualities + Strong & firm",
+  "shape": "⿱日勿"
+ },
+ {
+  "hanzi": "严",
+  "pinyin": "yán",
+  "meaning": "strict",
+  "dictionary": "strict, rigorous, rigid; stern",
+  "theme": "Opposites & qualities + Strong & firm",
+  "shape": "⿻亚厂"
+ },
+ {
+  "hanzi": "英",
+  "pinyin": "yīng",
+  "meaning": "England; hero",
+  "dictionary": "petal, flower, leaf; brave, heroic; English",
+  "theme": "Nations",
+  "shape": "⿱艹央"
+ },
+ {
+  "hanzi": "法",
+  "pinyin": "fǎ",
+  "meaning": "law; method; France",
+  "dictionary": "law, rule, statute; method, way; French",
+  "theme": "Nations",
+  "shape": "⿰氵去"
+ },
+ {
+  "hanzi": "德",
+  "pinyin": "dé",
+  "meaning": "virtue; Germany",
+  "dictionary": "ethics, morality; compassion, kindness",
+  "theme": "Nations",
+  "shape": "⿰彳⿱⿱十罒⿱一心"
+ },
+ {
+  "hanzi": "俄",
+  "pinyin": "é",
+  "meaning": "Russia",
+  "dictionary": "sudden, abrupt; used in transliterations",
+  "theme": "Nations",
+  "shape": "⿰亻我"
+ },
+ {
+  "hanzi": "亚",
+  "pinyin": "yà",
+  "meaning": "Asia",
+  "dictionary": "Asia; second",
+  "theme": "Nations",
+  "shape": "⿱一业"
+ },
+ {
+  "hanzi": "基",
+  "pinyin": "jī",
+  "meaning": "foundation",
+  "dictionary": "foundation, base",
+  "theme": "Foundations + Types & forms + Situation",
+  "shape": "⿱其土"
+ },
+ {
+  "hanzi": "状",
+  "pinyin": "zhuàng",
+  "meaning": "shape; condition",
+  "dictionary": "state, condition; shape, appearance, form; certificate",
+  "theme": "Foundations + Types & forms + Situation",
+  "shape": "⿰丬犬"
+ },
+ {
+  "hanzi": "形",
+  "pinyin": "xíng",
+  "meaning": "shape; form",
+  "dictionary": "form, shape; to appear; to describe; to look",
+  "theme": "Foundations + Types & forms + Situation",
+  "shape": "⿰开彡"
+ },
+ {
+  "hanzi": "势",
+  "pinyin": "shì",
+  "meaning": "power; situation",
+  "dictionary": "power, force; tendency, attitude",
+  "theme": "Foundations + Types & forms + Situation",
+  "shape": "⿱执力"
+ },
+ {
+  "hanzi": "况",
+  "pinyin": "kuàng",
+  "meaning": "situation",
+  "dictionary": "condition, situation; furthermore",
+  "theme": "Foundations + Types & forms + Situation",
+  "shape": "⿰冫兄"
+ },
+ {
+  "hanzi": "手",
+  "pinyin": "shǒu",
+  "meaning": "hand",
+  "dictionary": "hand",
+  "theme": "Body",
+  "shape": "？"
+ },
+ {
+  "hanzi": "头",
+  "pinyin": "tóu",
+  "meaning": "head",
+  "dictionary": "head; chief, boss; first, top",
+  "theme": "Body",
+  "shape": "⿻⺀大"
+ },
+ {
+  "hanzi": "脸",
+  "pinyin": "liǎn",
+  "meaning": "face",
+  "dictionary": "face, cheek; reputation",
+  "theme": "Body",
+  "shape": "⿰⺼佥"
+ },
+ {
+  "hanzi": "眼",
+  "pinyin": "yǎn",
+  "meaning": "eye",
+  "dictionary": "eyelet, hole, opening",
+  "theme": "Body",
+  "shape": "⿰目艮"
+ },
+ {
+  "hanzi": "睛",
+  "pinyin": "jīng",
+  "meaning": "eyeball",
+  "dictionary": "eyeball; pupil",
+  "theme": "Body",
+  "shape": "⿰目青"
+ },
+ {
+  "hanzi": "群",
+  "pinyin": "qún",
+  "meaning": "group; crowd",
+  "dictionary": "group, crowd; multitude, mob",
+  "theme": "Measure words",
+  "shape": "⿰君羊"
+ },
+ {
+  "hanzi": "把",
+  "pinyin": "bǎ",
+  "meaning": "to hold; handful",
+  "dictionary": "to grasp, to hold; to guard, to take; handle",
+  "theme": "Measure words",
+  "shape": "⿰扌巴"
+ },
+ {
+  "hanzi": "场",
+  "pinyin": "chǎng",
+  "meaning": "field; venue; occasion",
+  "dictionary": "field, open space; market, square; stage",
+  "theme": "Measure words",
+  "shape": "⿰土勿"
+ },
+ {
+  "hanzi": "台",
+  "pinyin": "tái",
+  "meaning": "platform; stage; machine",
+  "dictionary": "platform; unit; term of address",
+  "theme": "Measure words",
+  "shape": "⿱厶口"
+ },
+ {
+  "hanzi": "座",
+  "pinyin": "zuò",
+  "meaning": "seat; measure for buildings",
+  "dictionary": "seat; stand, base",
+  "theme": "Measure words",
+  "shape": "⿸广坐"
+ },
+ {
+  "hanzi": "确",
+  "pinyin": "què",
+  "meaning": "certain; sure",
+  "dictionary": "certain, sure; definite, exact; real, true",
+  "theme": "True & false + Strange & different + Calm & danger",
+  "shape": "⿰石角"
+ },
+ {
+  "hanzi": "像",
+  "pinyin": "xiàng",
+  "meaning": "to resemble; image",
+  "dictionary": "picture, image, figure; to resemble",
+  "theme": "True & false + Strange & different + Calm & danger",
+  "shape": "⿰亻象"
+ },
+ {
+  "hanzi": "样",
+  "pinyin": "yàng",
+  "meaning": "appearance; kind",
+  "dictionary": "form, pattern, shape, style",
+  "theme": "True & false + Strange & different + Calm & danger",
+  "shape": "⿰木羊"
+ },
+ {
+  "hanzi": "险",
+  "pinyin": "xiǎn",
+  "meaning": "danger; risky",
+  "dictionary": "narrow pass, strategic point",
+  "theme": "True & false + Strange & different + Calm & danger",
+  "shape": "⿰阝佥"
+ },
+ {
+  "hanzi": "乱",
+  "pinyin": "luàn",
+  "meaning": "chaotic",
+  "dictionary": "anarchy, chaos; revolt",
+  "theme": "True & false + Strange & different + Calm & danger",
+  "shape": "⿰舌乚"
+ },
+ {
+  "hanzi": "车",
+  "pinyin": "chē",
+  "meaning": "vehicle",
+  "dictionary": "cart, vehicle; to move in a cart",
+  "theme": "Transport",
+  "shape": "⿻七十"
+ },
+ {
+  "hanzi": "船",
+  "pinyin": "chuán",
+  "meaning": "boat",
+  "dictionary": "ship, boat, vessel",
+  "theme": "Transport",
+  "shape": "⿰舟⿱几口"
+ },
+ {
+  "hanzi": "机",
+  "pinyin": "jī",
+  "meaning": "machine; opportunity",
+  "dictionary": "desk; machine; moment, opportunity",
+  "theme": "Transport",
+  "shape": "⿰木几"
+ },
+ {
+  "hanzi": "航",
+  "pinyin": "háng",
+  "meaning": "to navigate",
+  "dictionary": "vessel, craft; to sail, to navigate",
+  "theme": "Transport",
+  "shape": "⿰舟亢"
+ },
+ {
+  "hanzi": "路",
+  "pinyin": "lù",
+  "meaning": "road",
+  "dictionary": "road, path, street; journey",
+  "theme": "Transport",
+  "shape": "⿰足各"
+ },
+ {
+  "hanzi": "好",
+  "pinyin": "hǎo",
+  "meaning": "good",
+  "dictionary": "good, excellent, fine; proper, suitable; well",
+  "theme": "Opposites & qualities",
+  "shape": "⿰女子"
+ },
+ {
+  "hanzi": "坏",
+  "pinyin": "huài",
+  "meaning": "bad",
+  "dictionary": "bad, rotten, spoiled; to break down",
+  "theme": "Opposites & qualities",
+  "shape": "⿰土不"
+ },
+ {
+  "hanzi": "新",
+  "pinyin": "xīn",
+  "meaning": "new",
+  "dictionary": "new, recent, fresh, modern",
+  "theme": "Opposites & qualities",
+  "shape": "⿰亲斤"
+ },
+ {
+  "hanzi": "旧",
+  "pinyin": "jiù",
+  "meaning": "old (things)",
+  "dictionary": "old, ancient; former, past",
+  "theme": "Opposites & qualities",
+  "shape": "⿰丨日"
+ },
+ {
+  "hanzi": "老",
+  "pinyin": "lǎo",
+  "meaning": "old (people)",
+  "dictionary": "old, aged; experienced",
+  "theme": "Opposites & qualities",
+  "shape": "⿱耂匕"
+ },
+ {
+  "hanzi": "轻",
+  "pinyin": "qīng",
+  "meaning": "light (weight)",
+  "dictionary": "light, gentle; simple, easy",
+  "theme": "Opposites & qualities",
+  "shape": "⿰车⿱又工"
+ },
+ {
+  "hanzi": "重",
+  "pinyin": "zhòng",
+  "meaning": "heavy; important",
+  "dictionary": "heavy, weighty; to double, to repeat",
+  "theme": "Opposites & qualities",
+  "shape": "⿻千里"
+ },
+ {
+  "hanzi": "快",
+  "pinyin": "kuài",
+  "meaning": "fast; happy",
+  "dictionary": "speedy, rapid, quick; soon",
+  "theme": "Opposites & qualities",
+  "shape": "⿰忄夬"
+ },
+ {
+  "hanzi": "慢",
+  "pinyin": "màn",
+  "meaning": "slow",
+  "dictionary": "slowly, leisurely; sluggish",
+  "theme": "Opposites & qualities",
+  "shape": "⿰忄曼"
+ },
+ {
+  "hanzi": "远",
+  "pinyin": "yuǎn",
+  "meaning": "far",
+  "dictionary": "distant, remote, far; profound",
+  "theme": "Opposites & qualities",
+  "shape": "⿺辶元"
+ },
+ {
+  "hanzi": "学",
+  "pinyin": "xué",
+  "meaning": "to study",
+  "dictionary": "learning, knowledge, science; to study, to go to school; -ology",
+  "theme": "Education",
+  "shape": "⿱⿱⺍冖子"
+ },
+ {
+  "hanzi": "习",
+  "pinyin": "xí",
+  "meaning": "to practice; habit",
+  "dictionary": "to study, to practice; habit",
+  "theme": "Education",
+  "shape": "⿹？冫"
+ },
+ {
+  "hanzi": "教",
+  "pinyin": "jiào",
+  "meaning": "to teach",
+  "dictionary": "school, education",
+  "theme": "Education",
+  "shape": "⿰孝攵"
+ },
+ {
+  "hanzi": "育",
+  "pinyin": "yù",
+  "meaning": "to educate",
+  "dictionary": "to produce, to give birth to; to educate",
+  "theme": "Education",
+  "shape": "⿱⿱亠厶⺼"
+ },
+ {
+  "hanzi": "校",
+  "pinyin": "xiào",
+  "meaning": "school",
+  "dictionary": "school; military field officer",
+  "theme": "Education",
+  "shape": "⿰木交"
+ },
+ {
+  "hanzi": "等",
+  "pinyin": "děng",
+  "meaning": "to wait; grade; etc.",
+  "dictionary": "rank, grade; same, equal; to wait",
+  "theme": "Levels & order",
+  "shape": "⿱⺮寺"
+ },
+ {
+  "hanzi": "阶",
+  "pinyin": "jiē",
+  "meaning": "stage; step",
+  "dictionary": "stairs, steps; degree, rank",
+  "theme": "Levels & order",
+  "shape": "⿰阝介"
+ },
+ {
+  "hanzi": "级",
+  "pinyin": "jí",
+  "meaning": "level; grade",
+  "dictionary": "level, rank; class, grade",
+  "theme": "Levels & order",
+  "shape": "⿰纟及"
+ },
+ {
+  "hanzi": "位",
+  "pinyin": "wèi",
+  "meaning": "position; polite measure for people",
+  "dictionary": "seat, throne; rank, status; position, location",
+  "theme": "Levels & order",
+  "shape": "⿰亻立"
+ },
+ {
+  "hanzi": "层",
+  "pinyin": "céng",
+  "meaning": "layer; floor",
+  "dictionary": "layer, floor, story, stratum",
+  "theme": "Levels & order",
+  "shape": "⿸尸云"
+ },
+ {
+  "hanzi": "提",
+  "pinyin": "tí",
+  "meaning": "to lift; to mention",
+  "dictionary": "to hold in the hand; to lift, to raise",
+  "theme": "Hand actions",
+  "shape": "⿰扌是"
+ },
+ {
+  "hanzi": "托",
+  "pinyin": "tuō",
+  "meaning": "to support; to hold up",
+  "dictionary": "to raise, to support; to entrust, to rely on",
+  "theme": "Hand actions",
+  "shape": "⿰扌乇"
+ },
+ {
+  "hanzi": "打",
+  "pinyin": "dǎ",
+  "meaning": "to hit; to play",
+  "dictionary": "to attack, to beat, to hit, to strike",
+  "theme": "Hand actions",
+  "shape": "⿰扌丁"
+ },
+ {
+  "hanzi": "挥",
+  "pinyin": "huī",
+  "meaning": "to wave",
+  "dictionary": "to direct; to squander; to wave; to wipe away",
+  "theme": "Hand actions",
+  "shape": "⿰扌军"
+ },
+ {
+  "hanzi": "接",
+  "pinyin": "jiē",
+  "meaning": "to receive; to connect",
+  "dictionary": "to connect, to join; to receive, to meet, to answer the phone",
+  "theme": "Hand actions",
+  "shape": "⿰扌妾"
+ },
+ {
+  "hanzi": "分",
+  "pinyin": "fēn",
+  "meaning": "minute; to divide",
+  "dictionary": "to divide, to allocate; fraction; small unit of time or other quantity",
+  "theme": "Time units",
+  "shape": "⿱八刀"
+ },
+ {
+  "hanzi": "刻",
+  "pinyin": "kè",
+  "meaning": "quarter hour; to carve",
+  "dictionary": "to carve, to engrave; a quarter hour; a moment",
+  "theme": "Time units",
+  "shape": "⿰亥刂"
+ },
+ {
+  "hanzi": "岁",
+  "pinyin": "suì",
+  "meaning": "year of age",
+  "dictionary": "year; years old, age; harvest",
+  "theme": "Time units",
+  "shape": "⿱山夕"
+ },
+ {
+  "hanzi": "周",
+  "pinyin": "zhōu",
+  "meaning": "week; cycle",
+  "dictionary": "Zhou dynasty; circumference",
+  "theme": "Time units",
+  "shape": "⿵冂⿱土口"
+ },
+ {
+  "hanzi": "期",
+  "pinyin": "qī",
+  "meaning": "period; to expect",
+  "dictionary": "a period of time; date, time; phase",
+  "theme": "Time units",
+  "shape": "⿰其月"
+ },
+ {
+  "hanzi": "情",
+  "pinyin": "qíng",
+  "meaning": "feeling; emotion",
+  "dictionary": "emotion, feeling, sentiment",
+  "theme": "Feeling & wishing",
+  "shape": "⿰忄青"
+ },
+ {
+  "hanzi": "感",
+  "pinyin": "gǎn",
+  "meaning": "to feel",
+  "dictionary": "to affect, to move, to touch; to perceive, to sense",
+  "theme": "Feeling & wishing",
+  "shape": "⿱咸心"
+ },
+ {
+  "hanzi": "怀",
+  "pinyin": "huái",
+  "meaning": "to cherish; bosom",
+  "dictionary": "bosom, breast; to carry in one's bosom",
+  "theme": "Feeling & wishing",
+  "shape": "⿰忄不"
+ },
+ {
+  "hanzi": "愿",
+  "pinyin": "yuàn",
+  "meaning": "to wish; willing",
+  "dictionary": "desire, wish; honest, virtuous; ready, willing",
+  "theme": "Feeling & wishing",
+  "shape": "⿸原心"
+ },
+ {
+  "hanzi": "希",
+  "pinyin": "xī",
+  "meaning": "to hope",
+  "dictionary": "rare; to hope for, to strive for; to expect",
+  "theme": "Feeling & wishing",
+  "shape": "⿱乂布"
+ },
+ {
+  "hanzi": "选",
+  "pinyin": "xuǎn",
+  "meaning": "to choose",
+  "dictionary": "to select, to elect, to choose; election",
+  "theme": "Choosing & deciding",
+  "shape": "⿺辶先"
+ },
+ {
+  "hanzi": "择",
+  "pinyin": "zé",
+  "meaning": "to select",
+  "dictionary": "to select, to choose",
+  "theme": "Choosing & deciding",
+  "shape": "⿰扌？"
+ },
+ {
+  "hanzi": "决",
+  "pinyin": "jué",
+  "meaning": "to decide",
+  "dictionary": "to decide, to determine, to judge",
+  "theme": "Choosing & deciding",
+  "shape": "⿰冫夬"
+ },
+ {
+  "hanzi": "定",
+  "pinyin": "dìng",
+  "meaning": "to fix; to decide",
+  "dictionary": "to decide, to fix, to settle; to order; definite, fixed, sure",
+  "theme": "Choosing & deciding",
+  "shape": "⿱宀疋"
+ },
+ {
+  "hanzi": "断",
+  "pinyin": "duàn",
+  "meaning": "to break; to judge",
+  "dictionary": "to sever, to cut off, to interrupt",
+  "theme": "Choosing & deciding",
+  "shape": "⿰⿺？米斤"
+ },
+ {
+  "hanzi": "刚",
+  "pinyin": "gāng",
+  "meaning": "just now; barely",
+  "dictionary": "hard, strong, tough; just, barely",
+  "theme": "Time & frequency adverbs",
+  "shape": "⿰冈刂"
+ },
+ {
+  "hanzi": "已",
+  "pinyin": "yǐ",
+  "meaning": "already",
+  "dictionary": "already; finished; to stop; then, afterwards",
+  "theme": "Time & frequency adverbs",
+  "shape": "？"
+ },
+ {
+  "hanzi": "曾",
+  "pinyin": "céng",
+  "meaning": "once; ever",
+  "dictionary": "already, formerly, once; the past",
+  "theme": "Time & frequency adverbs",
+  "shape": "⿳丷？日"
+ },
+ {
+  "hanzi": "将",
+  "pinyin": "jiāng",
+  "meaning": "will; about to",
+  "dictionary": "the future, what will be; ready, prepared; a general",
+  "theme": "Time & frequency adverbs",
+  "shape": "⿰丬⿱夕寸"
+ },
+ {
+  "hanzi": "忽",
+  "pinyin": "hū",
+  "meaning": "suddenly; to neglect",
+  "dictionary": "suddenly, abruptly; to neglect",
+  "theme": "Time & frequency adverbs",
+  "shape": "⿱勿心"
+ }
+]

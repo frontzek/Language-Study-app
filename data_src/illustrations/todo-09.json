@@ -1,0 +1,802 @@
+[
+ {
+  "hanzi": "忙",
+  "pinyin": "máng",
+  "meaning": "busy",
+  "dictionary": "busy, hurried, pressed for time",
+  "theme": "Calm & danger + Rich & plain conditions + General & whole + Fit & smooth",
+  "shape": "⿰忄亡"
+ },
+ {
+  "hanzi": "杂",
+  "pinyin": "zá",
+  "meaning": "mixed; miscellaneous",
+  "dictionary": "mix, blend; various, miscellaneous",
+  "theme": "Calm & danger + Rich & plain conditions + General & whole + Fit & smooth",
+  "shape": "⿱九木"
+ },
+ {
+  "hanzi": "精",
+  "pinyin": "jīng",
+  "meaning": "refined; spirit",
+  "dictionary": "essence, germ, spirit",
+  "theme": "Calm & danger + Rich & plain conditions + General & whole + Fit & smooth",
+  "shape": "⿰米青"
+ },
+ {
+  "hanzi": "独",
+  "pinyin": "dú",
+  "meaning": "alone; only",
+  "dictionary": "alone, independent, only, single, solitary",
+  "theme": "Calm & danger + Rich & plain conditions + General & whole + Fit & smooth",
+  "shape": "⿰犭虫"
+ },
+ {
+  "hanzi": "适",
+  "pinyin": "shì",
+  "meaning": "suitable",
+  "dictionary": "match, comfortable; just",
+  "theme": "Calm & danger + Rich & plain conditions + General & whole + Fit & smooth",
+  "shape": "⿺辶舌"
+ },
+ {
+  "hanzi": "察",
+  "pinyin": "chá",
+  "meaning": "to observe",
+  "dictionary": "to examine, to investigate, to observe",
+  "theme": "Mixed: Senses / Examining & seeking / Secrets & hiding",
+  "shape": "⿱宀祭"
+ },
+ {
+  "hanzi": "味",
+  "pinyin": "wèi",
+  "meaning": "taste; flavor",
+  "dictionary": "taste; smell, odor; delicacy",
+  "theme": "Mixed: Senses / Examining & seeking / Secrets & hiding",
+  "shape": "⿰口未"
+ },
+ {
+  "hanzi": "求",
+  "pinyin": "qiú",
+  "meaning": "to seek; to request",
+  "dictionary": "to seek; to request, to demand; to beseech, to beg for",
+  "theme": "Mixed: Senses / Examining & seeking / Secrets & hiding",
+  "shape": "⿻一氺"
+ },
+ {
+  "hanzi": "索",
+  "pinyin": "suǒ",
+  "meaning": "to search; rope",
+  "dictionary": "cable, rope; rules, laws; to demand, to exact; to search, to inquire",
+  "theme": "Mixed: Senses / Examining & seeking / Secrets & hiding",
+  "shape": "⿱⿱十冖糸"
+ },
+ {
+  "hanzi": "秘",
+  "pinyin": "mì",
+  "meaning": "secret",
+  "dictionary": "secret, mysterious, abstruse",
+  "theme": "Mixed: Senses / Examining & seeking / Secrets & hiding",
+  "shape": "⿰禾必"
+ },
+ {
+  "hanzi": "否",
+  "pinyin": "fǒu",
+  "meaning": "no; whether or not",
+  "dictionary": "no, not, un-; final particle",
+  "theme": "Negation",
+  "shape": "⿱不口"
+ },
+ {
+  "hanzi": "别",
+  "pinyin": "bié",
+  "meaning": "don't; to leave; other",
+  "dictionary": "to separate, to distinguish, to classify; to leave; other; do not, must not",
+  "theme": "Negation",
+  "shape": "⿰另刂"
+ },
+ {
+  "hanzi": "莫",
+  "pinyin": "mò",
+  "meaning": "do not; there is none",
+  "dictionary": "cannot; do not; is not; negative",
+  "theme": "Negation",
+  "shape": "⿱艹旲"
+ },
+ {
+  "hanzi": "免",
+  "pinyin": "miǎn",
+  "meaning": "to avoid; to exempt",
+  "dictionary": "to spare, to excuse from; to evade",
+  "theme": "Negation",
+  "shape": "⿱⺈⿻口儿"
+ },
+ {
+  "hanzi": "毫",
+  "pinyin": "háo",
+  "meaning": "tiny bit; hair",
+  "dictionary": "fine hair; measure of length; one-thousandth",
+  "theme": "Negation",
+  "shape": "⿱⿳亠口冖毛"
+ },
+ {
+  "hanzi": "阵",
+  "pinyin": "zhèn",
+  "meaning": "battle formation",
+  "dictionary": "row, column; ranks, troop formation",
+  "theme": "Military + Attack & defend + Weapons",
+  "shape": "⿰阝车"
+ },
+ {
+  "hanzi": "杀",
+  "pinyin": "shā",
+  "meaning": "to kill",
+  "dictionary": "to kill, to murder, to slaughter; to hurt",
+  "theme": "Military + Attack & defend + Weapons",
+  "shape": "⿱乂木"
+ },
+ {
+  "hanzi": "防",
+  "pinyin": "fáng",
+  "meaning": "to defend",
+  "dictionary": "to protect, to defend, to guard against",
+  "theme": "Military + Attack & defend + Weapons",
+  "shape": "⿰阝方"
+ },
+ {
+  "hanzi": "卫",
+  "pinyin": "wèi",
+  "meaning": "to guard",
+  "dictionary": "to guard, to protect, to defend",
+  "theme": "Military + Attack & defend + Weapons",
+  "shape": "⿱乛一"
+ },
+ {
+  "hanzi": "舰",
+  "pinyin": "jiàn",
+  "meaning": "warship",
+  "dictionary": "warship",
+  "theme": "Military + Attack & defend + Weapons",
+  "shape": "⿰舟见"
+ },
+ {
+  "hanzi": "引",
+  "pinyin": "yǐn",
+  "meaning": "to lead; to attract; to quote",
+  "dictionary": "to pull, to stretch; to draw; to attract",
+  "theme": "Attracting & throwing",
+  "shape": "⿰弓丨"
+ },
+ {
+  "hanzi": "吸",
+  "pinyin": "xī",
+  "meaning": "to inhale; to attract",
+  "dictionary": "to inhale, to suck in; to absorb; to attract",
+  "theme": "Attracting & throwing",
+  "shape": "⿰口及"
+ },
+ {
+  "hanzi": "招",
+  "pinyin": "zhāo",
+  "meaning": "to beckon; to recruit",
+  "dictionary": "to summon; to recruit; to levy",
+  "theme": "Attracting & throwing",
+  "shape": "⿰扌召"
+ },
+ {
+  "hanzi": "投",
+  "pinyin": "tóu",
+  "meaning": "to throw; to invest",
+  "dictionary": "to pitch, to throw; to bid, to invest",
+  "theme": "Attracting & throwing",
+  "shape": "⿰扌殳"
+ },
+ {
+  "hanzi": "举",
+  "pinyin": "jǔ",
+  "meaning": "to lift; to hold up",
+  "dictionary": "to raise; to recommend; to praise",
+  "theme": "Attracting & throwing",
+  "shape": "⿱兴扌"
+ },
+ {
+  "hanzi": "货",
+  "pinyin": "huò",
+  "meaning": "goods",
+  "dictionary": "products, merchandise; goods, commodities",
+  "theme": "Money",
+  "shape": "⿱化贝"
+ },
+ {
+  "hanzi": "买",
+  "pinyin": "mǎi",
+  "meaning": "to buy",
+  "dictionary": "to buy, to purchase; to bribe, to persuade",
+  "theme": "Money",
+  "shape": "⿱乛头"
+ },
+ {
+  "hanzi": "卖",
+  "pinyin": "mài",
+  "meaning": "to sell",
+  "dictionary": "to sell; to betray; to show off",
+  "theme": "Money",
+  "shape": "⿱十买"
+ },
+ {
+  "hanzi": "资",
+  "pinyin": "zī",
+  "meaning": "resources; capital",
+  "dictionary": "wealth, property, capital",
+  "theme": "Money",
+  "shape": "⿱次贝"
+ },
+ {
+  "hanzi": "股",
+  "pinyin": "gǔ",
+  "meaning": "share (stock); strand",
+  "dictionary": "share, portion; thighs, haunches, rump",
+  "theme": "Money",
+  "shape": "⿰⺼殳"
+ },
+ {
+  "hanzi": "速",
+  "pinyin": "sù",
+  "meaning": "speed",
+  "dictionary": "prompt, quick, speedy",
+  "theme": "Speed & timing",
+  "shape": "⿺辶束"
+ },
+ {
+  "hanzi": "急",
+  "pinyin": "jí",
+  "meaning": "urgent; anxious",
+  "dictionary": "anxious, worried; hasty, quick; pressing, urgent",
+  "theme": "Speed & timing",
+  "shape": "⿱刍心"
+ },
+ {
+  "hanzi": "突",
+  "pinyin": "tū",
+  "meaning": "sudden",
+  "dictionary": "sudden, abrupt, unexpected",
+  "theme": "Speed & timing",
+  "shape": "⿱穴犬"
+ },
+ {
+  "hanzi": "渐",
+  "pinyin": "jiàn",
+  "meaning": "gradually",
+  "dictionary": "gradually",
+  "theme": "Speed & timing",
+  "shape": "⿰氵斩"
+ },
+ {
+  "hanzi": "永",
+  "pinyin": "yǒng",
+  "meaning": "forever",
+  "dictionary": "long; perpetual, eternal; forever",
+  "theme": "Speed & timing",
+  "shape": "⿱？水"
+ },
+ {
+  "hanzi": "油",
+  "pinyin": "yóu",
+  "meaning": "oil",
+  "dictionary": "oil, fat, grease, lard; oil paints",
+  "theme": "Mixed: Food & drink / Situation",
+  "shape": "⿰氵由"
+ },
+ {
+  "hanzi": "香",
+  "pinyin": "xiāng",
+  "meaning": "fragrant",
+  "dictionary": "incense; fragrant, aromatic",
+  "theme": "Mixed: Food & drink / Situation",
+  "shape": "⿱禾日"
+ },
+ {
+  "hanzi": "鲜",
+  "pinyin": "xiān",
+  "meaning": "fresh",
+  "dictionary": "fresh; delicious; attractive",
+  "theme": "Mixed: Food & drink / Situation",
+  "shape": "⿰鱼羊"
+ },
+ {
+  "hanzi": "态",
+  "pinyin": "tài",
+  "meaning": "attitude; state",
+  "dictionary": "manner, bearing, attitude",
+  "theme": "Mixed: Food & drink / Situation",
+  "shape": "⿱太心"
+ },
+ {
+  "hanzi": "象",
+  "pinyin": "xiàng",
+  "meaning": "elephant; image",
+  "dictionary": "elephant; ivory; figure, image",
+  "theme": "Mixed: Food & drink / Situation",
+  "shape": "⿳⺈口豕"
+ },
+ {
+  "hanzi": "洋",
+  "pinyin": "yáng",
+  "meaning": "ocean",
+  "dictionary": "sea, ocean; western, foreign",
+  "theme": "Water",
+  "shape": "⿰氵羊"
+ },
+ {
+  "hanzi": "波",
+  "pinyin": "bō",
+  "meaning": "wave",
+  "dictionary": "waves, ripples, breakers; undulations",
+  "theme": "Water",
+  "shape": "⿰氵皮"
+ },
+ {
+  "hanzi": "流",
+  "pinyin": "liú",
+  "meaning": "to flow",
+  "dictionary": "to flow, to drift, to circulate; class",
+  "theme": "Water",
+  "shape": "⿰氵㐬"
+ },
+ {
+  "hanzi": "岛",
+  "pinyin": "dǎo",
+  "meaning": "island",
+  "dictionary": "island",
+  "theme": "Water",
+  "shape": "⿹鸟山"
+ },
+ {
+  "hanzi": "湾",
+  "pinyin": "wān",
+  "meaning": "bay",
+  "dictionary": "bay, cove, gulf, inlet",
+  "theme": "Water",
+  "shape": "⿰氵弯"
+ },
+ {
+  "hanzi": "胜",
+  "pinyin": "shèng",
+  "meaning": "to win",
+  "dictionary": "victory; to excel, to truimph",
+  "theme": "Winning & competing",
+  "shape": "⿰⺼生"
+ },
+ {
+  "hanzi": "败",
+  "pinyin": "bài",
+  "meaning": "to lose",
+  "dictionary": "failure; to decline, to fail, to suffer defeat",
+  "theme": "Winning & competing",
+  "shape": "⿰贝攵"
+ },
+ {
+  "hanzi": "争",
+  "pinyin": "zhēng",
+  "meaning": "to fight over; to compete",
+  "dictionary": "to dispute, to fight, to contend, to strive",
+  "theme": "Winning & competing",
+  "shape": "⿱⺈⿻彐亅"
+ },
+ {
+  "hanzi": "斗",
+  "pinyin": "dòu",
+  "meaning": "to fight",
+  "dictionary": "to struggle, to fight, to contend; measuring cup",
+  "theme": "Winning & competing",
+  "shape": "⿻十？"
+ },
+ {
+  "hanzi": "荣",
+  "pinyin": "róng",
+  "meaning": "glory",
+  "dictionary": "glory, honor; to flourish, to prosper",
+  "theme": "Winning & competing",
+  "shape": "⿱艹⿱冖木"
+ },
+ {
+  "hanzi": "父",
+  "pinyin": "fù",
+  "meaning": "father",
+  "dictionary": "father, dad",
+  "theme": "Family",
+  "shape": "⿱八乂"
+ },
+ {
+  "hanzi": "母",
+  "pinyin": "mǔ",
+  "meaning": "mother",
+  "dictionary": "mother; female elders; female",
+  "theme": "Family",
+  "shape": "？"
+ },
+ {
+  "hanzi": "妈",
+  "pinyin": "mā",
+  "meaning": "mom",
+  "dictionary": "mother, mama",
+  "theme": "Family",
+  "shape": "⿰女马"
+ },
+ {
+  "hanzi": "哥",
+  "pinyin": "gē",
+  "meaning": "older brother",
+  "dictionary": "elder brother",
+  "theme": "Family",
+  "shape": "⿱可可"
+ },
+ {
+  "hanzi": "弟",
+  "pinyin": "dì",
+  "meaning": "younger brother",
+  "dictionary": "young brother, junior",
+  "theme": "Family",
+  "shape": "⿱丷⿻弓？"
+ },
+ {
+  "hanzi": "查",
+  "pinyin": "chá",
+  "meaning": "to check",
+  "dictionary": "to investigate, to examine, to look into",
+  "theme": "Examining & seeking",
+  "shape": "⿱木旦"
+ },
+ {
+  "hanzi": "检",
+  "pinyin": "jiǎn",
+  "meaning": "to inspect",
+  "dictionary": "to check, to examine, to inspect",
+  "theme": "Examining & seeking",
+  "shape": "⿰木佥"
+ },
+ {
+  "hanzi": "探",
+  "pinyin": "tàn",
+  "meaning": "to explore",
+  "dictionary": "to find, to locate; to grope for, to search for",
+  "theme": "Examining & seeking",
+  "shape": "⿰扌⿱？木"
+ },
+ {
+  "hanzi": "寻",
+  "pinyin": "xún",
+  "meaning": "to seek",
+  "dictionary": "to seek; to search for, to look for; ancient",
+  "theme": "Examining & seeking",
+  "shape": "⿱彐寸"
+ },
+ {
+  "hanzi": "找",
+  "pinyin": "zhǎo",
+  "meaning": "to look for",
+  "dictionary": "to search for, to look for, to find; change (as in money)",
+  "theme": "Examining & seeking",
+  "shape": "⿰扌戈"
+ },
+ {
+  "hanzi": "叶",
+  "pinyin": "yè",
+  "meaning": "leaf",
+  "dictionary": "leaf, page; surname",
+  "theme": "Earth & plants + Weather & sky",
+  "shape": "⿰口十"
+ },
+ {
+  "hanzi": "园",
+  "pinyin": "yuán",
+  "meaning": "garden",
+  "dictionary": "garden, park; orchard",
+  "theme": "Earth & plants + Weather & sky",
+  "shape": "⿴囗元"
+ },
+ {
+  "hanzi": "星",
+  "pinyin": "xīng",
+  "meaning": "star",
+  "dictionary": "star, planet; a point of light",
+  "theme": "Earth & plants + Weather & sky",
+  "shape": "⿱日生"
+ },
+ {
+  "hanzi": "空",
+  "pinyin": "kōng",
+  "meaning": "sky; empty",
+  "dictionary": "hollow, empty, deserted, bare",
+  "theme": "Earth & plants + Weather & sky",
+  "shape": "⿱穴工"
+ },
+ {
+  "hanzi": "露",
+  "pinyin": "lù",
+  "meaning": "dew; to reveal",
+  "dictionary": "dew; leak; bare, exposed; to reveal, to show",
+  "theme": "Earth & plants + Weather & sky",
+  "shape": "⿱雨路"
+ },
+ {
+  "hanzi": "掉",
+  "pinyin": "diào",
+  "meaning": "to drop",
+  "dictionary": "to drop, to fall, to remove",
+  "theme": "Falling & dropping",
+  "shape": "⿰扌卓"
+ },
+ {
+  "hanzi": "倒",
+  "pinyin": "dǎo",
+  "meaning": "to fall; to pour",
+  "dictionary": "to collapse, to fall over; to lie down",
+  "theme": "Falling & dropping",
+  "shape": "⿰亻到"
+ },
+ {
+  "hanzi": "落",
+  "pinyin": "luò",
+  "meaning": "to fall",
+  "dictionary": "to fall, to drop; surplus, net income",
+  "theme": "Falling & dropping",
+  "shape": "⿱艹洛"
+ },
+ {
+  "hanzi": "降",
+  "pinyin": "jiàng",
+  "meaning": "to descend; to lower",
+  "dictionary": "to descend, to fall; to drop, to lower",
+  "theme": "Falling & dropping",
+  "shape": "⿰阝夅"
+ },
+ {
+  "hanzi": "散",
+  "pinyin": "sàn",
+  "meaning": "to scatter",
+  "dictionary": "to scatter, to disperse, to break up",
+  "theme": "Falling & dropping",
+  "shape": "⿰⿱？⺼攵"
+ },
+ {
+  "hanzi": "冷",
+  "pinyin": "lěng",
+  "meaning": "cold",
+  "dictionary": "cold, cool; lonely",
+  "theme": "Heat & cold",
+  "shape": "⿰冫令"
+ },
+ {
+  "hanzi": "热",
+  "pinyin": "rè",
+  "meaning": "hot",
+  "dictionary": "heat, fever, zeal",
+  "theme": "Heat & cold",
+  "shape": "⿱执灬"
+ },
+ {
+  "hanzi": "温",
+  "pinyin": "wēn",
+  "meaning": "warm",
+  "dictionary": "warm, lukewarm",
+  "theme": "Heat & cold",
+  "shape": "⿰氵昷"
+ },
+ {
+  "hanzi": "火",
+  "pinyin": "huǒ",
+  "meaning": "fire",
+  "dictionary": "fire, flame; to burn; anger, rage",
+  "theme": "Heat & cold",
+  "shape": "⿻丷人"
+ },
+ {
+  "hanzi": "烟",
+  "pinyin": "yān",
+  "meaning": "smoke; cigarette",
+  "dictionary": "smoke, soot; opium; tobacco, cigarettes",
+  "theme": "Heat & cold",
+  "shape": "⿰火因"
+ },
+ {
+  "hanzi": "神",
+  "pinyin": "shén",
+  "meaning": "god; spirit",
+  "dictionary": "god, spirit; divine, mysterious, supernatural",
+  "theme": "Gods & spirits",
+  "shape": "⿰礻申"
+ },
+ {
+  "hanzi": "佛",
+  "pinyin": "fú",
+  "meaning": "Buddha",
+  "dictionary": "Buddha; Buddhist",
+  "theme": "Gods & spirits",
+  "shape": "⿰亻弗"
+ },
+ {
+  "hanzi": "圣",
+  "pinyin": "shèng",
+  "meaning": "holy; sage",
+  "dictionary": "holy, sacred; sage, saint",
+  "theme": "Gods & spirits",
+  "shape": "⿱又土"
+ },
+ {
+  "hanzi": "灵",
+  "pinyin": "líng",
+  "meaning": "spirit; clever",
+  "dictionary": "spirit, soul; spiritual world",
+  "theme": "Gods & spirits",
+  "shape": "⿱彐火"
+ },
+ {
+  "hanzi": "礼",
+  "pinyin": "lǐ",
+  "meaning": "ceremony; gift; courtesy",
+  "dictionary": "courtesy, manners, social customs",
+  "theme": "Gods & spirits",
+  "shape": "⿰礻乚"
+ },
+ {
+  "hanzi": "判",
+  "pinyin": "pàn",
+  "meaning": "to judge",
+  "dictionary": "to judge; to discriminate; to conclude",
+  "theme": "Courts & judging",
+  "shape": "⿰半刂"
+ },
+ {
+  "hanzi": "审",
+  "pinyin": "shěn",
+  "meaning": "to examine; to review",
+  "dictionary": "to examine, to investigate; to judge; to try",
+  "theme": "Courts & judging",
+  "shape": "⿱宀申"
+ },
+ {
+  "hanzi": "监",
+  "pinyin": "jiān",
+  "meaning": "to supervise",
+  "dictionary": "to supervise, to direct, to control; to inspect; prison, jail",
+  "theme": "Courts & judging",
+  "shape": "⿱？皿"
+ },
+ {
+  "hanzi": "督",
+  "pinyin": "dū",
+  "meaning": "to supervise",
+  "dictionary": "to supervise, to oversee, to direct",
+  "theme": "Courts & judging",
+  "shape": "⿱叔目"
+ },
+ {
+  "hanzi": "证",
+  "pinyin": "zhèng",
+  "meaning": "proof; evidence",
+  "dictionary": "to prove, to verify; certificate, proof",
+  "theme": "Courts & judging",
+  "shape": "⿰讠正"
+ },
+ {
+  "hanzi": "伦",
+  "pinyin": "lún",
+  "meaning": "ethics; (phonetic: lun)",
+  "dictionary": "human relationships; society",
+  "theme": "Foreign name sounds",
+  "shape": "⿰亻仑"
+ },
+ {
+  "hanzi": "奥",
+  "pinyin": "ào",
+  "meaning": "mysterious; (phonetic: ao)",
+  "dictionary": "mysterious, obscure, profound; used in transliterations",
+  "theme": "Foreign name sounds",
+  "shape": "⿱⿵宀米大"
+ },
+ {
+  "hanzi": "哈",
+  "pinyin": "hā",
+  "meaning": "(phonetic: ha)",
+  "dictionary": "the sound of laughter",
+  "theme": "Foreign name sounds",
+  "shape": "⿰口合"
+ },
+ {
+  "hanzi": "阿",
+  "pinyin": "ā",
+  "meaning": "prefix; (phonetic: a)",
+  "dictionary": "an initial particle, a prefix used for names; used in transliterations",
+  "theme": "Foreign name sounds",
+  "shape": "⿰阝可"
+ },
+ {
+  "hanzi": "巴",
+  "pinyin": "bā",
+  "meaning": "(phonetic: ba); to hope for",
+  "dictionary": "to desire, to wish for",
+  "theme": "Foreign name sounds",
+  "shape": "⿻巳？"
+ },
+ {
+  "hanzi": "称",
+  "pinyin": "chēng",
+  "meaning": "to call; to weigh",
+  "dictionary": "balanced; name, brand; to say, to call",
+  "theme": "Discussion",
+  "shape": "⿰禾尔"
+ },
+ {
+  "hanzi": "述",
+  "pinyin": "shù",
+  "meaning": "to state",
+  "dictionary": "to express, to state; to narrate, to tell",
+  "theme": "Discussion",
+  "shape": "⿺辶术"
+ },
+ {
+  "hanzi": "释",
+  "pinyin": "shì",
+  "meaning": "to explain; to release",
+  "dictionary": "to explain, to interpret; to release",
+  "theme": "Discussion",
+  "shape": "⿰釆？"
+ },
+ {
+  "hanzi": "诺",
+  "pinyin": "nuò",
+  "meaning": "to promise",
+  "dictionary": "to promise; to approve, to assent to",
+  "theme": "Discussion",
+  "shape": "⿰讠若"
+ },
+ {
+  "hanzi": "宣",
+  "pinyin": "xuān",
+  "meaning": "to declare",
+  "dictionary": "to proclaim, to declare, to announce; surname",
+  "theme": "Discussion",
+  "shape": "⿱宀亘"
+ },
+ {
+  "hanzi": "李",
+  "pinyin": "lǐ",
+  "meaning": "Li (surname); plum",
+  "dictionary": "plum; luggage; surname",
+  "theme": "Surnames",
+  "shape": "⿱木子"
+ },
+ {
+  "hanzi": "刘",
+  "pinyin": "liú",
+  "meaning": "Liu (surname)",
+  "dictionary": "to kill, to destroy; surname",
+  "theme": "Surnames",
+  "shape": "⿰文刂"
+ },
+ {
+  "hanzi": "陈",
+  "pinyin": "chén",
+  "meaning": "Chen (surname); to exhibit",
+  "dictionary": "to display, to exhibit; to plead; surname",
+  "theme": "Surnames",
+  "shape": "⿰阝东"
+ },
+ {
+  "hanzi": "宋",
+  "pinyin": "sòng",
+  "meaning": "Song (surname)",
+  "dictionary": "the Song dynasty; surname",
+  "theme": "Surnames",
+  "shape": "⿱宀木"
+ },
+ {
+  "hanzi": "唐",
+  "pinyin": "táng",
+  "meaning": "Tang (surname); Tang dynasty",
+  "dictionary": "the Tang dynasty; Chinese; empty, exaggerated; surname",
+  "theme": "Surnames",
+  "shape": "⿸广⿱肀口"
+ }
+]
